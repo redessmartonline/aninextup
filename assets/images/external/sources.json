@@ -1,6 +1,6 @@
 {
-  "count": 281,
-  "last_run_count": 1,
+  "count": 282,
+  "last_run_count": 8,
   "failed_count": 0,
   "failed": [],
   "images": [
@@ -138,6 +138,11 @@
       "source": "https://aninextup.com/assets/images/covers/dragon-ball-super-beerus-dub-trailer.webp",
       "local": "/assets/images/covers/dragon-ball-super-beerus-dub-trailer.webp",
       "download_url": "https://aninextup.com/assets/images/covers/dragon-ball-super-beerus-dub-trailer.webp"
+    },
+    {
+      "source": "https://aninextup.com/assets/images/covers/evangelion-netflix-original.webp",
+      "local": "/assets/images/covers/evangelion-netflix-original.webp",
+      "download_url": "https://aninextup.com/assets/images/covers/evangelion-netflix-original.webp"
     },
     {
       "source": "https://aninextup.com/assets/images/covers/firefly-wedding.jpg",
