@@ -1,7 +1,7 @@
 {
-  "articles": 161,
-  "changed": 1,
-  "standardized": 161,
+  "articles": 162,
+  "changed": 0,
+  "standardized": 162,
   "unresolved": [],
   "records": [
     {
@@ -296,6 +296,12 @@
       "status": "ok",
       "published": "2026-10-21",
       "path": "articles/eleceed-anime-april-2027-release-date.html",
+      "changed": false
+    },
+    {
+      "status": "ok",
+      "published": "2026-11-30",
+      "path": "articles/evangelion-netflix-release-date-watch-order.html",
       "changed": false
     },
     {
@@ -818,7 +824,7 @@
       "status": "ok",
       "published": "2026-11-16",
       "path": "articles/skip-and-loafer-season-2-release-date.html",
-      "changed": true
+      "changed": false
     },
     {
       "status": "ok",
