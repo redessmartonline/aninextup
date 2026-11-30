@@ -2219,6 +2219,21 @@
       "visualReviewOn": "2026-11-26",
       "visualReview": "Reviewed in the complete contact sheets. No third-party watermark or official logo identified. Illustration is editorial, not a production still.",
       "rightsScope": "Project history records this as original illustration. This record establishes source identity and project history; it is not a third-party copyright license or a legal determination."
+    },
+    "evangelion-netflix-release-date-watch-order": {
+      "manifest": "scripts/cover-artwork/evangelion-netflix-release-date-watch-order.json",
+      "sourceFile": "assets/images/covers/evangelion-netflix-original.webp",
+      "sourceSha256": "823f3c40d656c2d883f6c7d20915951b6d6ccc6f1598f8e5d4b43cb5e05dcfd2",
+      "panel": null,
+      "origin": "project-editorial-artwork",
+      "visualReviewOn": "2026-11-30",
+      "visualReview": "Original generated cinematic film-marathon still life with projector and film canisters. No people, franchise characters, mecha, logos or official film frames. Independent editorial illustration, not production artwork.",
+      "generationRecord": {
+        "tool": "image_gen",
+        "prompt": "Create one original cinematic editorial background illustration for an English anime news website, 1200x630 landscape composition. Theme: a science-fiction film marathon, contemplative flooded coastal future city at sunset. Foreground on the right: four unlabeled metal film canisters and a small unbranded projector on a dark observation desk; beyond the window, a vast scarlet sea, distant abstract industrial towers and thin cyan reflections under storm clouds. Rich painterly animation-inspired environment art, detailed surfaces, dramatic atmospheric depth, burgundy and violet with amber rim light. The left 60 percent must be dark and visually quiet for a headline that will be added separately. No people, no characters, no robots, no recognizable franchise symbols, no NERV insignia, no official Evangelion artwork or compositions, no crosses, no text, no logos, no watermarks. This is an independent editorial illustration, not a frame or promotional visual from any film. Save the generated project image in the workspace if a local output is available.",
+        "generatedOn": "2026-11-30"
+      },
+      "rightsScope": "Records project creation and source identity; not an official image or blanket legal clearance."
     }
   }
 }

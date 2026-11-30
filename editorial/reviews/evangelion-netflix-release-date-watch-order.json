@@ -1,0 +1,34 @@
+{
+  "intent": "Find the Netflix Rebuild release date, identify the four films, choose a spoiler-light watch order and distinguish original-series titles from Rebuild.",
+  "keyword": "Evangelion Netflix release date watch order",
+  "verifiedOn": "2026-11-30",
+  "editorialWords": 926,
+  "sources": [
+    "https://about.netflix.com/en/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary",
+    "https://www.netflix.com/title/81033445",
+    "https://www.netflix.com/title/60024788",
+    "https://www.netflix.com/title/81033473",
+    "https://www.netflix.com/title/83162991",
+    "https://www.netflix.com/title/70129020",
+    "https://www.netflix.com/title/70297628",
+    "https://www.netflix.com/title/83163001",
+    "https://store.gkids.com/pages/neon-genesis-evangelion",
+    "https://gkids.com/films/evangelion-death-true2-rebirth/"
+  ],
+  "limits": [
+    "No authenticated playback census, exact release hour, Rebuild dub cast, per-country language list or plan/4K guarantee. Watch order is editorial guidance. Official catalog pages may show regional unavailability before the future date."
+  ],
+  "cover": {
+    "path": "/assets/images/covers/evangelion-netflix-original.webp",
+    "imageUrl": "https://aninextup.com/assets/article-covers/evangelion-netflix-release-date-watch-order.png",
+    "sourceUrl": "https://aninextup.com/editorial-policy",
+    "credit": "Original editorial artwork by AniNextUp",
+    "sha256": "823f3c40d656c2d883f6c7d20915951b6d6ccc6f1598f8e5d4b43cb5e05dcfd2",
+    "verification": "Newly generated original film-marathon still life. No official Evangelion characters, mecha, logos, screenshots or promotional composition used."
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://about.netflix.com/en/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary",
+    "reason": "No relevant Netflix-launch YouTube video was verified in the checked release notice and catalog pages. Official title links are provided; no fan trailer or unrelated upload is substituted."
+  }
+}
