@@ -1,7 +1,8 @@
 window.ANINEXTUP_DATA={
-updated:"2026-11-26",
+updated:"2026-11-30",
 site:{timezone:"America/Santo_Domingo",season:"Fall 2026"},
 anime:[
+{id:"evangelion-netflix-release-date-watch-order",image:"/assets/images/covers/evangelion-netflix-original.webp",title:"Evangelion on Netflix: December 18 Release & Watch Order",date:"2026-12-18",dateLabel:"December 18, 2026 · Netflix worldwide",platform:"Netflix",article:"articles/evangelion-netflix-release-date-watch-order",newsCategory:"release-news",category:"Streaming movie release",status:"confirmed"},
 {id:"the-one-later-on-anime-release-date",image:"/assets/images/covers/the-one-later-on-original.webp",title:"The One. Later On… Anime: 2027 Release, Cast & Streaming Status",date:null,dateLabel:"2027 · exact date TBA",platform:"TV anime; streaming TBA",article:"articles/the-one-later-on-anime-release-date",newsCategory:"new-anime",category:"Fantasy Adventure",status:"tba"},
 {id:"classroom-of-the-elite-season-5-release-date",image:"/assets/images/covers/classroom-elite-season-5-original.webp",title:"Classroom of the Elite Season 5: 2027 Release & Two-Part Format",date:null,dateLabel:"2027 · first half · exact date TBA",platform:"Japanese TV; Season 5 streaming TBA",article:"articles/classroom-of-the-elite-season-5-release-date",newsCategory:"release-news",category:"Psychological School Drama",status:"tba"},
 {id:"ijihaji-anime-release-date",image:"/assets/images/covers/ijihaji-original.webp",title:"IjiHaji Anime: 2027 Release Window, Cast & What’s Confirmed",date:null,dateLabel:"2027 · exact date TBA",platform:"TV anime; streaming TBA",article:"articles/ijihaji-anime-release-date",newsCategory:"new-anime",category:"Romantic Comedy",status:"tba"},
