@@ -7,7 +7,7 @@
     "Is DOFUS required viewing?",
     "Where are the game rewards?"
   ],
-  "editorialWords": 1327,
+  "editorialWords": 1344,
   "verifiedOn": "2026-11-06",
   "sources": [
     "https://www.youtube.com/watch?v=Y86qpxydosM",
@@ -16,7 +16,7 @@
     "https://www.anitrendz.com/news/2026/10/19/welsh-shedar-anime-series-begins-streaming-on-youtube-on-november-5",
     "https://www.youtube.com/watch?v=P14DA8rk7Bc",
     "https://x.com/ES_DOFUS/status/2118372778319482890",
-    "https://www.youtube.com/playlist?list=PLQQZ_5MCShus"
+    "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
   ],
   "limits": [
     "Dates after the two-day launch do not imply a confirmed premiere hour. No query volume used.",
@@ -44,5 +44,12 @@
     "channel": "Krosmoz",
     "uploadDate": "2026-10-19T08:03:41-07:00",
     "verification": "Original YouTube metadata confirms title, channel, exact upload timestamp, OK playability and embed availability."
+  },
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Replaced incomplete playlist URLs with the official Krosmoz channel; dated the historical Episode 2 verification limitation. No fresh audio/playback availability claim.",
+  "rightsLinkCheck": {
+    "checkedOn": "2026-12-06",
+    "basis": "Ankama launch announcement identifies free distribution via Krosmoz outside Japan. Channel link replaces an incomplete playlist ID.",
+    "scope": "Authorization of linked distribution; not a new playback/subtitle test or blanket copyright clearance."
   }
 }
