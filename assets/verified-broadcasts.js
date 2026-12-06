@@ -13,7 +13,7 @@
   const heading=document.getElementById('broadcast-date');if(heading)heading.textContent=api.dayLabel(state.day)+' · '+api.zoneLabel(zone);
   const count=document.getElementById('today-count');if(count)count.textContent=state.covered?String(state.items.length):'Update pending';
   const networks=document.getElementById('today-platforms');if(networks)networks.textContent=state.covered?[...new Set(state.items.map(e=>e.network))].join(' · '):'Japan TV sources';
-  const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=state.covered?'Anime airing today: verified Japan TV episodes, broadcaster sources and UTC, US and UK time conversions. First premieres and streaming guides listed separately.':'Anime airing today: check current schedule coverage and official release calendars. New verified broadcaster listings are awaiting review.';
+  const meta=document.querySelector('meta[name="description"]');if(meta&&list)meta.content=state.covered?'Anime airing today: verified Japan TV episodes, broadcaster sources and UTC, US and UK time conversions. First premieres and streaming guides listed separately.':'Anime airing today: check current schedule coverage and official release calendars. New verified broadcaster listings are awaiting review.';
  }
  picker?.addEventListener('change',update);update();
  // Re-check the date when a reader returns to a tab or leaves it open overnight.

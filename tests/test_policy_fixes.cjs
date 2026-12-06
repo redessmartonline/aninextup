@@ -27,3 +27,13 @@ vm.runInNewContext(fs.readFileSync('assets/advertising-consent.js','utf8'),{wind
 win.googlefc.callbackQueue[0].CONSENT_API_READY();listener({gdprApplies:false},true);assert.equal(entry.hidden,true);listener({gdprApplies:true},true);assert.equal(entry.hidden,false);
 let revoked=0;win.googlefc.showRevocationMessage=()=>revoked++;click();win.googlefc.callbackQueue[1].CONSENT_API_READY();assert.equal(revoked,1);
 console.log('PASS: dated broadcasts expire; newsletter stays optional; advertising revocation respects TCF readiness.');
+
+// This Week must retain its own description when the shared timezone renderer runs.
+const weekMeta={content:'Weekly anime broadcast selection'};
+const weekList={innerHTML:'',dataset:{}};
+class CurrentDate extends Date{constructor(...args){super(...(args.length?args:['2026-12-06T12:00:00Z']));}}
+vm.runInNewContext(fs.readFileSync('assets/verified-broadcasts.js','utf8'),{
+ window:{},Date:CurrentDate,Intl,setInterval(){},document:{hidden:false,addEventListener(){},getElementById:()=>null,querySelector:selector=>selector==='[data-verified-week]'?weekList:selector==='meta[name="description"]'?weekMeta:null}
+});
+assert.equal(weekMeta.content,'Weekly anime broadcast selection');
+assert.equal((weekList.innerHTML.match(/class="episode-card"/g)||[]).length,5);
