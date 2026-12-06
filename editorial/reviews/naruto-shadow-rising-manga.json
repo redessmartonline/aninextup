@@ -2,7 +2,7 @@
   "intent": "How to tell when the manga becomes a real reading date",
   "keyword": "Naruto: Shadow Rising Release Date: Kishimoto’s New Manga",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 1147,
+  "editorialWords": 925,
   "cover": {
     "path": "/assets/images/news/naruto-shadow-rising-official.webp",
     "imageUrl": "https://aninextup.com/assets/images/news/naruto-shadow-rising-official.webp",
@@ -16,5 +16,16 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Added the dedicated rights-holder project page confirming the manga title; rechecked the Jump Festa stage slot and removed repeated unknown-date and cross-project summaries.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://naruto-official.com/special/rasengan/project4",
+      "https://www.jumpfesta.com/stage/superstage/naruto/"
+    ],
+    "scope": "Added the dedicated rights-holder project page confirming the manga title; rechecked the Jump Festa stage slot and removed repeated unknown-date and cross-project summaries.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }

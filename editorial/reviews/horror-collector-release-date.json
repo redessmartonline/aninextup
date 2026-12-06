@@ -2,7 +2,7 @@
   "intent": "How to plan a spoiler-light October catch-up",
   "keyword": "HORROR COLLECTOR Anime: Release Date, Schedule and Where to Watch",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 871,
+  "editorialWords": 680,
   "cover": {
     "path": "/assets/images/covers/horror-collector-official-nhk.webp",
     "imageUrl": "https://aninextup.com/assets/images/covers/horror-collector-official-nhk.webp",
@@ -16,5 +16,15 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Rechecked the Japanese provider page; consolidated redundant cast/source-format commentary and the repeated summary of limits.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://www.nhk-character.com/chara/kyoufucollector/streaming"
+    ],
+    "scope": "Rechecked the Japanese provider page; consolidated redundant cast/source-format commentary and the repeated summary of limits.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }

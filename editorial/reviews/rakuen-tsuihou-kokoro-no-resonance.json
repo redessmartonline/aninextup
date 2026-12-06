@@ -2,7 +2,7 @@
   "intent": "Should you watch Expelled from Paradise first?",
   "keyword": "Expelled from Paradise Sequel Reveals Main Trailer and Beyond the Night Theme Song",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 844,
+  "editorialWords": 690,
   "cover": {
     "path": "/assets/images/news/rakuen-tsuihou-kokoro-no-resonance.webp",
     "imageUrl": "https://aninextup.com/assets/images/news/rakuen-tsuihou-kokoro-no-resonance.webp",
@@ -16,5 +16,16 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Changed elapsed November cinema/music dates to historical wording and consolidated repeated DEVA premise and overseas-availability sections; retained territorial limits.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://rakuen-tsuiho-r.com/",
+      "https://news.aniplex.co.jp/detail.html?id=71470"
+    ],
+    "scope": "Changed elapsed November cinema/music dates to historical wording and consolidated repeated DEVA premise and overseas-availability sections; retained territorial limits.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }

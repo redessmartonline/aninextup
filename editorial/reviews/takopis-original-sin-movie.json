@@ -2,7 +2,7 @@
   "intent": "Which version should you start with?",
   "keyword": "Takopi's Original Sin: Thank You, See You Tomorrow Release Date",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 842,
+  "editorialWords": 405,
   "cover": {
     "path": "/assets/images/external/dc034acbcfc81bee304fa78c483e4bd916367cc51a87ee0bffe8c91dc68f7aad.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/dc034acbcfc81bee304fa78c483e4bd916367cc51a87ee0bffe8c91dc68f7aad.webp",
@@ -16,5 +16,17 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Removed three repeated compilation-versus-sequel sections, dated the elapsed Japanese release, retired expired advance-ticket advice and linked TBS’s cinema listings.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://www.tbs.co.jp/anime/takopi_project/news/news20261023.html",
+      "https://www.tbs.co.jp/anime/takopi_project/ticket/",
+      "https://eigakan.org/theaterpage/schedule.php?t=takopi"
+    ],
+    "scope": "Removed three repeated compilation-versus-sequel sections, dated the elapsed Japanese release, retired expired advance-ticket advice and linked TBS’s cinema listings.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }

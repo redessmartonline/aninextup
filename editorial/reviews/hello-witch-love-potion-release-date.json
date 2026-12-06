@@ -2,7 +2,7 @@
   "intent": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion! premiered October 5, 2026. Check weekly Japan times, streaming services and regional access.",
   "keyword": "Hello, I Am a Witch: Release Date & Where to Watch",
   "verifiedOn": "2026-11-19",
-  "editorialWords": 965,
+  "editorialWords": 831,
   "cover": {
     "path": "/assets/images/external/f8eabe7be060132cdc8aef4ce896e7cd425c71cb620c1316c911f73f0165fea5.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/f8eabe7be060132cdc8aef4ce896e7cd425c71cb620c1316c911f73f0165fea5.webp",
@@ -17,5 +17,15 @@
   },
   "updateNote": "Search Console guided revision: clearer viewing answer and current release status; original publication date retained.",
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Rechecked the domestic on-air page, replaced prose timetable with a normalized late-night schedule table, and removed repeated plot speculation and internal review-process wording.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://horemajo-anime.com/onair/index.html"
+    ],
+    "scope": "Rechecked the domestic on-air page, replaced prose timetable with a normalized late-night schedule table, and removed repeated plot speculation and internal review-process wording.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }

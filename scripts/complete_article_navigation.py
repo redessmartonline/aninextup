@@ -16,7 +16,7 @@ RELATED_STORY_OVERRIDES = {
     ],
     'reincarnated-as-a-sword-season-2-english-dub-release-date': [
         ('one-piece-elbaph-arc-english-dub-october-2026', 'DUB RELEASE', 'ONE PIECE: Elbaph Arc English Dub Starts October 20 on Crunchyroll', 'https://img.youtube.com/vi/YnczpEoeaDM/maxresdefault.jpg'),
-        ('berserk-of-gluttony-season-2', 'RETURNING SERIES', 'Berserk of Gluttony Season 2 Confirmed for 2027: New Trailer and Streaming Details', 'https://i.ytimg.com/vi/BVz1EyrHILk/maxresdefault.jpg'),
+        ('berserk-of-gluttony-season-2', 'RETURNING SERIES', 'Berserk of Gluttony Season 2: April 2027 Release & Streaming', 'https://i.ytimg.com/vi/BVz1EyrHILk/maxresdefault.jpg'),
         ('iceblade-sorcerer-ii', 'FALL 2026 RELEASE', 'The Iceblade Sorcerer Shall Rule the World II', 'https://hyouken-anime.com/wp/wp-content/themes/hyouken-theme/images/kv1.webp'),
     ],
 }

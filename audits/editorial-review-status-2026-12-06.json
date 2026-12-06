@@ -1,0 +1,1374 @@
+{
+  "checkedOn": "2026-12-06",
+  "totalArticles": 162,
+  "remainingArticlesScreenedThisPass": 159,
+  "targetedRevisionsThisPass": 11,
+  "screenOnlyWithoutTargetedRevision": 148,
+  "limits": "Automated word/structure/source-link inventory is not a full factual review, plagiarism detection, copyright clearance or an AdSense approval guarantee. Dates on scoped checks do not replace old media/playback checks.",
+  "targetedChanges": [
+    {
+      "slug": "berserk-of-gluttony-season-2",
+      "beforeWords": 864,
+      "afterWords": 565,
+      "scope": "Updated the Japanese broadcast window from year-only 2027 to April 2027 using the November 11 production notice; consolidated repeated date disclaimers and FAQ answers."
+    },
+    {
+      "slug": "dual-shadow-precure-villain-heroines-anime-2027",
+      "beforeWords": 893,
+      "afterWords": 612,
+      "scope": "Removed repeated year-versus-date, streaming and watch-order caveats; retained the dated teaser-based factual limits. Direct production site could not be fetched, so no claim of newly verified cast or streaming."
+    },
+    {
+      "slug": "hello-witch-love-potion-release-date",
+      "beforeWords": 965,
+      "afterWords": 831,
+      "scope": "Rechecked the domestic on-air page, replaced prose timetable with a normalized late-night schedule table, and removed repeated plot speculation and internal review-process wording."
+    },
+    {
+      "slug": "because-i-the-true-saint-was-banished-anime-january-2027",
+      "beforeWords": 909,
+      "afterWords": 478,
+      "scope": "Rechecked the production homepage and January announcement; consolidated four appended sections that repeated the premise, source credits and unknown schedule."
+    },
+    {
+      "slug": "prisma-illya-finale-anime-2027",
+      "beforeWords": 904,
+      "afterWords": 585,
+      "scope": "Rechecked the October broadcaster notice; removed duplicated announcement/cast summaries and corrected the catch-up route to include Oath Under Snow before Licht."
+    },
+    {
+      "slug": "naruto-shadow-rising-manga",
+      "beforeWords": 1147,
+      "afterWords": 925,
+      "scope": "Added the dedicated rights-holder project page confirming the manga title; rechecked the Jump Festa stage slot and removed repeated unknown-date and cross-project summaries."
+    },
+    {
+      "slug": "kinioto-january-2027",
+      "beforeWords": 839,
+      "afterWords": 628,
+      "scope": "Replaced the mislabeled July-source link with the actual October 9 premiere notice; consolidated duplicated streaming, music and premise answers."
+    },
+    {
+      "slug": "rakuen-tsuihou-kokoro-no-resonance",
+      "beforeWords": 844,
+      "afterWords": 690,
+      "scope": "Changed elapsed November cinema/music dates to historical wording and consolidated repeated DEVA premise and overseas-availability sections; retained territorial limits."
+    },
+    {
+      "slug": "takopis-original-sin-movie",
+      "beforeWords": 842,
+      "afterWords": 405,
+      "scope": "Removed three repeated compilation-versus-sequel sections, dated the elapsed Japanese release, retired expired advance-ticket advice and linked TBS’s cinema listings."
+    },
+    {
+      "slug": "horror-collector-release-date",
+      "beforeWords": 871,
+      "afterWords": 680,
+      "scope": "Rechecked the Japanese provider page; consolidated redundant cast/source-format commentary and the repeated summary of limits."
+    },
+    {
+      "slug": "dengeki-daisy-anime-january-2027-trailer-cast",
+      "beforeWords": 1173,
+      "afterWords": 996,
+      "scope": "Updated year/month-only text to January 9, 2027 at 23:30 JST; added station-specific MBS next-calendar-day conversion, newer official PV link, and a dated distinction between TV and streaming."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "a-certain-dark-item-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1229,
+      "paragraphs": 16,
+      "externalProseLinks": 12
+    },
+    {
+      "slug": "a-pen-handcuffs-common-law-marriage-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1223,
+      "paragraphs": 22,
+      "externalProseLinks": 11
+    },
+    {
+      "slug": "ace-of-diamond-second-season",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 770,
+      "paragraphs": 13,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "aikatsu-stars-hoshiboshi-no-progress-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 927,
+      "paragraphs": 14,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "akane-banashi-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 908,
+      "paragraphs": 20,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "anime-crusaders-x-codes",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1201,
+      "paragraphs": 16,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "anime-crusaders-x-tier-list",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1198,
+      "paragraphs": 15,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "anime-expeditions-codes",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1344,
+      "paragraphs": 25,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "anime-frontier-2026-crunchyroll-premieres-schedule",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1196,
+      "paragraphs": 14,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "anime-mysterious-codes-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 806,
+      "paragraphs": 13,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "anime-news-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 861,
+      "paragraphs": 18,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "anime-releasing-december-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1597,
+      "paragraphs": 27,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "anime-releasing-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1557,
+      "paragraphs": 23,
+      "externalProseLinks": 19
+    },
+    {
+      "slug": "anime-releasing-november-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1214,
+      "paragraphs": 24,
+      "externalProseLinks": 13
+    },
+    {
+      "slug": "anime-vs-anime-codes",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1393,
+      "paragraphs": 24,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "aoashi-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 827,
+      "paragraphs": 12,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "aoharu-once-more-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1254,
+      "paragraphs": 19,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "apothecary-diaries-movie",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 826,
+      "paragraphs": 14,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "apothecary-diaries-season-3",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1609,
+      "paragraphs": 33,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "ascendance-of-a-bookworm-part-4",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1273,
+      "paragraphs": 23,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "bass-x-machina-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1334,
+      "paragraphs": 23,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "because-i-the-true-saint-was-banished-anime-january-2027",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 416,
+      "paragraphs": 13,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "berserk-of-gluttony-season-2",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 505,
+      "paragraphs": 13,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "black-clover-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 954,
+      "paragraphs": 19,
+      "externalProseLinks": 10
+    },
+    {
+      "slug": "bleach-thousand-year-blood-war-graniph-collection-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 939,
+      "paragraphs": 14,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "bleach-thousand-year-blood-war-the-last-pv-episodes-49-50",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 925,
+      "paragraphs": 12,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "bless-anime-akiharu-nakano-koki-uchiyama-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1248,
+      "paragraphs": 17,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "blue-box-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 890,
+      "paragraphs": 19,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "bocchi-the-rock-starry-footprints-movie",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1417,
+      "paragraphs": 24,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "chao-uk-ireland-cinema-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1218,
+      "paragraphs": 19,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "charisma-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1152,
+      "paragraphs": 23,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "chitose-ramune-bottle-cour-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 970,
+      "paragraphs": 9,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "classroom-of-the-elite-season-5-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1263,
+      "paragraphs": 22,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "cosmoship-yamato-root-2199",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 971,
+      "paragraphs": 12,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "cyberpunk-edgerunners-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 878,
+      "paragraphs": 19,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "d-anime-store-81-fall-2026-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 773,
+      "paragraphs": 16,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "dandivine-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 921,
+      "paragraphs": 12,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "dark-machine-the-animation",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 872,
+      "paragraphs": 17,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "dark-summoner-omake-shorts-watch-order",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1252,
+      "paragraphs": 17,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "death-stranding-isolations-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1220,
+      "paragraphs": 21,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "delicious-in-dungeon-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 847,
+      "paragraphs": 18,
+      "externalProseLinks": 12
+    },
+    {
+      "slug": "demons-crest-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1534,
+      "paragraphs": 23,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "dengeki-daisy-anime-january-2027-trailer-cast",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 599,
+      "paragraphs": 14,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "detective-is-already-dead-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 957,
+      "paragraphs": 12,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "dr-stone-terraforming-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 925,
+      "paragraphs": 19,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "dragon-ball-super-beerus",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1231,
+      "paragraphs": 18,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "dreamland-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 846,
+      "paragraphs": 13,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "dual-shadow-precure-villain-heroines-anime-2027",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 577,
+      "paragraphs": 11,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "eleceed-anime-april-2027-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 815,
+      "paragraphs": 16,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "evangelion-netflix-release-date-watch-order",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 891,
+      "paragraphs": 15,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "fall-2026-anime-calendar",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 901,
+      "paragraphs": 18,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "firefly-wedding",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 799,
+      "paragraphs": 15,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "fledgling-demon-lords-starter-shop",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1308,
+      "paragraphs": 21,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "fool-night-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1200,
+      "paragraphs": 22,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "frieren-season-3-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 830,
+      "paragraphs": 15,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "full-clearing-another-world-zero-believers-premiere",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 934,
+      "paragraphs": 14,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "getting-shots-on-a-frying-pan-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1224,
+      "paragraphs": 17,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "ghost-of-tsushima-legends-anime-2028",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 758,
+      "paragraphs": 15,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "glasses-with-a-chance-of-delinquent-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1331,
+      "paragraphs": 27,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "granite-waves-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1261,
+      "paragraphs": 24,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "grotesqqque-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 960,
+      "paragraphs": 10,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "haru-to-gen-anime-january-4-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 825,
+      "paragraphs": 15,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "hello-witch-love-potion-release-date",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 737,
+      "paragraphs": 15,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "hiragi-san-house-of-vampires-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1327,
+      "paragraphs": 21,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "hirayasumi-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1247,
+      "paragraphs": 17,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "horror-collector-release-date",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 638,
+      "paragraphs": 12,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "i-got-a-cheat-skill-season-2-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 941,
+      "paragraphs": 16,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "i-lost-my-adventurers-license-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 816,
+      "paragraphs": 24,
+      "externalProseLinks": 10
+    },
+    {
+      "slug": "iceblade-sorcerer-ii",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 841,
+      "paragraphs": 17,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "ijihaji-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1171,
+      "paragraphs": 21,
+      "externalProseLinks": 10
+    },
+    {
+      "slug": "im-looking-for-a-zombie",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 919,
+      "paragraphs": 10,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "in-a-world-full-of-zombies-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 828,
+      "paragraphs": 19,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "inherit-the-winds-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 943,
+      "paragraphs": 18,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "iruma-kun-irumafia-edition-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1427,
+      "paragraphs": 24,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "jirai-girl-chihara-san-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 824,
+      "paragraphs": 17,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "jump-festa-2027-schedule-dates-streaming",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 925,
+      "paragraphs": 18,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "kagurabachi-anime-world-tour-finale",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 769,
+      "paragraphs": 15,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "kinioto-january-2027",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 562,
+      "paragraphs": 18,
+      "externalProseLinks": 10
+    },
+    {
+      "slug": "laid-off-cheat-granting-mage",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 819,
+      "paragraphs": 16,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "le-college-noir-season-2-trailer-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1297,
+      "paragraphs": 24,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "live-action-firefly-wedding-tv-drama-announced-for-2027-a1ac1e86",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 868,
+      "paragraphs": 15,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "love-live-hasunosora-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 713,
+      "paragraphs": 16,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "made-in-abyss-awakening-mystery-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1290,
+      "paragraphs": 20,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "maebashi-witches-emoemories-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 876,
+      "paragraphs": 15,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "magic-knight-rayearth-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 490,
+      "paragraphs": 13,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "manchuria-opium-squad-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 942,
+      "paragraphs": 12,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "mashle-season-3-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 854,
+      "paragraphs": 18,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "medaka-kuroiwa-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1118,
+      "paragraphs": 20,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "medalist-movie-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 904,
+      "paragraphs": 20,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "mercedes-and-the-waning-moon-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1453,
+      "paragraphs": 24,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "minami-ke-season-5-korekara-release-date-watch-order",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1235,
+      "paragraphs": 16,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "mobile-suit-gundam-seed-freedom-zero-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 786,
+      "paragraphs": 15,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "ms-isshiki-wants-to-know-about-love",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1362,
+      "paragraphs": 23,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "multi-mind-mayhem-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1253,
+      "paragraphs": 18,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "murcielago-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 879,
+      "paragraphs": 16,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "my-crushs-crush-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1314,
+      "paragraphs": 18,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "my-death-flags-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1223,
+      "paragraphs": 16,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "my-happy-marriage-special-episodes",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 938,
+      "paragraphs": 16,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "nanatsuya-shinobu-jewelry-box-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1255,
+      "paragraphs": 19,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "naruto-ninku-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 827,
+      "paragraphs": 18,
+      "externalProseLinks": 11
+    },
+    {
+      "slug": "naruto-shadow-rising-manga",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 617,
+      "paragraphs": 10,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "netflix-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 871,
+      "paragraphs": 16,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "nia-liston-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 825,
+      "paragraphs": 14,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "ninja-skooler-pilot-film-where-to-watch",
+      "status": "targeted_revision_previous_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 811,
+      "paragraphs": 11,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "ninjago-embers-ashes-release-date-watch-order",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1348,
+      "paragraphs": 18,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "no-clipping-my-way-to-supremacy-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1434,
+      "paragraphs": 29,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "noa-is-my-senior-anime-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 783,
+      "paragraphs": 18,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "now-that-we-draw-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 756,
+      "paragraphs": 14,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "nues-exorcist-anime-summer-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 952,
+      "paragraphs": 16,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "one-piece-elbaph-arc-english-dub-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 798,
+      "paragraphs": 19,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "one-punch-man-season-3-part-2-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 870,
+      "paragraphs": 19,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "orochi-seventh-echoes-pilot-where-to-watch",
+      "status": "targeted_revision_previous_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 704,
+      "paragraphs": 12,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "otherworldly-munchkin-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1165,
+      "paragraphs": 22,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "otome-heroines-fight-for-survival-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 954,
+      "paragraphs": 13,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "oyatsu-shiba-where-to-watch-youtube",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1198,
+      "paragraphs": 17,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "paw-palaces-creditless-ending-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 904,
+      "paragraphs": 18,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "pok-mon-horizons-anime-unseals-treasures-of-ruin-in-latest-wonder-a6b9d2d5",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 844,
+      "paragraphs": 17,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "pokemon-horizons-season-4-wonders-ahead",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 766,
+      "paragraphs": 15,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "prisma-illya-finale-anime-2027",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 519,
+      "paragraphs": 13,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "psyren-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 807,
+      "paragraphs": 15,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "rainy-day-serenade-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1224,
+      "paragraphs": 17,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "rakuen-tsuihou-kokoro-no-resonance",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 623,
+      "paragraphs": 15,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "ramparts-of-ice-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1626,
+      "paragraphs": 33,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "ranma-season-3",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 899,
+      "paragraphs": 13,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "reborn-space-mercenary",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 815,
+      "paragraphs": 14,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "record-of-a-fallen-vampire-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 862,
+      "paragraphs": 13,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "red-riding-hood-detective-story",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 789,
+      "paragraphs": 17,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "reincarnated-as-a-sword-season-2-english-dub-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 810,
+      "paragraphs": 18,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "reincarnated-goblin",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 840,
+      "paragraphs": 13,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "returners-magic-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 875,
+      "paragraphs": 11,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "romelia-war-chronicle",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 947,
+      "paragraphs": 16,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "sakamoto-days-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 887,
+      "paragraphs": 18,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "sasaki-and-peeps-season-2-anime-shares-creditless-opening-and-end-a03f04c7",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 876,
+      "paragraphs": 19,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "sasaki-and-peeps-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 894,
+      "paragraphs": 12,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "sekiro-no-defeat-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 926,
+      "paragraphs": 14,
+      "externalProseLinks": 7
+    },
+    {
+      "slug": "shangri-la-frontier-season-3-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 976,
+      "paragraphs": 17,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "skip-and-loafer-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1264,
+      "paragraphs": 18,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "spirit-circle-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1286,
+      "paragraphs": 25,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "sss-class-revival-hunter-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 766,
+      "paragraphs": 18,
+      "externalProseLinks": 9
+    },
+    {
+      "slug": "suikoden-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 958,
+      "paragraphs": 14,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "takopis-original-sin-movie",
+      "status": "targeted_revision_this_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 343,
+      "paragraphs": 11,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "tale-secret-saint",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 872,
+      "paragraphs": 18,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "tank-chair-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 967,
+      "paragraphs": 15,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "tensei-elf-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1352,
+      "paragraphs": 24,
+      "externalProseLinks": 10
+    },
+    {
+      "slug": "the-boxer-anime-announcement",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 830,
+      "paragraphs": 14,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "the-dangers-in-my-heart-season-3",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1159,
+      "paragraphs": 19,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "the-fable-season-2-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 899,
+      "paragraphs": 21,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "the-moon-on-a-rainy-night-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 813,
+      "paragraphs": 19,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "the-one-later-on-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1357,
+      "paragraphs": 25,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "the-one-piece-netflix-february-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 916,
+      "paragraphs": 15,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "tokyo-revengers-war-three-titans",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 792,
+      "paragraphs": 19,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "tsugumi-project-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1212,
+      "paragraphs": 19,
+      "externalProseLinks": 2
+    },
+    {
+      "slug": "vermilion-mask-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 823,
+      "paragraphs": 17,
+      "externalProseLinks": 5
+    },
+    {
+      "slug": "vertex-force-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1205,
+      "paragraphs": 21,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "votoms-gray-witch-part-1",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 838,
+      "paragraphs": 13,
+      "externalProseLinks": 3
+    },
+    {
+      "slug": "walking-home-with-you-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 811,
+      "paragraphs": 15,
+      "externalProseLinks": 1
+    },
+    {
+      "slug": "welsh-shedar-episode-1-english-dub",
+      "status": "targeted_revision_previous_pass",
+      "sourceReviewRecord": true,
+      "proseWords": 1321,
+      "paragraphs": 18,
+      "externalProseLinks": 8
+    },
+    {
+      "slug": "where-to-watch-one-piece",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": false,
+      "proseWords": 1421,
+      "paragraphs": 25,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "witch-on-the-holy-night-movie",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 878,
+      "paragraphs": 10,
+      "externalProseLinks": 0
+    },
+    {
+      "slug": "worlds-strongest-witch",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 822,
+      "paragraphs": 17,
+      "externalProseLinks": 6
+    },
+    {
+      "slug": "wound-and-bandage-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1266,
+      "paragraphs": 17,
+      "externalProseLinks": 4
+    },
+    {
+      "slug": "yumeneko-connect-anime-announcement",
+      "status": "automated_screen_only",
+      "sourceReviewRecord": true,
+      "proseWords": 1047,
+      "paragraphs": 24,
+      "externalProseLinks": 8
+    }
+  ]
+}

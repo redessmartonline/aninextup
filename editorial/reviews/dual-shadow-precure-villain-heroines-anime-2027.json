@@ -2,7 +2,7 @@
   "intent": "Can a newcomer start with Dual Shadow?",
   "keyword": "Dual Shadow Precure Anime: 2027 Release Date & Official Teaser",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 893,
+  "editorialWords": 612,
   "cover": {
     "path": "/assets/images/external/27277b3aa3c3af637a5004c6465fd3d314cc5ef0c81bd25e84fc0b77ab9475f6.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/27277b3aa3c3af637a5004c6465fd3d314cc5ef0c81bd25e84fc0b77ab9475f6.webp",
@@ -16,5 +16,7 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Removed repeated year-versus-date, streaming and watch-order caveats; retained the dated teaser-based factual limits. Direct production site could not be fetched, so no claim of newly verified cast or streaming."
 }

@@ -2,7 +2,7 @@
   "intent": "How to put FINALE in the right place on a Fate watchlist",
   "keyword": "Prisma Illya FINALE: 2027 Release, Cast & Broadcast Update",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 904,
+  "editorialWords": 585,
   "cover": {
     "path": "/assets/images/external/bc2edb554b60a9a865476c50863585cf7cb8d383b9cb61c90d741e503ab601fd.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/bc2edb554b60a9a865476c50863585cf7cb8d383b9cb61c90d741e503ab601fd.webp",
@@ -16,5 +16,16 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Rechecked the October broadcaster notice; removed duplicated announcement/cast summaries and corrected the catch-up route to include Oath Under Snow before Licht.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://prisma-illya.jp/portal/archives/5752",
+      "https://anime.prisma-illya.jp/movie/sekka/"
+    ],
+    "scope": "Rechecked the October broadcaster notice; removed duplicated announcement/cast summaries and corrected the catch-up route to include Oath Under Snow before Licht.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }

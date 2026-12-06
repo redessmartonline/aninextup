@@ -2,7 +2,7 @@
   "intent": "How to plan for Japan's premiere and your own Crunchyroll listing",
   "keyword": "The Guy She Was Interested In Wasn't a Guy at All Anime: January 8, 2027 Premiere and Trailer",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 839,
+  "editorialWords": 628,
   "cover": {
     "path": "/assets/images/external/99fbfec880dcfc504af68ed52347f26f961369a39bdd388d31b06615fdaf40fd.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/99fbfec880dcfc504af68ed52347f26f961369a39bdd388d31b06615fdaf40fd.webp",
@@ -16,5 +16,16 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Replaced the mislabeled July-source link with the actual October 9 premiere notice; consolidated duplicated streaming, music and premise answers.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-06",
+    "sources": [
+      "https://kinioto-anime.com/news/?article_id=71451",
+      "https://kinioto-anime.com/news/?article_id=70767"
+    ],
+    "scope": "Replaced the mislabeled July-source link with the actual October 9 premiere notice; consolidated duplicated streaming, music and premise answers.",
+    "limits": "Only the specified claims were rechecked. Existing media hashes and historical playback/language checks are unchanged."
+  }
 }
