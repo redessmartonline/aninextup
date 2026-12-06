@@ -43,4 +43,15 @@ class PolicyPreparationTests(unittest.TestCase):
             self.assertNotIn('<img', result)
             self.assertNotIn('fallback.svg', result)
 
+    def test_generated_cover_is_not_described_as_official_still(self):
+        spec = importlib.util.spec_from_file_location('media_labels', ROOT / 'scripts/prepare_public_media.py')
+        media = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(media)
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / 'guide.html'
+            page.write_text('<p>The image above is a still from the official PV, not a mislabeled key visual.</p>')
+            media.prepare(page)
+            self.assertIn('original editorial illustration', page.read_text())
+            self.assertNotIn('image above is a still', page.read_text())
+
 if __name__ == '__main__': unittest.main()

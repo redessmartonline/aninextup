@@ -86,6 +86,10 @@ def prepare(path):
             content,
             flags=re.I | re.S,
         )
+        # Descriptions of retired source images must not label generated covers as official.
+        retired_descriptions = {'No new Season 2 promotional video is linked in that announcement, so the artwork above belongs to that release-window update.': 'No new Season 2 promotional video is linked in that announcement. Its teaser artwork belongs to that release-window update.', "The image above is the production's official social preview for this specific project, rather than artwork from an older film.": 'The cover on AniNextUp is an original editorial illustration, not the production’s promotional visual.', 'The image above is a still from the official PV, not a mislabeled key visual.': 'The AniNextUp cover is an original editorial illustration. The production’s visual is available at the official source linked above.', 'The poster below opens the original official video.': 'The YouTube link below opens the promotional video on its original service.', 'The image above is official character artwork sourced from the production website; to see the newly announced full key visual, visit the': 'To see the newly announced full key visual, visit the', 'The promotional artwork above also carries the January 2027 window.': 'The announcement’s promotional artwork also carries the January 2027 window.', 'The dated promotional artwork above provides the same Japanese opening date.': 'The production’s dated promotional artwork provides the same Japanese opening date.'}
+        for old, new in retired_descriptions.items():
+            content = content.replace(old, new)
         content = content.replace("The official promotional trailer embedded below", "The linked official promotional trailer")
         content = content.replace("The player loads after a click and does not start automatically.", "The link opens the video on its original service.")
         content = content.replace("embedded player below", "video link below")

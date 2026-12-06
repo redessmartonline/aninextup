@@ -34,3 +34,5 @@ Targeted checks cover ad exclusion, repeatable consent preparation, cast-table c
 Streaming update: https://news.hidive.com/2026/12/4/the-dangers-in-my-heart-returns-for-season-3-on-hidive-in-april-2027 ; cross-checked against https://anitrendz.net/news/2026/12/04/hidive-to-stream-the-dangers-in-my-heart-season-3-in-spring-2027/
 
 Google API implementation reference: https://developers.google.com/funding-choices/fc-api-docs
+
+The final prepared-text scan also identified seven retired official-image descriptions (Delicious in Dungeon, Prisma Illya, One-Punch Man, World’s Strongest Witch, Noa Is My Senior, Akane-banashi and Medalist). Public preparation now corrects those descriptions so they do not label the generated cover as an official still or visual. A regression check covers this distinction.
