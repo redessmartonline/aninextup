@@ -17,6 +17,8 @@
     "imageUrl": "https://i.ytimg.com/vi/dipjaCmYris/hqdefault.jpg",
     "sha256": "f27ae34e0e5188c9c811799c5d208ded500a6cf0944fe121960983afdc5ab66e"
   },
-  "editorialWords": 1484,
-  "updateNote": "Search Console guided revision: clearer viewing answer and current release status; original publication date retained."
+  "editorialWords": 1631,
+  "updateNote": "Search Console guided revision: clearer viewing answer and current release status; original publication date retained.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

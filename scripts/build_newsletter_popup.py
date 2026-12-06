@@ -1,4 +1,4 @@
-"""Render the newsletter signup dialog in the shared public page build."""
+"""Render an optional newsletter dialog opened only by the reader."""
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -34,6 +34,8 @@ def render(source):
     source = re.sub(r'<dialog id="newsletter-popup".*?</dialog>\n?', '', source, flags=re.S)
     source = re.sub(r'<link\b[^>]*href="[^"]*assets/newsletter-popup\.css(?:\?[^"]*)?"[^>]*>\n?', '', source)
     source = re.sub(r'<script\b[^>]*src="[^"]*assets/newsletter\.js(?:\?[^"]*)?"[^>]*></script>\n?', '', source)
+    source = re.sub(r'<p data-newsletter-entry>.*?</p>', '', source, flags=re.S)
+    source = source.replace('</footer>', '<p data-newsletter-entry><button type="button" class="analytics-settings" data-newsletter-open>Subscribe to newsletter</button></p></footer>', 1)
     css = f'<link rel="stylesheet" href="{asset("newsletter-popup.css")}">\n'
     source = source.replace('</head>', css + '</head>', 1)
     component = DIALOG.lstrip() + f'<script defer src="{asset("newsletter.js")}"></script>\n'

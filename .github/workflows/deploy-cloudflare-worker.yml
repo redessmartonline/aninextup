@@ -14,6 +14,8 @@ on:
       - "db/**"
       - "scripts/optimize_public_covers.py"
       - "tests/test_lossless_covers.py"
+      - "tests/test_policy_fixes.py"
+      - "tests/test_policy_fixes.cjs"
       - "scripts/check_worker_bundle.py"
       - "tests/test_worker_bundle.py"
       - "scripts/prepare_newsletter_db.mjs"
@@ -83,6 +85,8 @@ jobs:
 
       - name: Enforce editorial media review before deployment
         run: |
+          python -m unittest discover -s tests -p test_policy_fixes.py
+          node tests/test_policy_fixes.cjs
           python -m unittest discover -s tests -p test_worker_bundle.py
           python -m unittest discover -s tests -p test_publication_media.py
           python scripts/check_publication_media.py

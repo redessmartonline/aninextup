@@ -1,29 +1,16 @@
 (() => {
   const popup = document.getElementById('newsletter-popup');
-  const sessionKey = 'aninextup-newsletter-shown';
-  let showPopup = Boolean(popup?.showModal);
-  if (showPopup) {
-    try {
-      showPopup = !sessionStorage.getItem(sessionKey);
-    } catch {
-      // The signup still works when the browser blocks storage.
-    }
-  }
-
+  const canOpen = Boolean(popup?.showModal);
   const forms = [
     document.getElementById('newsletter-signup'),
-    showPopup ? document.getElementById('newsletter-popup-signup') : null,
+    document.getElementById('newsletter-popup-signup'),
   ].filter(Boolean);
   if (!forms.length) return;
-
-  if (showPopup) {
+  if (canOpen) {
     popup.querySelector('[data-newsletter-dismiss]').addEventListener('click', () => popup.close());
-    popup.showModal();
-    try {
-      sessionStorage.setItem(sessionKey, '1');
-    } catch {
-      // A blocked storage write does not interrupt signup.
-    }
+    document.querySelectorAll('[data-newsletter-open]').forEach(button => {
+      button.addEventListener('click', () => popup.showModal());
+    });
   }
 
   const availability = fetch('/api/newsletter/status', {cache: 'no-store'}).then(response => {

@@ -6,7 +6,7 @@
     "Does it have English subtitles?",
     "Is there a full anime series?"
   ],
-  "editorialWords": 1245,
+  "editorialWords": 1241,
   "verifiedOn": "2026-11-07",
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000011.000141283.html",
@@ -39,5 +39,7 @@
     "channel": "BLUE RIGHTS channel",
     "uploadDate": "2026-11-05T17:00:08-08:00",
     "verification": "Matched the official announcement with YouTube watch metadata. Public and embeddable, 537 seconds, Japanese automatic captions only. Press artwork matches the official video thumbnail."
-  }
+  },
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

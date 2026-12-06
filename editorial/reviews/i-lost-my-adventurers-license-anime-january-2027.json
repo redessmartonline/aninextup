@@ -2,7 +2,7 @@
   "intent": "Why Douglas and Rabi are the best identifiers for this adaptation",
   "keyword": "I Lost My Adventurer's License Anime: January 2027 Premiere, Trailer and Cast",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 901,
+  "editorialWords": 896,
   "cover": {
     "path": "/assets/images/external/44d2d21d622186715e5b201f8af36921d5b052149f807c3a086570596e9e4b32.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/44d2d21d622186715e5b201f8af36921d5b052149f807c3a086570596e9e4b32.webp",
@@ -16,5 +16,7 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

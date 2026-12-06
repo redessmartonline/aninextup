@@ -26,5 +26,7 @@
     "status": "available",
     "youtubeId": "bf6XcU3uL9I",
     "channel": "Toaru Project"
-  }
+  },
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

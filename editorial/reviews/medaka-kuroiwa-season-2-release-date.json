@@ -16,5 +16,7 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed duplicated internal HTTP/search-service commentary; preserved the dated source check and regional playback limitation."
+  "copyEdit": "Removed duplicated internal HTTP/search-service commentary; preserved the dated source check and regional playback limitation.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

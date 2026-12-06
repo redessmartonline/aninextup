@@ -51,6 +51,13 @@ def prepare(path):
     original = path.read_text(encoding="utf-8")
     content = original
     if path.suffix == ".html":
+        def cast_table(match):
+            rows = re.findall(r'<figcaption><strong>(.*?)</strong><span>(.*?)</span></figcaption>', match[0], re.S)
+            if not rows:
+                return ''
+            body = ''.join('<tr><td>' + name + '</td><td>' + actor + '</td></tr>' for name, actor in rows)
+            return '<section class="character-roster" aria-labelledby="character-gallery-heading"><h3 id="character-gallery-heading">Japanese voice cast</h3><table><thead><tr><th>Character</th><th>Japanese voice actor</th></tr></thead><tbody>' + body + '</tbody></table><p>Japanese voice credits from the linked official cast announcement; these credits do not establish an English dub.</p></section>'
+        content = re.sub(r'<section class="character-gallery"[^>]*>.*?</section>', cast_table, content, flags=re.S)
         # These credits described retired third-party illustrations, not the
         # original cover now generated for this article.
         content = re.sub(r'<p\b[^>]*class="[^"]*\bimage-credit\b[^"]*"[^>]*>.*?</p\s*>',
@@ -79,6 +86,8 @@ def prepare(path):
             content,
             flags=re.I | re.S,
         )
+        content = content.replace("The official promotional trailer embedded below", "The linked official promotional trailer")
+        content = content.replace("The player loads after a click and does not start automatically.", "The link opens the video on its original service.")
         content = content.replace("embedded player below", "video link below")
         content = content.replace("player below", "video link below")
         content = content.replace("is embedded below", "is linked below")

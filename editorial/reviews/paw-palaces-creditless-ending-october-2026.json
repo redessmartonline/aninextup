@@ -2,7 +2,7 @@
   "intent": "What a creditless ending lets you see",
   "keyword": "Paw & Palaces Releases Creditless Ending Video Featuring “Chill Choose!”",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 973,
+  "editorialWords": 972,
   "cover": {
     "path": "/assets/images/external/17de23c251229efcc024b88e625d12c490bbed6340cb34308865d75fe03681a2.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/17de23c251229efcc024b88e625d12c490bbed6340cb34308865d75fe03681a2.webp",
@@ -16,5 +16,7 @@
     "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

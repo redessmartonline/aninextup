@@ -32,7 +32,7 @@ assert.ok(!current.includes('· Crunchyroll'));
 const nodes={};for(const id of ['broadcast-timezone','broadcast-date','today-count','today-platforms'])nodes[id]={value:'UTC',textContent:'',addEventListener(name,fn){this[name]=fn;}};
 const list={innerHTML:'',dataset:{}};
 class FixedDate extends Date{constructor(...a){super(...(a.length?a:['2026-11-05T16:00:00Z']));}}
-const context={window:{},document:{querySelector:selector=>selector==='[data-verified-broadcasts]'?list:{content:''},getElementById:id=>nodes[id],addEventListener(){},hidden:false},Date:FixedDate,Intl,setInterval(){}};
+const context={window:{},document:{querySelector:selector=>selector==='[data-verified-broadcasts]'?list:selector==='meta[name="description"]'?{content:''}:null,getElementById:id=>nodes[id],addEventListener(){},hidden:false},Date:FixedDate,Intl,setInterval(){}};
 vm.runInNewContext(fs.readFileSync(require.resolve('../assets/verified-broadcasts.js'),'utf8'),context);
 assert.equal(nodes['today-count'].textContent,'4');
 nodes['broadcast-timezone'].value='Asia/Tokyo';nodes['broadcast-timezone'].change();

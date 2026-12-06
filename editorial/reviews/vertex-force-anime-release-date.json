@@ -4,7 +4,7 @@
   "verifiedOn": "2026-11-26",
   "reviewScope": "Copy and media-input review; compiled production uses the separately audited original cover registry.",
   "factualVerifiedOn": "2026-10-30",
-  "editorialWords": 1239,
+  "editorialWords": 1236,
   "sources": [
     "https://vertexforce.jp/"
   ],
@@ -28,5 +28,7 @@
     "imageUrl": "https://aninextup.com/assets/article-covers/vertex-force-anime-release-date.png",
     "sha256": "5659e16294d549e1a68b64a8659d0360d32d8f62b034db66d43968b7566ceb5c",
     "verification": "Video reference retained from the existing source page; production publishes only an external link with no copied thumbnail or video player."
-  }
+  },
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }

@@ -6,14 +6,16 @@
     "What does the teaser show?",
     "Do I need to watch the movie?"
   ],
-  "editorialWords": 1256,
+  "editorialWords": 1148,
   "verifiedOn": "2026-11-05",
   "sources": [
     "https://bokuyaba-anime.com/news/detail/?id=1137059",
     "https://bokuyaba-anime.com/",
     "https://bokuyaba-anime.com/onair/",
     "https://shin-ei-animation.jp/works/movie_bokuyaba/",
-    "https://sevenseasentertainment.com/series/the-dangers-in-my-heart/"
+    "https://sevenseasentertainment.com/series/the-dangers-in-my-heart/",
+    "https://news.hidive.com/2026/12/4/the-dangers-in-my-heart-returns-for-season-3-on-hidive-in-april-2027",
+    "https://anitrendz.net/news/2026/12/04/hidive-to-stream-the-dangers-in-my-heart-season-3-in-spring-2027/"
   ],
   "limits": [
     "April 2027 applies to Japanese television. Exact day and international streaming are pending."
@@ -40,5 +42,7 @@
     "channel": "TV Asahi Animation",
     "uploadDate": "2026-11-05T07:00:19-08:00",
     "verification": "ID matched production announcement, YouTube oEmbed and original upload. YouTube returned playability status OK; full playback not tested."
-  }
+  },
+  "revisionOn": "2026-12-06",
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
 }
