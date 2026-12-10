@@ -1,0 +1,32 @@
+{
+  "intent": "Find newer attributed code reports and resolve spelling and interface questions.",
+  "keyword": "Anime vs Anime Codes: Reports, Rewards & Redeem Help",
+  "verifiedOn": "2026-12-10",
+  "cover": {
+    "path": "/assets/images/covers/anime-vs-anime-official-roblox.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/fbd7b087770fa586e5ea3f40b08949b4a0451e07/assets/images/covers/anime-vs-anime-official-roblox.webp",
+    "sourceUrl": "https://www.roblox.com/games/80007766855741/Anime-vs-Anime",
+    "sha256": "7498e941aeb94e5d6de8bd78262a469fa488be524116c6145b9dc5d9ac01a1cb",
+    "credit": "Archived source artwork identity only; reuse permission not established. Not deployed: production uses the existing provenance-recorded original cover.",
+    "verification": "Identified and hashed the existing repository raster. This record does not clear third-party copyright or authorize publication of this archived file."
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.roblox.com/games/80007766855741/Anime-vs-Anime",
+    "reason": "This revision deliberately links source pages and official previews without embedding a video player. This does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-10",
+  "revisionScope": "Replaced the November-only featured list with six attributed newer reports, removed the claimed total of working codes, separated source snapshot disagreement and retained spelling conflicts without inventing a successful redemption.",
+  "editorialWords": 501,
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-10",
+    "sources": [
+      "https://www.roblox.com/games/80007766855741/Anime-vs-Anime",
+      "https://www.game.guide/roblox-codes/anime-vs-anime",
+      "https://rocodes.gg/codes/anime-vs-anime",
+      "https://progameguides.com/roblox/anime-vs-anime-codes/"
+    ],
+    "scope": "Replaced the November-only featured list with six attributed newer reports, removed the claimed total of working codes, separated source snapshot disagreement and retained spelling conflicts without inventing a successful redemption.",
+    "limits": "Source review only; no private account, live redemption, player-language or regional playback test. Archived source images remain excluded from production."
+  }
+}

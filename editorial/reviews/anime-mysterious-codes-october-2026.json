@@ -1,8 +1,8 @@
 {
-  "intent": "How to test a reported code without losing track of the result",
-  "keyword": "Anime Mysterious Codes (October 2026): Reports & Redemption Guide",
+  "intent": "Identify current code reports, their evidence limits and the correct redemption route.",
+  "keyword": "Anime Mysterious Codes: Reports & Redemption Guide",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 886,
+  "editorialWords": 499,
   "cover": {
     "path": "/assets/images/anime-mysterious-official-roblox.jpg",
     "imageUrl": "https://aninextup.com/assets/images/anime-mysterious-official-roblox.jpg",
@@ -13,8 +13,21 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://www.roblox.com/games/117949143041402/Anime-Mysterious",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This revision deliberately links source pages and official previews without embedding a video player. This does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-10",
+  "revisionScope": "Compared newer Roblox Den and Bloxarchive reports against their public pages, highlighted BIGCODE reward disagreement and removed repeated code advice. Featured entries are reports, not live-tested grants.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-10",
+    "sources": [
+      "https://www.roblox.com/games/117949143041402/Anime-Mysterious",
+      "https://robloxden.com/game-codes/anime-mysterious",
+      "https://beebom.com/anime-mysterious-codes/",
+      "https://bloxarchive.com/anime-mysterious-codes"
+    ],
+    "scope": "Compared newer Roblox Den and Bloxarchive reports against their public pages, highlighted BIGCODE reward disagreement and removed repeated code advice. Featured entries are reports, not live-tested grants.",
+    "limits": "Source review only; no private account, live redemption, player-language or regional playback test. Archived source images remain excluded from production."
+  }
 }

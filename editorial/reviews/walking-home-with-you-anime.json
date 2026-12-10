@@ -1,8 +1,8 @@
 {
-  "intent": "How the walk home gives the story room to change pace",
+  "intent": "Check the confirmed release scope and locate the original manga without duplicate speculation.",
   "keyword": "Walking Home with You Anime",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 881,
+  "editorialWords": 442,
   "cover": {
     "path": "/assets/images/external/312a18f25075651a32f1e84f1aba863f0dfebc3db9381f44dec37e103115f224.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/312a18f25075651a32f1e84f1aba863f0dfebc3db9381f44dec37e103115f224.webp",
@@ -13,8 +13,20 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000212.000127482.html",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This revision deliberately links source pages and official previews without embedding a video player. This does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-10",
+  "revisionScope": "Consolidated repeated April-window and sports-comeback sections; added the production-linked manga starting point, Japanese search title and a clear expiry note for old free-reading campaigns.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-10",
+    "sources": [
+      "https://prtimes.jp/main/html/rd/p/000000212.000127482.html",
+      "https://hokabiyo.com/",
+      "https://comic-action.com/episode/4856001361584756651"
+    ],
+    "scope": "Consolidated repeated April-window and sports-comeback sections; added the production-linked manga starting point, Japanese search title and a clear expiry note for old free-reading campaigns.",
+    "limits": "Source review only; no private account, live redemption, player-language or regional playback test. Archived source images remain excluded from production."
+  }
 }

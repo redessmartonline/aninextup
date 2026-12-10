@@ -1,0 +1,32 @@
+{
+  "intent": "Find the current Netflix viewing route, release format, premise and production credits.",
+  "keyword": "Fool Night Release Date: November 26 on Netflix",
+  "verifiedOn": "2026-12-10",
+  "cover": {
+    "path": "/assets/images/external/1a6702c920649f1624933a5e78133acb7f21d6584de19a1c2d30b9e6d0732efd.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/fbd7b087770fa586e5ea3f40b08949b4a0451e07/assets/images/external/1a6702c920649f1624933a5e78133acb7f21d6584de19a1c2d30b9e6d0732efd.webp",
+    "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81991076",
+    "sha256": "146113a99af2494ef5ba41cc9082b1710a59e6feed51466e451abce7f05264e5",
+    "credit": "Archived source artwork identity only; reuse permission not established. Not deployed: production uses the existing provenance-recorded original cover.",
+    "verification": "Identified and hashed the existing repository raster. This record does not clear third-party copyright or authorize publication of this archived file."
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://about.netflix.com/en/news/for-how-much-would-you-become-a-flower-a-netflix-series-fool-night-main-trailer-key-art-debut",
+    "reason": "This revision deliberately links source pages and official previews without embedding a video player. This does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-10",
+  "revisionScope": "Replaced six repeated launch-date paragraphs with one elapsed-release answer; consolidated plot/format questions and added a concise production table and current title-page route. No claim of playback, languages or an adaptation endpoint verified in an account.",
+  "editorialWords": 454,
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-10",
+    "sources": [
+      "https://about.netflix.com/en/news/for-how-much-would-you-become-a-flower-a-netflix-series-fool-night-main-trailer-key-art-debut",
+      "https://media.netflix.com/en/only-on-netflix/81991076",
+      "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-november-20-2026?inapp=true",
+      "https://netflix.com/foolnight"
+    ],
+    "scope": "Replaced six repeated launch-date paragraphs with one elapsed-release answer; consolidated plot/format questions and added a concise production table and current title-page route. No claim of playback, languages or an adaptation endpoint verified in an account.",
+    "limits": "Source review only; no private account, live redemption, player-language or regional playback test. Archived source images remain excluded from production."
+  }
+}

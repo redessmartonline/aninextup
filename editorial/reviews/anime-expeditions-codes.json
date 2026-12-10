@@ -1,0 +1,32 @@
+{
+  "intent": "Compare reported code availability, disputed rewards and redemption errors.",
+  "keyword": "Anime Expeditions Codes: Reports, Rewards & Redemption",
+  "verifiedOn": "2026-12-10",
+  "cover": {
+    "path": "/assets/images/news/anime-expeditions-official-roblox.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/fbd7b087770fa586e5ea3f40b08949b4a0451e07/assets/images/news/anime-expeditions-official-roblox.webp",
+    "sourceUrl": "https://www.roblox.com/games/84515722934860/Anime-Expeditions",
+    "sha256": "c0e0020bd54f03eafb0da9cb34dcc87ef06224c41ee4338f61d458637c2cb882",
+    "credit": "Archived source artwork identity only; reuse permission not established. Not deployed: production uses the existing provenance-recorded original cover.",
+    "verification": "Identified and hashed the existing repository raster. This record does not clear third-party copyright or authorize publication of this archived file."
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.roblox.com/games/84515722934860/Anime-Expeditions",
+    "reason": "This revision deliberately links source pages and official previews without embedding a video player. This does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-10",
+  "revisionScope": "Replaced stale October current-code table with five dated attributed reports, separated conflicting rewards/status, moved the old batch out of the current table and condensed troubleshooting. No live redemption or original Discord confirmation claimed.",
+  "editorialWords": 473,
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-10",
+    "sources": [
+      "https://www.roblox.com/games/84515722934860/Anime-Expeditions",
+      "https://robloxden.com/game-codes/anime-expeditions",
+      "https://www.destructoid.com/anime-expeditions-codes/",
+      "https://www.gamesradar.com/games/strategy/anime-expeditions-codes/"
+    ],
+    "scope": "Replaced stale October current-code table with five dated attributed reports, separated conflicting rewards/status, moved the old batch out of the current table and condensed troubleshooting. No live redemption or original Discord confirmation claimed.",
+    "limits": "Source review only; no private account, live redemption, player-language or regional playback test. Archived source images remain excluded from production."
+  }
+}

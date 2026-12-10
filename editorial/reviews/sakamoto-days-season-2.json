@@ -1,8 +1,8 @@
 {
-  "intent": "Start Season 2 from the right place",
+  "intent": "Find the updated January 18 release date and the Season 1 catch-up route.",
   "keyword": "Sakamoto Days Season 2 Release Date, Netflix, Trailer & Cast",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 928,
+  "editorialWords": 468,
   "cover": {
     "path": "/assets/images/external/821605091a2185f8e5e09f3b951d012c368ffb2e51cd248932ee46f2937285ba.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/821605091a2185f8e5e09f3b951d012c368ffb2e51cd248932ee46f2937285ba.webp",
@@ -12,9 +12,20 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://about.netflix.com/en/news/sakamoto-days-season-2-returns-january-2027",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news",
+    "reason": "This revision deliberately links source pages and official previews without embedding a video player. This does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-10",
+  "revisionScope": "Updated the release answer to January 18, 2027 from December Tudum, consolidated repeated pending-date sections and clarified Season 1 Parts 1/2, story threads and character-versus-voice-cast credits.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-10",
+    "sources": [
+      "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news",
+      "https://about.netflix.com/en/news/sakamoto-days-season-2-returns-january-2027"
+    ],
+    "scope": "Updated the release answer to January 18, 2027 from December Tudum, consolidated repeated pending-date sections and clarified Season 1 Parts 1/2, story threads and character-versus-voice-cast credits.",
+    "limits": "Source review only; no private account, live redemption, player-language or regional playback test. Archived source images remain excluded from production."
+  }
 }
