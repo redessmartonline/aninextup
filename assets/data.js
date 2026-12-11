@@ -1,5 +1,5 @@
 window.ANINEXTUP_DATA={
-updated:"2026-12-10",
+updated:"2026-12-11",
 site:{timezone:"America/Santo_Domingo",season:"Fall 2026"},
 anime:[
 {id:"evangelion-netflix-release-date-watch-order",image:"/assets/images/covers/evangelion-netflix-original.webp",title:"Evangelion on Netflix: December 18 Release & Watch Order",date:"2026-12-18",dateLabel:"December 18, 2026 · Netflix worldwide",platform:"Netflix",article:"articles/evangelion-netflix-release-date-watch-order",newsCategory:"release-news",category:"Streaming movie release",status:"confirmed"},
