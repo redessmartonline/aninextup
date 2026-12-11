@@ -1,0 +1,67 @@
+{
+  "checkedOn": "2026-12-11",
+  "targetedGuideRevisions": 3,
+  "archiveLabels": 3,
+  "changes": [
+    {
+      "slug": "the-boxer-anime-announcement",
+      "scope": "Condensed repeated date caveats and premise; compared NYCC projects without transferring other titles’ 2027 windows; added English publisher route and expired campaign boundary.",
+      "beforeWords": 882,
+      "afterWords": 407,
+      "sources": [
+        "https://yenpress.com/titles/9798400900082-the-boxer-vol-1",
+        "https://manga.line.me/product/periodic?id=Z0000747",
+        "https://www.youtube.com/watch?v=Y6pedL99rcY",
+        "https://about.webtoon.com/press-release/261",
+        "https://prtimes.jp/main/html/rd/p/000000531.000063705.html",
+        "https://www.crunchyroll.com/news/latest/2026/10/8/the-boxer-anime-adaptation-announced-trailer-staff-cast"
+      ]
+    },
+    {
+      "slug": "death-stranding-isolations-anime",
+      "scope": "Replaced repeated speculation and generic watchlist advice with project comparison, concise story/staff and qualified regional streaming guidance; removed stale embedded-player claims.",
+      "beforeWords": 1203,
+      "afterWords": 417,
+      "sources": [
+        "https://www.youtube.com/watch?v=ruIT6Xez6tw",
+        "https://www.kojimaproductions.jp/en/node/306",
+        "https://www.kojimaproductions.jp/en/ds_animation_project",
+        "https://www.kojimaproductions.jp/en/deathstranding-animation-series-announcement"
+      ]
+    },
+    {
+      "slug": "iceblade-sorcerer-ii",
+      "scope": "Changed future premiere language to historical release, consolidated late-night conversion into one table and separated historical dub notice from current untested playback.",
+      "beforeWords": 922,
+      "afterWords": 416,
+      "sources": [
+        "https://www.crunchyroll.com/news/announcements/2026/10/24/the-iceblade-sorcerer-shall-rule-the-world-season-2-english-dub-now-streaming-on-crunchyroll",
+        "https://hyouken-anime.com/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+      ]
+    },
+    {
+      "slug": "anime-news-october-2026",
+      "scope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck."
+    },
+    {
+      "slug": "anime-releasing-november-2026",
+      "scope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck."
+    },
+    {
+      "slug": "netflix-october-2026",
+      "scope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck."
+    }
+  ],
+  "limits": "Scoped improvements, not an AdSense approval or legal clearance. Archive labels do not count as complete factual reviews.",
+  "cumulativeScopedGuideRevisions": 25,
+  "remainingWithoutIndividualReview": 137,
+  "validation": {
+    "targetedPublicationPages": 6,
+    "blockingFindings": 0,
+    "preparedPages": 6,
+    "originalCoverInputsValidated": 162,
+    "testsPassed": 13,
+    "javascriptPolicyRegression": "pass"
+  }
+}

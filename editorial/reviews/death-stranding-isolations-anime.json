@@ -1,0 +1,31 @@
+{
+  "intent": "Understand the Isolations series, streaming window and distinction from Mosquito.",
+  "keyword": "Death Stranding Isolations",
+  "verifiedOn": "2026-12-11",
+  "cover": {
+    "path": "/assets/images/news/death-stranding-isolations-anime.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/7fbe2e13e8f224bfe26240183584b05fe238db07/assets/images/news/death-stranding-isolations-anime.webp",
+    "sourceUrl": "https://www.kojimaproductions.jp/en/node/306",
+    "sha256": "d9bee60aa005091e9c862627af8e9400ebcf1e4422795749d8da7bbb170cc7dc",
+    "credit": "Archived source artwork identity only; reuse permission not established. Excluded from deployment, which uses provenance-recorded original cover artwork."
+  },
+  "revisionOn": "2026-12-11",
+  "revisionScope": "Replaced repeated speculation and generic watchlist advice with project comparison, concise story/staff and qualified regional streaming guidance; removed stale embedded-player claims.",
+  "editorialWords": 417,
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.kojimaproductions.jp/en/node/306",
+    "reason": "This edition deliberately links official previews without embedding a player; this does not claim that no official video exists."
+  },
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-11",
+    "scope": "Replaced repeated speculation and generic watchlist advice with project comparison, concise story/staff and qualified regional streaming guidance; removed stale embedded-player claims.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ruIT6Xez6tw",
+      "https://www.kojimaproductions.jp/en/node/306",
+      "https://www.kojimaproductions.jp/en/ds_animation_project",
+      "https://www.kojimaproductions.jp/en/deathstranding-animation-series-announcement"
+    ],
+    "limits": "Source review only; no regional playback or private account check. Iceblade dub article returned no readable text; its earlier reference was retained without a new current-playback claim. Archived images are not cleared for reuse."
+  }
+}

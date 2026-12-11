@@ -2,7 +2,7 @@
   "intent": "Should you read the webtoon or wait for the anime?",
   "keyword": "The Boxer Anime: Release Date, Cast, Studios & Teaser",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 882,
+  "editorialWords": 407,
   "cover": {
     "path": "/assets/images/external/5f0f18fadb4aea8a4f186612b0a889f6631bec52e71aac3b961f406e8fe0863a.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/5f0f18fadb4aea8a4f186612b0a889f6631bec52e71aac3b961f406e8fe0863a.webp",
@@ -13,8 +13,23 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000531.000063705.html",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition deliberately links official previews without embedding a player; this does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-11",
+  "revisionScope": "Condensed repeated date caveats and premise; compared NYCC projects without transferring other titles’ 2027 windows; added English publisher route and expired campaign boundary.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-11",
+    "scope": "Condensed repeated date caveats and premise; compared NYCC projects without transferring other titles’ 2027 windows; added English publisher route and expired campaign boundary.",
+    "sources": [
+      "https://yenpress.com/titles/9798400900082-the-boxer-vol-1",
+      "https://manga.line.me/product/periodic?id=Z0000747",
+      "https://www.youtube.com/watch?v=Y6pedL99rcY",
+      "https://about.webtoon.com/press-release/261",
+      "https://prtimes.jp/main/html/rd/p/000000531.000063705.html",
+      "https://www.crunchyroll.com/news/latest/2026/10/8/the-boxer-anime-adaptation-announced-trailer-staff-cast"
+    ],
+    "limits": "Source review only; no regional playback or private account check. Iceblade dub article returned no readable text; its earlier reference was retained without a new current-playback claim. Archived images are not cleared for reuse."
+  }
 }
