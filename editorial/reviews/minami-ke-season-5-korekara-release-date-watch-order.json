@@ -1,12 +1,12 @@
 {
   "intent": "Verify the fifth season release window and watch the previous Minami-ke TV seasons in order.",
-  "keyword": "Minami-ke season 5 release date and watch order",
+  "keyword": "Minami-ke Season 5 Release Date, Trailer & Watch Order",
   "secondaryQuestions": [
     "Is Korekara season 5?",
     "Where do the Minami-ke OVAs fit?",
     "Is international streaming confirmed?"
   ],
-  "editorialWords": 1232,
+  "editorialWords": 390,
   "verifiedOn": "2026-11-08",
   "sources": [
     "https://minami-ke-5.com/",
@@ -31,18 +31,21 @@
     "verification": "Official teaser visual from the production company announcement downloaded and decoded."
   },
   "video": {
-    "path": "/assets/images/covers/minami-ke-korekara-teaser.webp",
-    "imageUrl": "https://i.ytimg.com/vi/3x5HMpHPbqE/maxresdefault.jpg",
-    "sha256": "04ddebfc073959d999ee8031d8fe61a54dbd3866cf5221c83a5c7b9ae6ef043d",
-    "originalDimensions": [
-      1280,
-      720
-    ],
-    "status": "available",
+    "status": "not-available",
     "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000164.000084062.html",
-    "youtubeId": "3x5HMpHPbqE",
-    "channel": "Hakuhodo DY Music & Pictures / Showgate",
-    "uploadDate": "2026-11-07T22:01:37-08:00",
-    "verification": "Matches production announcement and official site. Original video metadata shows public embeddable playback and an 85-second runtime."
+    "reason": "This revision deliberately links official viewing/preview pages without embedding a player. This does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-13",
+  "revisionScope": "Condensed catch-up order and release caveats; withdrew assumed current playback from an old d Anime catalog entry whose public page reports no published episodes.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-13",
+    "scope": "Condensed catch-up order and release caveats; withdrew assumed current playback from an old d Anime catalog entry whose public page reports no published episodes.",
+    "sources": [
+      "https://minami-ke-5.com/",
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20557",
+      "https://prtimes.jp/main/html/rd/p/000000164.000084062.html",
+      "https://www.youtube.com/watch?v=3x5HMpHPbqE"
+    ],
+    "limits": "Public source review, not authenticated playback or a complete regional catalog census. Some primary pages were available only as indexed text. Archived source rasters are not cleared for reuse. NINJAGO teaser year retained from earlier review; current teaser metadata was not fully retrievable."
   }
 }

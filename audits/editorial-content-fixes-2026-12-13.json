@@ -1,0 +1,106 @@
+{
+  "checkedOn": "2026-12-13",
+  "targetedRevisions": 6,
+  "priorScopedRevisions": 25,
+  "cumulativeScopedRevisions": 31,
+  "remainingWithoutIndividualReview": 131,
+  "changes": [
+    {
+      "slug": "where-to-watch-one-piece",
+      "beforeWords": 1431,
+      "afterWords": 445,
+      "scope": "Rebuilt platform comparison, replaced old Hulu catalog figure with dated public-page observation, qualified territories and audio access, and removed repeated player/free-viewing advice.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.crunchyroll.com/es/series/GRMG8ZQZR/one-piece",
+        "https://www.netflix.com/title/80107103",
+        "https://www.hulu.com/series/one-piece-c7a08df6-d0d5-4dd3-afff-d1f90133cd4e",
+        "https://toei-animation-usa.com/press-releases/pressrelease-2-17-26.pdf",
+        "https://www.toei-animation.com/one-piece-elbaph/",
+        "https://about.netflix.com/en/news/new-anime-series-the-one-piece",
+        "https://help.netflix.com/en/node/14164"
+      ]
+    },
+    {
+      "slug": "oyatsu-shiba-where-to-watch-youtube",
+      "beforeWords": 1245,
+      "afterWords": 381,
+      "scope": "Changed elapsed November premiere to historical framing; removed projected weekly dates and repeated reminders; preserved producer-authorized channel and qualified playback/subtitle limits.",
+      "titleChanged": true,
+      "sources": [
+        "https://www.youtube.com/@oyatsushiba",
+        "https://prtimes.jp/main/html/rd/p/000000019.000132834.html"
+      ]
+    },
+    {
+      "slug": "dark-summoner-omake-shorts-watch-order",
+      "beforeWords": 1241,
+      "afterWords": 337,
+      "scope": "Condensed repeated watch-order/platform guidance, added December distributor lineup, separated announced territories from playback and removed embedded-trailer claims.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.hidive.com/search?q=Dark%20Summoner",
+        "https://news.hidive.com/2026/11/3/heres-the-anime-coming-to-and-leaving-hidive-in-november-2026",
+        "https://news.hidive.com/2026/12/1/heres-the-anime-coming-to-and-leaving-hidive-in-december-2026",
+        "https://news.hidive.com/2026/11/3/chibi-fun-heads-to-HIDIVE-with-i-m-dating-a-dark-summoner-omake-shorts-premiere-on-november-6",
+        "https://www.youtube.com/watch?v=at1PXP-VYgc"
+      ]
+    },
+    {
+      "slug": "minami-ke-season-5-korekara-release-date-watch-order",
+      "beforeWords": 1232,
+      "afterWords": 390,
+      "scope": "Condensed catch-up order and release caveats; withdrew assumed current playback from an old d Anime catalog entry whose public page reports no published episodes.",
+      "titleChanged": false,
+      "sources": [
+        "https://minami-ke-5.com/",
+        "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20557",
+        "https://prtimes.jp/main/html/rd/p/000000164.000084062.html",
+        "https://www.youtube.com/watch?v=3x5HMpHPbqE"
+      ]
+    },
+    {
+      "slug": "ninjago-embers-ashes-release-date-watch-order",
+      "beforeWords": 1332,
+      "afterWords": 392,
+      "scope": "Consolidated repeated Legends catch-up advice, separated product and episode release claims, qualified retained year reference and did not promote March report to an official date.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.lego.com/en-us/product/ivos-ninja-dojo-71888",
+        "https://www.lego.com/en-us/themes/ninjago/legends",
+        "https://kids.lego.com/en-us/ninjago",
+        "https://www.youtube.com/watch?v=9izcokE_v0k"
+      ]
+    },
+    {
+      "slug": "apothecary-diaries-movie",
+      "beforeWords": 881,
+      "afterWords": 426,
+      "scope": "Corrected elapsed Japanese opening, replaced October latest-PV emphasis with December 5 final-trailer notice, added IMAX announcement and qualified theater retrieval/home-streaming limits.",
+      "titleChanged": true,
+      "sources": [
+        "https://kusuriyanohitorigoto.jp/news/2520/",
+        "https://kusuriyanohitorigoto.jp/news/3618/",
+        "https://kusuriyanohitorigoto.jp/movie/",
+        "https://kusuriyanohitorigoto.jp/movie/story/",
+        "https://kusuriyanohitorigoto.jp/news/3629/",
+        "https://kusuriyanohitorigoto.jp/movie/staffcast/"
+      ]
+    }
+  ],
+  "limits": "Scoped factual/copy improvements, not full legal clearance or AdSense approval. Unchanged articles have not received individual source reviews.",
+  "validation": {
+    "targetedPages": 6,
+    "blockingFindings": 0,
+    "preparedPages": 6,
+    "coverProvenanceInputs": 162,
+    "testsPassed": 13,
+    "javascriptPolicyRegression": "passed",
+    "publicPreDeployScreen": {
+      "pages": 162,
+      "allPageAndCoverHTTP200": true,
+      "oneCoverEach": true,
+      "flaggedExternalImagesOrFiles": 0
+    }
+  }
+}

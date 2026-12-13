@@ -1,0 +1,1306 @@
+{
+  "checkedOn": "2026-12-13",
+  "screenedRemainingArticles": 137,
+  "targetedRevisions": 6,
+  "remainingWithoutIndividualReview": 131,
+  "method": "Source-text screen for exact repeated long paragraphs, future wording candidates and direct media/file link patterns. Candidate flags need manual source review; they are not violations or factual errors by themselves. Published media is checked separately because source-only archived raster files are excluded from deployment.",
+  "articles": [
+    {
+      "slug": "a-certain-dark-item-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1234,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "a-pen-handcuffs-common-law-marriage-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1230,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ace-of-diamond-second-season",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 835,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "aikatsu-stars-hoshiboshi-no-progress-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1144,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "akane-banashi-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 957,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-crusaders-x-codes",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1221,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-crusaders-x-tier-list",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1207,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-frontier-2026-crunchyroll-premieres-schedule",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1338,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-news-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 929,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-releasing-december-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1631,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-releasing-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1681,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "anime-releasing-november-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1373,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "aoashi-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 895,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "aoharu-once-more-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1253,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "apothecary-diaries-movie",
+      "status": "targeted_revision_2026-12-13",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 881,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "n 3 began in October 2026, while the film is scheduled for Japanese theaters in December. The movie has its own original mystery, so its r"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "apothecary-diaries-season-3",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1629,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        " is a separate theatrical project, scheduled for "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ascendance-of-a-bookworm-part-4",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1314,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "bass-x-machina-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1327,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "black-clover-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1184,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "bleach-thousand-year-blood-war-graniph-collection-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 996,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "bleach-thousand-year-blood-war-the-last-pv-episodes-49-50",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1185,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "bs on those November dates, with French dubs scheduled for December 14 and 21. VIZ describes the Disney+ availability as applying in selec",
+        " subtitle date was October 19. Episode 50 is scheduled for October 26 at 8:30 a.m. PDT on Hulu on Disney+ in the U.S., with Japan’s TV Tok"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "bless-anime-akiharu-nakano-koki-uchiyama-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1248,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        " nationwide noitaminA block, with broadcasts scheduled for Fridays at that time. The November 7 update gives an exact day and time for a p"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "blue-box-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 942,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "bocchi-the-rock-starry-footprints-movie",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1411,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "chao-uk-ireland-cinema-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1218,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "charisma-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1201,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "The TV anime is scheduled for Thursday, January 7, 2027, at 11:56 p.m. JST. Its official site lists a simulta"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "chitose-ramune-bottle-cour-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1034,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "classroom-of-the-elite-season-5-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1250,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "cosmoship-yamato-root-2199",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1028,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ficance; it does not imply that the new film will premiere on an anniversary."
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "cyberpunk-edgerunners-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 965,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "d-anime-store-81-fall-2026-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 841,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "dandivine-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1175,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "dark-machine-the-animation",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 950,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "dark-summoner-omake-shorts-watch-order",
+      "status": "targeted_revision_2026-12-13",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1241,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "delicious-in-dungeon-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 904,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "demons-crest-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1585,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "emas Aqua City Odaiba, with episodes 1 and 2 scheduled for an early screening. The official event notice listed Haruka Shiraishi, Konomi I"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "detective-is-already-dead-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1014,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "d slot is 12:30 a.m. Thursday, while AT-X is scheduled for 9:30 p.m. Wednesday. Those are separate Japanese broadcast slots, not one unive"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "dr-stone-terraforming-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 924,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "dragon-ball-super-beerus",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1229,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "dreamland-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 925,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "eleceed-anime-april-2027-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 862,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ELECEED is scheduled for April 2027."
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "evangelion-netflix-release-date-watch-order",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 926,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "fall-2026-anime-calendar",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1040,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ber combines new streaming titles with films scheduled for theaters in Japan. Those formats answer different questions: a streaming premie"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "firefly-wedding",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 880,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "fledgling-demon-lords-starter-shop",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1315,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "es as of October 2026 and said volume 14 was scheduled for October 16. That describes the source material's publication, not the anime's e"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "frieren-season-3-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 877,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "full-clearing-another-world-zero-believers-premiere",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1016,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "getting-shots-on-a-frying-pan-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1222,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ghost-of-tsushima-legends-anime-2028",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1183,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "glasses-with-a-chance-of-delinquent-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1310,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "granite-waves-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1297,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "grotesqqque-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1297,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "h 35 participating artists. That release was scheduled for November 6 in Japan. The production announced three days of post-screening cast",
+        "off one-shots on Shonen Jump+: the first was scheduled for November 6, and the second for November 7; the announcement says publication st"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "haru-to-gen-anime-january-4-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 898,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "hiragi-san-house-of-vampires-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1327,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ongs to the manga's seventh volume, which is scheduled for December 16, 2026. Keeping those two releases separate prevents an easy calenda"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "hirayasumi-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1244,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        " The Japanese television broadcast is scheduled for January 2027. The station’s eventual broadcast schedule is the place to check f",
+        "public television and streaming launches are scheduled for January."
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "i-got-a-cheat-skill-season-2-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1174,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "i-lost-my-adventurers-license-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 896,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ijihaji-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1173,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "im-looking-for-a-zombie",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1175,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "in-a-world-full-of-zombies-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 868,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "inherit-the-winds-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1189,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "iruma-kun-irumafia-edition-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1431,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "jirai-girl-chihara-san-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 909,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "jump-festa-2027-schedule-dates-streaming",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1087,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "kagurabachi-anime-world-tour-finale",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 844,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "e. The regular anime simulcast is separately scheduled for April 2027 on Crunchyroll. ",
+        " anime broadcast and streaming launch remain scheduled for "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "laid-off-cheat-granting-mage",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 883,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "le-college-noir-season-2-trailer-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1321,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "live-action-firefly-wedding-tv-drama-announced-for-2027-a1ac1e86",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1158,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "love-live-hasunosora-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1185,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "made-in-abyss-awakening-mystery-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1327,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "maebashi-witches-emoemories-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1193,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "magic-knight-rayearth-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 565,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "manchuria-opium-squad-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1006,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "mashle-season-3-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 899,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "medaka-kuroiwa-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1248,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ber 3 at 11:59 p.m., all in JST. Results are scheduled for November 6 at 1:00 p.m. A general sale is planned for November 16 at noon. The "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "medalist-movie-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 954,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "mercedes-and-the-waning-moon-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1456,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "minami-ke-season-5-korekara-release-date-watch-order",
+      "status": "targeted_revision_2026-12-13",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1232,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "mobile-suit-gundam-seed-freedom-zero-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1185,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ms-isshiki-wants-to-know-about-love",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1372,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        " is scheduled for January 2027 in Japan. The official main promotional video names AT-X, Kansai T",
+        ":00 until November 23 at 23:59, with results scheduled for November 24 at 18:00. These are Japan-local event times, JST (UTC+09:00). The n"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "multi-mind-mayhem-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1288,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "murcielago-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 923,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "my-crushs-crush-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1311,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "My Crush’s Crush is scheduled for April 2027 on Japanese television."
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "my-death-flags-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1234,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "my-happy-marriage-special-episodes",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1063,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "nanatsuya-shinobu-jewelry-box-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1252,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "sts numbered collected volumes. Volume 28 is scheduled for November 13 in Japan. That date is for the collected Japanese edition. Readers "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "naruto-ninku-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 873,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "sengan information point is Jump Festa 2027, scheduled for December 19–20, 2026. Despite the event’s name, those dates fall in December 20"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "netflix-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 938,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ppy Marriage Season 2 — Special Episodes was scheduled for October 25. Netflix labels these as special episodes, so they should not be con"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "nia-liston-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1160,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "ow provides a concrete episode count. BOX 1, scheduled for March 24, 2027, contains episodes 1–12; BOX 2, scheduled for June 23, contains "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ninjago-embers-ashes-release-date-watch-order",
+      "status": "targeted_revision_2026-12-13",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1332,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "no-clipping-my-way-to-supremacy-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1442,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "No-Clipping My Way to Supremacy! is scheduled for television broadcast in Japan in 2027."
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "noa-is-my-senior-anime-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 859,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "now-that-we-draw-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1171,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "glish volumes 1–5 as released, with volume 6 scheduled for December 22, 2026 and volume 7 for May 18, 2027. Those are book-release dates f"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "nues-exorcist-anime-summer-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1003,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        ") is receiving a television anime scheduled for "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "one-piece-elbaph-arc-english-dub-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 856,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "one-punch-man-season-3-part-2-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 953,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "Volume 1 is scheduled for January 27, 2027 in Japan"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "otherworldly-munchkin-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1217,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        " ZAQ’s “Zanka” as the ending. ZAQ’s track is scheduled for digital release on January 8. A song’s digital release time is separate from bo"
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "otome-heroines-fight-for-survival-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1011,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "oyatsu-shiba-where-to-watch-youtube",
+      "status": "targeted_revision_2026-12-13",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1245,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "The first episode is scheduled for ",
+        "or the initial release. New installments are scheduled for "
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "paw-palaces-creditless-ending-october-2026",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 972,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "pok-mon-horizons-anime-unseals-treasures-of-ruin-in-latest-wonder-a6b9d2d5",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 921,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "pokemon-horizons-season-4-wonders-ahead",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1178,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "psyren-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 879,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "rainy-day-serenade-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1221,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ramparts-of-ice-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1625,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "ranma-season-3",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 986,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "reborn-space-mercenary",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 888,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "record-of-a-fallen-vampire-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1170,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "red-riding-hood-detective-story",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 866,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "reincarnated-as-a-sword-season-2-english-dub-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 869,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "reincarnated-goblin",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1171,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "returners-magic-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1157,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "romelia-war-chronicle",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1199,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "sasaki-and-peeps-season-2-anime-shares-creditless-opening-and-end-a03f04c7",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 921,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "sasaki-and-peeps-season-2",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1184,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "sekiro-no-defeat-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 977,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "shangri-la-frontier-season-3-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1200,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "skip-and-loafer-season-2-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1267,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "spirit-circle-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1258,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "sss-class-revival-hunter-anime-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 849,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "suikoden-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1047,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "tank-chair-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1047,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "tensei-elf-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1389,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "the-dangers-in-my-heart-season-3",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1148,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "the-fable-season-2-january-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 985,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "the-moon-on-a-rainy-night-anime",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 902,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [
+        "The Moon on a Rainy Night (Amayo no Tsuki) will premiere as a TV anime in 2027."
+      ],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "the-one-later-on-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1357,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "the-one-piece-netflix-february-2027",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1203,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "tokyo-revengers-war-three-titans",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 893,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "tsugumi-project-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1216,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "vermilion-mask-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 881,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "vertex-force-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1236,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "votoms-gray-witch-part-1",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 891,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "where-to-watch-one-piece",
+      "status": "targeted_revision_2026-12-13",
+      "sourceReviewRecordBeforePass": false,
+      "beforeWords": 1431,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "worlds-strongest-witch",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 885,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "wound-and-bandage-anime-release-date",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1280,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    },
+    {
+      "slug": "yumeneko-connect-anime-announcement",
+      "status": "automated_screen_only",
+      "sourceReviewRecordBeforePass": true,
+      "beforeWords": 1064,
+      "duplicateLongParagraphs": 0,
+      "potentialFutureWording": [],
+      "directFileLinkFlags": []
+    }
+  ]
+}

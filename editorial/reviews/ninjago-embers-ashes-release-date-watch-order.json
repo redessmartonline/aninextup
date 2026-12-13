@@ -1,12 +1,12 @@
 {
   "intent": "Find the official NINJAGO anime teaser, verify the release window and watch the closest lead-in.",
-  "keyword": "Ninjago anime 2027 Embers + Ashes release date and watch order",
+  "keyword": "NINJAGO Anime 2027: Embers + Ashes Release Window, Trailer and Watch Order",
   "secondaryQuestions": [
     "Where can I watch the teaser?",
     "Is March officially confirmed?",
     "What should I watch before Embers + Ashes?"
   ],
-  "editorialWords": 1332,
+  "editorialWords": 392,
   "verifiedOn": "2026-11-07",
   "sources": [
     "https://www.youtube.com/watch?v=9izcokE_v0k",
@@ -31,18 +31,21 @@
     "verification": "Official thumbnail from the exact verified LEGO YouTube video, decoded and credited."
   },
   "video": {
-    "path": "/assets/images/covers/ninjago-embers-ashes-official-teaser.webp",
-    "imageUrl": "https://i.ytimg.com/vi/9izcokE_v0k/maxresdefault.jpg",
-    "sha256": "616f3aecbf45ebc763419907d9aba6539e364acb59c22ceeabcb8452c91e4532",
-    "originalDimensions": [
-      1280,
-      720
-    ],
+    "status": "not-available",
     "sourceUrl": "https://www.youtube.com/watch?v=9izcokE_v0k",
-    "status": "available",
-    "youtubeId": "9izcokE_v0k",
-    "channel": "LEGO",
-    "uploadDate": "2026-11-06T07:00:39-08:00",
-    "verification": "Official LEGO upload with public and embeddable playback status and a 78-second runtime."
+    "reason": "This revision deliberately links official viewing/preview pages without embedding a player. This does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-13",
+  "revisionScope": "Consolidated repeated Legends catch-up advice, separated product and episode release claims, qualified retained year reference and did not promote March report to an official date.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-13",
+    "scope": "Consolidated repeated Legends catch-up advice, separated product and episode release claims, qualified retained year reference and did not promote March report to an official date.",
+    "sources": [
+      "https://www.lego.com/en-us/product/ivos-ninja-dojo-71888",
+      "https://www.lego.com/en-us/themes/ninjago/legends",
+      "https://kids.lego.com/en-us/ninjago",
+      "https://www.youtube.com/watch?v=9izcokE_v0k"
+    ],
+    "limits": "Public source review, not authenticated playback or a complete regional catalog census. Some primary pages were available only as indexed text. Archived source rasters are not cleared for reuse. NINJAGO teaser year retained from earlier review; current teaser metadata was not fully retrievable."
   }
 }

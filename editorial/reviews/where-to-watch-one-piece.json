@@ -1,0 +1,34 @@
+{
+  "intent": "Find authorized One Piece streaming routes and compare regional episode/audio availability.",
+  "keyword": "Where to Watch One Piece in 2026: Streaming, Dub & Regions",
+  "verifiedOn": "2026-12-13",
+  "cover": {
+    "path": "/assets/images/external/7030a714c355d627d5ed8b098ee8b83fd181382b87a19d5984a3b61f1f2ae70e.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/0c6387120ec2b3f0d599e9efc09f34d8de060397/assets/images/external/7030a714c355d627d5ed8b098ee8b83fd181382b87a19d5984a3b61f1f2ae70e.webp",
+    "sourceUrl": "https://www.toei-animation.com/one-piece-elbaph/",
+    "sha256": "27c8c647f78e0fad5d9fe667114d7c079353cfe25836ee4ac9ce175718a0229e",
+    "credit": "Archived source raster identity only; reuse permission not established. Not deployed: production uses existing provenance-recorded original cover."
+  },
+  "revisionOn": "2026-12-13",
+  "revisionScope": "Rebuilt platform comparison, replaced old Hulu catalog figure with dated public-page observation, qualified territories and audio access, and removed repeated player/free-viewing advice.",
+  "editorialWords": 445,
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.toei-animation.com/one-piece-elbaph/",
+    "reason": "This revision deliberately links official viewing/preview pages without embedding a player. This does not claim that no official video exists."
+  },
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-13",
+    "scope": "Rebuilt platform comparison, replaced old Hulu catalog figure with dated public-page observation, qualified territories and audio access, and removed repeated player/free-viewing advice.",
+    "sources": [
+      "https://www.crunchyroll.com/es/series/GRMG8ZQZR/one-piece",
+      "https://www.netflix.com/title/80107103",
+      "https://www.hulu.com/series/one-piece-c7a08df6-d0d5-4dd3-afff-d1f90133cd4e",
+      "https://toei-animation-usa.com/press-releases/pressrelease-2-17-26.pdf",
+      "https://www.toei-animation.com/one-piece-elbaph/",
+      "https://about.netflix.com/en/news/new-anime-series-the-one-piece",
+      "https://help.netflix.com/en/node/14164"
+    ],
+    "limits": "Public source review, not authenticated playback or a complete regional catalog census. Some primary pages were available only as indexed text. Archived source rasters are not cleared for reuse. NINJAGO teaser year retained from earlier review; current teaser metadata was not fully retrievable."
+  }
+}

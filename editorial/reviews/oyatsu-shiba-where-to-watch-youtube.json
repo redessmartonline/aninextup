@@ -1,12 +1,12 @@
 {
   "intent": "Find the official free YouTube channel, premiere time and weekly release schedule for Oyatsu Shiba.",
-  "keyword": "where to watch Oyatsu Shiba",
+  "keyword": "Where to Watch Oyatsu Shiba Free: Official Channel & Schedule",
   "secondaryQuestions": [
     "What time does episode 1 premiere?",
     "How many shorts are planned?",
     "Are English subtitles confirmed?"
   ],
-  "editorialWords": 1245,
+  "editorialWords": 381,
   "verifiedOn": "2026-11-12",
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000019.000132834.html",
@@ -32,6 +32,17 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000019.000132834.html",
-    "reason": "The announcement provides the official channel rather than an individual verified trailer or episode URL."
+    "reason": "This revision deliberately links official viewing/preview pages without embedding a player. This does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-13",
+  "revisionScope": "Changed elapsed November premiere to historical framing; removed projected weekly dates and repeated reminders; preserved producer-authorized channel and qualified playback/subtitle limits.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-13",
+    "scope": "Changed elapsed November premiere to historical framing; removed projected weekly dates and repeated reminders; preserved producer-authorized channel and qualified playback/subtitle limits.",
+    "sources": [
+      "https://www.youtube.com/@oyatsushiba",
+      "https://prtimes.jp/main/html/rd/p/000000019.000132834.html"
+    ],
+    "limits": "Public source review, not authenticated playback or a complete regional catalog census. Some primary pages were available only as indexed text. Archived source rasters are not cleared for reuse. NINJAGO teaser year retained from earlier review; current teaser metadata was not fully retrievable."
   }
 }

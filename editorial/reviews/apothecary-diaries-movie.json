@@ -1,8 +1,8 @@
 {
   "intent": "How to follow the movie without mixing it up with Season 3",
-  "keyword": "The Apothecary Diaries Movie: Luoqing and Yinshan Character PV",
+  "keyword": "The Apothecary Diaries Movie: Japan Release & Where to Watch",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 881,
+  "editorialWords": 426,
   "cover": {
     "path": "/assets/images/external/582cef8b1b9429dee6c4489009b16fd1cba9bb8396e9fcb2eeb08f7804caa868.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/582cef8b1b9429dee6c4489009b16fd1cba9bb8396e9fcb2eeb08f7804caa868.webp",
@@ -13,8 +13,23 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://kusuriyanohitorigoto.jp/movie/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This revision deliberately links official viewing/preview pages without embedding a player. This does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-13",
+  "revisionScope": "Corrected elapsed Japanese opening, replaced October latest-PV emphasis with December 5 final-trailer notice, added IMAX announcement and qualified theater retrieval/home-streaming limits.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-13",
+    "scope": "Corrected elapsed Japanese opening, replaced October latest-PV emphasis with December 5 final-trailer notice, added IMAX announcement and qualified theater retrieval/home-streaming limits.",
+    "sources": [
+      "https://kusuriyanohitorigoto.jp/news/2520/",
+      "https://kusuriyanohitorigoto.jp/news/3618/",
+      "https://kusuriyanohitorigoto.jp/movie/",
+      "https://kusuriyanohitorigoto.jp/movie/story/",
+      "https://kusuriyanohitorigoto.jp/news/3629/",
+      "https://kusuriyanohitorigoto.jp/movie/staffcast/"
+    ],
+    "limits": "Public source review, not authenticated playback or a complete regional catalog census. Some primary pages were available only as indexed text. Archived source rasters are not cleared for reuse. NINJAGO teaser year retained from earlier review; current teaser metadata was not fully retrievable."
+  }
 }
