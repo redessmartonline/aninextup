@@ -1,12 +1,12 @@
 {
   "intent": "Find the UK and Ireland cinema release date and official ticket updates for ChaO.",
-  "keyword": "ChaO UK release date",
+  "keyword": "ChaO UK & Ireland Cinema Release Date, Trailer & Tickets",
   "secondaryQuestions": [
     "Where can I buy tickets?",
     "Will the film have English subtitles?",
     "Is a UK streaming release announced?"
   ],
-  "editorialWords": 1218,
+  "editorialWords": 384,
   "verifiedOn": "2026-11-09",
   "sources": [
     "https://chaofilm.co.uk/",
@@ -33,18 +33,21 @@
     "verification": "Distributor-supplied UK and Ireland artwork reproduced with the dated Anime Limited press announcement; verified the 4 December and distributor URL on the poster."
   },
   "video": {
-    "path": "/assets/images/covers/chao-uk-trailer.webp",
-    "imageUrl": "https://i.ytimg.com/vi/79RvjXm-EWg/maxresdefault.jpg",
-    "sourceUrl": "https://www.youtube.com/watch?v=79RvjXm-EWg",
-    "originalDimensions": [
-      1280,
-      720
+    "status": "not-available",
+    "sourceUrl": "https://animeuknews.net/2026/11/celebrate-diverse-award-winning-anime-with-chao-only-in-cinemas-friday-4-december/",
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Reframed elapsed December 4 rollout, linked distributor’s own notice directly and qualified current booking access without claiming bookable stock.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Reframed elapsed December 4 rollout, linked distributor’s own notice directly and qualified current booking access without claiming bookable stock.",
+    "sources": [
+      "https://blog.alltheanime.com/chao-in-cinemas/",
+      "https://chaofilm.co.uk/",
+      "https://gkids.com/films/chao/"
     ],
-    "sha256": "963d827d1a6ab5881982df4ad5cb706dbf102e95d856db845a8f3ef3ed244783",
-    "status": "available",
-    "youtubeId": "79RvjXm-EWg",
-    "channel": "All the Anime",
-    "uploadDate": "2026-11-09T01:00:16-08:00",
-    "verification": "The release announcement links this Anime Limited upload. YouTube metadata confirms public embedded playback, 62 seconds, and the official ticket updates address."
-  }
+    "limits": "Public sources and dated announcements only; no authenticated playback, complete regional language census, ticket-stock check or eyewitness attendance claim. Some distributor text was available through indexed primary results."
+  },
+  "publicationMediaScope": "Archived third-party input identity is not copyright permission. Source rasters remain excluded from deployment; existing provenance-recorded original cover inputs are retained."
 }

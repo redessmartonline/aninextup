@@ -1,0 +1,31 @@
+{
+  "intent": "Find Brian Tyree Henry’s Bass X Machina on Netflix, compare six listed episode lengths and distinguish the speculative Western from Bass Reeves’s history.",
+  "keyword": "Brian Tyree Henry’s New Netflix Anime: Bass X Machina Explained",
+  "verifiedOn": "2026-12-14",
+  "cover": {
+    "path": "/assets/images/external/bb1523e94d99b1b2d086dbd5a70c91dfd9061dfa5c401f9298f2d74ec1a34882.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/13300fc7f47517587199885c71f1f833daddc8c4/assets/images/external/bb1523e94d99b1b2d086dbd5a70c91dfd9061dfa5c401f9298f2d74ec1a34882.webp",
+    "sourceUrl": "https://www.netflix.com/title/81088875",
+    "sha256": "6eb0a519ca5bea877e061a98b81c4b24b94e13f6a8b27f415391f7878bd51482",
+    "credit": "Archived source raster identity only; reuse permission not established. Excluded from production, which renders the existing provenance-recorded original illustration."
+  },
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Condensed repeated speculative commentary, checked six displayed episode runtimes and original audio, separated historical Reeves from fictional series and removed stale upcoming Fool Night crosslink.",
+  "editorialWords": 360,
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.netflix.com/title/81088875",
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
+  },
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Condensed repeated speculative commentary, checked six displayed episode runtimes and original audio, separated historical Reeves from fictional series and removed stale upcoming Fool Night crosslink.",
+    "sources": [
+      "https://www.netflix.com/tudum/articles/adult-animated-shows-on-netflix",
+      "https://www.netflix.com/title/81088875",
+      "https://www.nps.gov/articles/000/bass-reeves-site-bulletin.htm"
+    ],
+    "limits": "Public sources and dated announcements only; no authenticated playback, complete regional language census, ticket-stock check or eyewitness attendance claim. Some distributor text was available through indexed primary results."
+  },
+  "publicationMediaScope": "Archived third-party input identity is not copyright permission. Source rasters remain excluded from deployment; existing provenance-recorded original cover inputs are retained."
+}

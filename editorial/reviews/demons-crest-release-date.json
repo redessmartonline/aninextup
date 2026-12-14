@@ -1,7 +1,7 @@
 {
   "intent": "Find where Demons’ Crest streams, its launch time and weekly release cadence.",
-  "keyword": "Demons’ Crest where to watch",
-  "editorialWords": 1585,
+  "keyword": "Demons’ Crest: Prime Video Release & January 2027 TV Schedule",
+  "editorialWords": 372,
   "verifiedOn": "2026-11-14",
   "sources": [
     "https://demonscrest-anime.com/",
@@ -18,15 +18,25 @@
     "verification": "Official source and local asset mapping. Reuse permission is unverified."
   },
   "video": {
-    "path": "/assets/images/external/f01770536406765b06bd7641a9126565c1b20e5af54c626a49a8a41e8bcc8017.webp",
-    "imageUrl": "https://i.ytimg.com/vi/Sj4Pu2qu43A/hqdefault.jpg",
-    "sourceUrl": "https://www.youtube.com/watch?v=Sj4Pu2qu43A",
-    "sha256": "22916c7edfe826a05ced61edbcae587006b36582a31e853d24f6d4cc05db5249",
-    "status": "available",
-    "channel": "Prime Video JP",
-    "youtubeId": "Sj4Pu2qu43A",
-    "verification": "Amazon Japan press release links this trailer ID. Standalone thumbnail reuse permission is unverified."
+    "status": "not-available",
+    "sourceUrl": "https://demonscrest-anime.com/news/index00050000.html",
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Added December 1 January 2027 domestic TV notice, distinguished streaming from TV and correctly handled first MBS late-night exception; condensed repeated language/clock caveats.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Added December 1 January 2027 domestic TV notice, distinguished streaming from TV and correctly handled first MBS late-night exception; condensed repeated language/clock caveats.",
+    "sources": [
+      "https://demonscrest-anime.com/",
+      "https://www.amazon.co.jp/gp/video/detail/B0HKZDY46D",
+      "https://demonscrest-anime.com/news/index00190000.html",
+      "https://demonscrest-anime.com/story/index.html",
+      "https://demonscrest-anime.com/news/index00150000.html"
+    ],
+    "limits": "Public sources and dated announcements only; no authenticated playback, complete regional language census, ticket-stock check or eyewitness attendance claim. Some distributor text was available through indexed primary results."
+  },
+  "publicationMediaScope": "Archived third-party input identity is not copyright permission. Source rasters remain excluded from deployment; existing provenance-recorded original cover inputs are retained."
 }

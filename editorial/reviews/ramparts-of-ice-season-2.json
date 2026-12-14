@@ -1,0 +1,30 @@
+{
+  "intent": "Find The Ramparts of Ice Season 2’s Netflix release reference, distinguish Japanese broadcast times and follow a spoiler-light catch-up route.",
+  "keyword": "The Ramparts of Ice Season 2: Release Date & Netflix Guide",
+  "verifiedOn": "2026-12-14",
+  "cover": {
+    "path": "/assets/images/news/ramparts-of-ice-season-2-official-visual.webp",
+    "imageUrl": "https://raw.githubusercontent.com/redessmartonline/aninextup/13300fc7f47517587199885c71f1f833daddc8c4/assets/images/news/ramparts-of-ice-season-2-official-visual.webp",
+    "sourceUrl": "https://about.netflix.com/en/news/the-ramparts-of-ice-season-2",
+    "sha256": "acb4369a9740ea13822f12f2a71addc0cf5c6c110293109db09f806b07261234",
+    "credit": "Archived source raster identity only; reuse permission not established. Excluded from production, which renders the existing provenance-recorded original illustration."
+  },
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Removed old episode-six table from current scheduling context, consolidated Netflix time-zone launch labels and viewing order, and avoided projecting latest episode/finale.",
+  "editorialWords": 417,
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://about.netflix.com/en/news/the-ramparts-of-ice-season-2",
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
+  },
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Removed old episode-six table from current scheduling context, consolidated Netflix time-zone launch labels and viewing order, and avoided projecting latest episode/finale.",
+    "sources": [
+      "https://about.netflix.com/en/news/the-ramparts-of-ice-season-2",
+      "https://korinojoheki-pr.com/"
+    ],
+    "limits": "Public sources and dated announcements only; no authenticated playback, complete regional language census, ticket-stock check or eyewitness attendance claim. Some distributor text was available through indexed primary results."
+  },
+  "publicationMediaScope": "Archived third-party input identity is not copyright permission. Source rasters remain excluded from deployment; existing provenance-recorded original cover inputs are retained."
+}

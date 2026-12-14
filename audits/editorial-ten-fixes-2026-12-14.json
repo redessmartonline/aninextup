@@ -1,0 +1,149 @@
+{
+  "checkedOn": "2026-12-14",
+  "targetedRevisions": 10,
+  "priorScopedRevisions": 31,
+  "cumulativeScopedRevisions": 41,
+  "remainingWithoutIndividualReview": 121,
+  "changes": [
+    {
+      "slug": "anime-frontier-2026-crunchyroll-premieres-schedule",
+      "beforeWords": 1338,
+      "afterWords": 362,
+      "scope": "Archived elapsed convention, replaced unannounced Friday placeholders with distributor’s November 19 ELECEED/MASHLE details and removed attendance/registration advice.",
+      "titleChanged": true,
+      "sources": [
+        "https://www.crunchyroll.com/news/announcements/2026/11/11/anime-frontier-2026-crunchyroll-programming-schedule",
+        "https://animefrontier.com/"
+      ]
+    },
+    {
+      "slug": "chao-uk-ireland-cinema-release-date",
+      "beforeWords": 1218,
+      "afterWords": 384,
+      "scope": "Reframed elapsed December 4 rollout, linked distributor’s own notice directly and qualified current booking access without claiming bookable stock.",
+      "titleChanged": false,
+      "sources": [
+        "https://blog.alltheanime.com/chao-in-cinemas/",
+        "https://chaofilm.co.uk/",
+        "https://gkids.com/films/chao/"
+      ]
+    },
+    {
+      "slug": "bass-x-machina-release-date",
+      "beforeWords": 1327,
+      "afterWords": 360,
+      "scope": "Condensed repeated speculative commentary, checked six displayed episode runtimes and original audio, separated historical Reeves from fictional series and removed stale upcoming Fool Night crosslink.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.netflix.com/tudum/articles/adult-animated-shows-on-netflix",
+        "https://www.netflix.com/title/81088875",
+        "https://www.nps.gov/articles/000/bass-reeves-site-bulletin.htm"
+      ]
+    },
+    {
+      "slug": "demons-crest-release-date",
+      "beforeWords": 1585,
+      "afterWords": 372,
+      "scope": "Added December 1 January 2027 domestic TV notice, distinguished streaming from TV and correctly handled first MBS late-night exception; condensed repeated language/clock caveats.",
+      "titleChanged": true,
+      "sources": [
+        "https://demonscrest-anime.com/",
+        "https://www.amazon.co.jp/gp/video/detail/B0HKZDY46D",
+        "https://demonscrest-anime.com/news/index00190000.html",
+        "https://demonscrest-anime.com/story/index.html",
+        "https://demonscrest-anime.com/news/index00150000.html"
+      ]
+    },
+    {
+      "slug": "grotesqqque-release-date",
+      "beforeWords": 1297,
+      "afterWords": 360,
+      "scope": "Added December theater expansion, corrected third segment spelling from production site, consolidated expired Netflix preview and distinguished cinema audio commentary from home streaming.",
+      "titleChanged": false,
+      "sources": [
+        "https://movie-gtq123.com/",
+        "https://movie-gtq123.com/news/?id=71846",
+        "https://movie-gtq123.com/theater/",
+        "https://movie-gtq123.com/news/?id=71497",
+        "https://movie-gtq123.com/news/?id=71718"
+      ]
+    },
+    {
+      "slug": "cyberpunk-edgerunners-2",
+      "beforeWords": 965,
+      "afterWords": 414,
+      "scope": "Consolidated duplicate premise, cast and viewing-order sections; checked producer-linked combined Netflix catalog and clarified second-season selection.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-release-date-news",
+        "https://www.cyberpunk.net/en/edgerunners2",
+        "https://www.netflix.com/title/81054853"
+      ]
+    },
+    {
+      "slug": "ramparts-of-ice-season-2",
+      "beforeWords": 1625,
+      "afterWords": 417,
+      "scope": "Removed old episode-six table from current scheduling context, consolidated Netflix time-zone launch labels and viewing order, and avoided projecting latest episode/finale.",
+      "titleChanged": false,
+      "sources": [
+        "https://about.netflix.com/en/news/the-ramparts-of-ice-season-2",
+        "https://korinojoheki-pr.com/"
+      ]
+    },
+    {
+      "slug": "blue-box-season-2",
+      "beforeWords": 942,
+      "afterWords": 433,
+      "scope": "Consolidated season order, domestic versus international timing and Yumeka premise; removed irrelevant trailer upload seconds and duplicated catch-up paragraph.",
+      "titleChanged": false,
+      "sources": [
+        "https://about.netflix.com/en/news/romance-anime-lineup-october",
+        "https://aonohako-anime.com/",
+        "https://www.viz.com/blue-box"
+      ]
+    },
+    {
+      "slug": "my-happy-marriage-special-episodes",
+      "beforeWords": 1063,
+      "afterWords": 370,
+      "scope": "Reframed elapsed October release, condensed duplicate language/time-zone sections and clarified three new specials versus older Episode 13 OVA.",
+      "titleChanged": false,
+      "sources": [
+        "https://watakon-anime.com/news/post-90",
+        "https://about.netflix.com/en/news/romance-anime-lineup-october",
+        "https://watakon-anime.com/onair/"
+      ]
+    },
+    {
+      "slug": "apothecary-diaries-season-3",
+      "beforeWords": 1629,
+      "afterWords": 405,
+      "scope": "Removed stale November episode countdown, checked split-cour/English dub launch references, corrected elapsed movie date and consolidated watch-order/platform guidance.",
+      "titleChanged": false,
+      "sources": [
+        "https://kusuriyanohitorigoto.jp/season3/onair/",
+        "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+        "https://www.crunchyroll.com/news/announcements/2026/10/15/the-apothecary-diaries-season-3-anime-english-dub-release-date-cast-crew",
+        "https://kusuriyanohitorigoto.jp/news/2623/",
+        "https://j-novel.club/series/the-apothecary-diaries"
+      ]
+    }
+  ],
+  "limits": "Individual scoped revisions, not complete legal clearance or AdSense approval. Unchanged articles remain pending individual factual/rights review.",
+  "validation": {
+    "targetedPublicationMediaPages": 10,
+    "blockingFindings": 0,
+    "preparedPagesWithOneCover": 10,
+    "originalPublicationDatesPreserved": true,
+    "coverProvenanceInputsChecked": 162,
+    "unitTestsPassed": 13,
+    "javascriptPolicyRegression": "pass",
+    "preDeploymentPublicMediaScreen": {
+      "articles": 162,
+      "allPageAndCoverHTTP200": true,
+      "oneOriginalCoverEach": true,
+      "externalImageVideoOrFileFlags": 0
+    }
+  }
+}

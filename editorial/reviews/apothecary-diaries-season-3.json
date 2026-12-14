@@ -1,12 +1,12 @@
 {
   "intent": "Find the dated Season 3 Japanese broadcast, Crunchyroll availability and English dub.",
-  "keyword": "The Apothecary Diaries Season 3 episode schedule",
+  "keyword": "The Apothecary Diaries Season 3: Schedule, Dub & Streaming",
   "secondaryQuestions": [
     "When is episode 55 in Japan?",
     "Is the English dub available?",
     "When does the second cour return?"
   ],
-  "editorialWords": 1629,
+  "editorialWords": 405,
   "verifiedOn": "2026-11-09",
   "sources": [
     "https://www.youtube.com/watch?v=iv_aQ-wfCdM",
@@ -34,18 +34,23 @@
     "verification": "The existing landscape cover was visually matched to the crop of the official key visual reproduced in the August 15 announcement coverage."
   },
   "video": {
-    "path": "/assets/images/external/37dbd40f1207408df4bf1ace84617157880809abc097ae614eb10f335c4f5b63.webp",
-    "imageUrl": "https://i.ytimg.com/vi/9rProUQlD-I/maxresdefault.jpg",
-    "sourceUrl": "https://tohoanimationstore.us/blogs/news/the-apothecary-diaries-season-3-reveals-new-key-visual-and-trailer",
-    "sha256": "b1b7c6e4a0d734395a752de050f6b484f7a6ba2661a3c4b45c9028ab8cfb7cb7",
-    "originalDimensions": [
-      1280,
-      720
+    "status": "not-available",
+    "sourceUrl": "https://animecorner.me/the-apothecary-diaries-season-3-reveals-new-trailer-visual-opening-theme-by-yorushika-october-2-premiere/",
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Removed stale November episode countdown, checked split-cour/English dub launch references, corrected elapsed movie date and consolidated watch-order/platform guidance.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Removed stale November episode countdown, checked split-cour/English dub launch references, corrected elapsed movie date and consolidated watch-order/platform guidance.",
+    "sources": [
+      "https://kusuriyanohitorigoto.jp/season3/onair/",
+      "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+      "https://www.crunchyroll.com/news/announcements/2026/10/15/the-apothecary-diaries-season-3-anime-english-dub-release-date-cast-crew",
+      "https://kusuriyanohitorigoto.jp/news/2623/",
+      "https://j-novel.club/series/the-apothecary-diaries"
     ],
-    "status": "available",
-    "youtubeId": "9rProUQlD-I",
-    "channel": "TOHO animation",
-    "uploadDate": "2026-08-15T04:23:17-07:00",
-    "verification": "TOHO’s article embeds the same main trailer. The official YouTube metadata confirms public embedded playback, 104 seconds."
-  }
+    "limits": "Public sources and dated announcements only; no authenticated playback, complete regional language census, ticket-stock check or eyewitness attendance claim. Some distributor text was available through indexed primary results."
+  },
+  "publicationMediaScope": "Archived third-party input identity is not copyright permission. Source rasters remain excluded from deployment; existing provenance-recorded original cover inputs are retained."
 }

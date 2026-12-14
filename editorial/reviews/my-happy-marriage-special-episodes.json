@@ -2,7 +2,7 @@
   "intent": "Where the three specials belong in your viewing queue",
   "keyword": "My Happy Marriage Special Episodes: Release Date & Netflix Guide",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 1063,
+  "editorialWords": 370,
   "cover": {
     "path": "/assets/images/external/c4ad90cdf644fdf885e946838f3101e85fce6f3dab2f3c15c2e940c21194deb8.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/c4ad90cdf644fdf885e946838f3101e85fce6f3dab2f3c15c2e940c21194deb8.webp",
@@ -13,8 +13,21 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://watakon-anime.com/news/post-90",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Reframed elapsed October release, condensed duplicate language/time-zone sections and clarified three new specials versus older Episode 13 OVA.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Reframed elapsed October release, condensed duplicate language/time-zone sections and clarified three new specials versus older Episode 13 OVA.",
+    "sources": [
+      "https://watakon-anime.com/news/post-90",
+      "https://about.netflix.com/en/news/romance-anime-lineup-october",
+      "https://watakon-anime.com/onair/"
+    ],
+    "limits": "Public sources and dated announcements only; no authenticated playback, complete regional language census, ticket-stock check or eyewitness attendance claim. Some distributor text was available through indexed primary results."
+  },
+  "publicationMediaScope": "Archived third-party input identity is not copyright permission. Source rasters remain excluded from deployment; existing provenance-recorded original cover inputs are retained."
 }
