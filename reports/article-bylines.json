@@ -1,6 +1,6 @@
 {
   "articles": 162,
-  "changed": 0,
+  "changed": 3,
   "standardized": 162,
   "unresolved": [],
   "records": [
@@ -68,7 +68,7 @@
       "status": "ok",
       "published": "2026-10-03",
       "path": "articles/anime-news-october-2026.html",
-      "changed": false
+      "changed": true
     },
     {
       "status": "ok",
@@ -86,7 +86,7 @@
       "status": "ok",
       "published": "2026-10-04",
       "path": "articles/anime-releasing-november-2026.html",
-      "changed": false
+      "changed": true
     },
     {
       "status": "ok",
@@ -614,7 +614,7 @@
       "status": "ok",
       "published": "2026-10-03",
       "path": "articles/netflix-october-2026.html",
-      "changed": false
+      "changed": true
     },
     {
       "status": "ok",
