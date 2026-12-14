@@ -1,6 +1,6 @@
 {
   "articles": 162,
-  "changed": 1,
+  "changed": 0,
   "standardized": 162,
   "unresolved": [],
   "records": [
@@ -80,7 +80,7 @@
       "status": "ok",
       "published": "2026-10-20",
       "path": "articles/anime-releasing-january-2027.html",
-      "changed": true
+      "changed": false
     },
     {
       "status": "ok",
