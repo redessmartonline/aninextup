@@ -2,7 +2,7 @@
   "intent": "What to check before starting TANK CHAIR",
   "keyword": "TANK CHAIR Anime: Schedule, Cast and Where to Watch",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 1047,
+  "editorialWords": 344,
   "cover": {
     "path": "/assets/images/external/bf6b377c445c307e1f70fc4b1f52e20def481dfb44e27296d40d7b741e0e4258.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/bf6b377c445c307e1f70fc4b1f52e20def481dfb44e27296d40d7b741e0e4258.webp",
@@ -13,8 +13,23 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://www.tankchair-anime.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Exposed conflict between current English production Prime Video wording and older Kodansha Crunchyroll mention without inventing a worldwide licensing resolution; consolidated historical Japanese timetable.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Exposed conflict between current English production Prime Video wording and older Kodansha Crunchyroll mention without inventing a worldwide licensing resolution; consolidated historical Japanese timetable.",
+    "sources": [
+      "https://www.tankchair-anime.com/en/onair.php",
+      "https://www.tankchair-anime.com/onair.php",
+      "https://kodansha.us/2026/09/15/sirius-magazine-spotlight-sale/",
+      "https://kodansha.us/series/tank-chair/volume-1/",
+      "https://www.tankchair-anime.com/en/caststaff.php"
+    ],
+    "limits": "Public source checks only; no authenticated playback, complete regional language census or legal permission determination. Some primary text was indexed while direct retrieval failed. Tank Chair’s platform discrepancy remains qualified rather than invented away."
+  },
+  "publicationMediaScope": "Archived third-party raster identity is not copyright permission. Archived source images remain excluded from production; existing original cover inputs/provenance are retained."
 }

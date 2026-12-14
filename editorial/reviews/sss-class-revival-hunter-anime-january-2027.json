@@ -2,7 +2,7 @@
   "intent": "How to use the second PV without mistaking it for the story order",
   "keyword": "SSS-Class Revival Hunter Anime: January 2027 Premiere, New Trailer, Cast and Crunchyroll",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 849,
+  "editorialWords": 323,
   "cover": {
     "path": "/assets/images/news/sss-class-revival-hunter-anime-january-2027-official.webp",
     "imageUrl": "https://aninextup.com/assets/images/news/sss-class-revival-hunter-anime-january-2027-official.webp",
@@ -13,8 +13,24 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://sss-revival.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Added December 9 exact late-night start and calendar dates, main PV and named opening/ending; distinguished Tapas comic seasons from anime counts.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Added December 9 exact late-night start and calendar dates, main PV and named opening/ending; distinguished Tapas comic seasons from anime counts.",
+    "sources": [
+      "https://sss-revival.com/onair/index.html",
+      "https://www.crunchyroll.com/news/latest/2026/12/9/sss-class-revival-hunter-opening-theme-song-premiere-date-trailer",
+      "https://www.crunchyroll.com/news/latest/2026/10/11/sss-class-revival-hunter-anime-teaser-trailer-additional-cast-ending-theme-song",
+      "https://sss-revival.com/news/index00070000.html",
+      "https://sss-revival.com/music/index.html",
+      "https://tapas.io/series/sss-class-revival-hunter/info"
+    ],
+    "limits": "Public source checks only; no authenticated playback, complete regional language census or legal permission determination. Some primary text was indexed while direct retrieval failed. Tank Chair’s platform discrepancy remains qualified rather than invented away."
+  },
+  "publicationMediaScope": "Archived third-party raster identity is not copyright permission. Archived source images remain excluded from production; existing original cover inputs/provenance are retained."
 }

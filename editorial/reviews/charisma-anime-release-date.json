@@ -1,6 +1,6 @@
 {
   "intent": "Find the separate viewing schedules for the shorts and the January TV anime.",
-  "keyword": "Charisma anime release date",
+  "keyword": "Charisma Anime: January 7 TV Premiere & Earlier Shorts",
   "verifiedOn": "2026-11-15",
   "cover": {
     "path": "/assets/images/external/a5e25468f28d6065d4595963b6ba154b3e56e68e8ab7f22c5a07bd63015a3302.webp",
@@ -11,7 +11,21 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://anime.charisma-house.com/news/66/",
-    "reason": "The official teaser is provided as a link to the original upload; no embedded player is offered."
-  }
+    "sourceUrl": "https://anime.charisma-house.com/",
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
+  },
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Reframed elapsed November shorts, consolidated format/timing advice and added December 14 collaboration notice without treating its music video as episode one.",
+  "editorialWords": 372,
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Reframed elapsed November shorts, consolidated format/timing advice and added December 14 collaboration notice without treating its music video as episode one.",
+    "sources": [
+      "https://anime.charisma-house.com/",
+      "https://anime.charisma-house.com/news/72/",
+      "https://anime.charisma-house.com/news/138/"
+    ],
+    "limits": "Public source checks only; no authenticated playback, complete regional language census or legal permission determination. Some primary text was indexed while direct retrieval failed. Tank Chair’s platform discrepancy remains qualified rather than invented away."
+  },
+  "publicationMediaScope": "Archived third-party raster identity is not copyright permission. Archived source images remain excluded from production; existing original cover inputs/provenance are retained."
 }

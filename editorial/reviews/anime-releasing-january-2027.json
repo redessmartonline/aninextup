@@ -23,5 +23,16 @@
     ],
     "scope": "Only the SAKAMOTO DAYS Season 2 row, comparison table and matching paragraphs were synchronized to Netflix Tudum's January 18, 2027 date. Other titles were not reverified."
   },
-  "editorialWords": 1681
+  "editorialWords": 1692,
+  "dependencyUpdates": [
+    {
+      "checkedOn": "2026-12-14",
+      "scope": "Only MURCIELAGO, SSS-Class Revival Hunter and One-Punch Man Part 2 schedule entries; move newly dated rows out of the month-only list and retain older checks for all other titles. Not a full roundup review.",
+      "sources": [
+        "https://www.murcielago-anime.com/news/index00160000.html",
+        "https://sss-revival.com/onair/index.html",
+        "https://onepunchman-anime.net/news/archives/7997"
+      ]
+    }
+  ]
 }

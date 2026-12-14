@@ -1,0 +1,159 @@
+{
+  "checkedOn": "2026-12-14",
+  "batch": "b",
+  "targetedRevisions": 10,
+  "priorIndividualScopedRevisions": 41,
+  "cumulativeIndividualScopedRevisions": 51,
+  "remainingWithoutIndividualReview": 111,
+  "changes": [
+    {
+      "slug": "murcielago-anime-january-2027",
+      "beforeWords": 923,
+      "afterWords": 346,
+      "scope": "Replaced obsolete month-only/unknown-network claims with December 6 January 9 TV timetable, normalized Kansai late-night date and added expanded Japanese cast; retained HIDIVE territory limits.",
+      "titleChanged": true,
+      "sources": [
+        "https://www.murcielago-anime.com/news/index00160000.html",
+        "https://www.amcglobalmedia.com/2026/07/06/acclaimed-dangerously-addictive-manga-series-murcielago-getting-the-anime-adaptation-fans-have-been-waiting-for-in-2027/",
+        "https://www.murcielago-anime.com/"
+      ]
+    },
+    {
+      "slug": "haru-to-gen-anime-january-4-2027",
+      "beforeWords": 898,
+      "afterWords": 352,
+      "scope": "Condensed repeated family-premise/tvk caveats; added November 25 producer ending-song notice and precise studio versus cooperation credits; stated direct-retrieval limit.",
+      "titleChanged": false,
+      "sources": [
+        "https://prtimes.jp/main/html/rd/p/000001848.000007785.html",
+        "https://animationid.com/haruandgen/",
+        "https://www.kadokawa.co.jp/product/322312000094/"
+      ]
+    },
+    {
+      "slug": "sss-class-revival-hunter-anime-january-2027",
+      "beforeWords": 849,
+      "afterWords": 323,
+      "scope": "Added December 9 exact late-night start and calendar dates, main PV and named opening/ending; distinguished Tapas comic seasons from anime counts.",
+      "titleChanged": false,
+      "sources": [
+        "https://sss-revival.com/onair/index.html",
+        "https://www.crunchyroll.com/news/latest/2026/12/9/sss-class-revival-hunter-opening-theme-song-premiere-date-trailer",
+        "https://www.crunchyroll.com/news/latest/2026/10/11/sss-class-revival-hunter-anime-teaser-trailer-additional-cast-ending-theme-song",
+        "https://sss-revival.com/news/index00070000.html",
+        "https://sss-revival.com/music/index.html",
+        "https://tapas.io/series/sss-class-revival-hunter/info"
+      ]
+    },
+    {
+      "slug": "the-fable-season-2-january-2027",
+      "beforeWords": 985,
+      "afterWords": 377,
+      "scope": "Consolidated repeated January 9 at 24:55 conversions and duplicated Yamaoka cast/visual sections; separated local TV timing from international episode access.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.vap.co.jp/the-fable-anime/",
+        "https://www.vap.co.jp/the-fable-anime/staffcast/",
+        "https://www.vap.co.jp/the-fable-anime/news/",
+        "https://kodansha.us/series/the-fable/"
+      ]
+    },
+    {
+      "slug": "one-punch-man-season-3-part-2-january-2027",
+      "beforeWords": 953,
+      "afterWords": 349,
+      "scope": "Replaced old unknown-day claim with December 1 January 9 23:00 TV start; retained distinction from January 27 disc and avoided unverified universal regional timing.",
+      "titleChanged": false,
+      "sources": [
+        "https://onepunchman-anime.net/news/archives/7997",
+        "https://onepunchman-anime.net/onair/",
+        "https://onepunchman-anime.net/goods/bd/season3_1.php",
+        "https://onepunchman-anime.net/news/archives/7808"
+      ]
+    },
+    {
+      "slug": "tank-chair-release-date",
+      "beforeWords": 1047,
+      "afterWords": 344,
+      "scope": "Exposed conflict between current English production Prime Video wording and older Kodansha Crunchyroll mention without inventing a worldwide licensing resolution; consolidated historical Japanese timetable.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.tankchair-anime.com/en/onair.php",
+        "https://www.tankchair-anime.com/onair.php",
+        "https://kodansha.us/2026/09/15/sirius-magazine-spotlight-sale/",
+        "https://kodansha.us/series/tank-chair/volume-1/",
+        "https://www.tankchair-anime.com/en/caststaff.php"
+      ]
+    },
+    {
+      "slug": "the-one-piece-netflix-february-2027",
+      "beforeWords": 1203,
+      "afterWords": 365,
+      "scope": "Updated month-only release to February 4 and added announced English cast from December Tudum; condensed remake/live-action/ongoing-anime and runtime guidance.",
+      "titleChanged": true,
+      "sources": [
+        "https://www.netflix.com/tudum/articles/the-one-piece-release-date",
+        "https://about.netflix.com/en/news/netflix-previews-its-animation-slate-for-2026-and-beyond"
+      ]
+    },
+    {
+      "slug": "bless-anime-akiharu-nakano-koki-uchiyama-january-2027",
+      "beforeWords": 1248,
+      "afterWords": 348,
+      "scope": "Added December Japanese streaming update including January 9 midnight Prime Video advance release, separated it from overseas Crunchyroll rights and condensed duplicated manga/catch-up advice.",
+      "titleChanged": false,
+      "sources": [
+        "https://bless-anime.com/onair/",
+        "https://www.aniplex.co.jp/news/detail/?id=71896",
+        "https://www.crunchyroll.com/es-es/news/announcements/2026/10/22/bless-anime-enero-2027-crunchyroll",
+        "https://kodansha.us/series/bless/volume-1/"
+      ]
+    },
+    {
+      "slug": "charisma-anime-release-date",
+      "beforeWords": 1201,
+      "afterWords": 372,
+      "scope": "Reframed elapsed November shorts, consolidated format/timing advice and added December 14 collaboration notice without treating its music video as episode one.",
+      "titleChanged": true,
+      "sources": [
+        "https://anime.charisma-house.com/",
+        "https://anime.charisma-house.com/news/72/",
+        "https://anime.charisma-house.com/news/138/"
+      ]
+    },
+    {
+      "slug": "otherworldly-munchkin-release-date",
+      "beforeWords": 1217,
+      "afterWords": 356,
+      "scope": "Consolidated repeated midnight conversions into one station table, retained documented quality-delay reason and current credits, and qualified prior streaming plan.",
+      "titleChanged": false,
+      "sources": [
+        "https://www.isekai-munchkin.com/news/topics.php?id=27073",
+        "https://www.isekai-munchkin.com/onair/",
+        "https://www.isekai-munchkin.com/news/topics.php?id=wp208",
+        "https://www.isekai-munchkin.com/staff/",
+        "https://www.isekai-munchkin.com/movie/"
+      ]
+    }
+  ],
+  "calendarEntriesAdded": 2,
+  "limits": "Scoped individual revisions, not blanket factual/legal clearance or AdSense approval. Calendar and monthly-guide synchronization do not count as additional full article reviews.",
+  "dependencySync": {
+    "path": "articles/anime-releasing-january-2027.html",
+    "titles": [
+      "murcielago-anime-january-2027",
+      "sss-class-revival-hunter-anime-january-2027",
+      "one-punch-man-season-3-part-2-january-2027"
+    ],
+    "countsAsIndividualReview": false
+  },
+  "validation": {
+    "publicationMedia": "11 source pages passed; prepared pages have one original cover and no embedded players",
+    "originalCoverInputs": "162 provenance inputs validated; artwork unchanged",
+    "calendarRegression": "passed 12-month rollover, date precision, filters and deduplication",
+    "publicationDates": "preserved for all 11 affected pages",
+    "searchIndex": "rebuilt 162 entries",
+    "diffCheck": "passed",
+    "liveVerification": "pending deployment"
+  }
+}

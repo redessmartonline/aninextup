@@ -2,7 +2,7 @@
   "intent": "Where to resume when Season 3 returns",
   "keyword": "One-Punch Man Season 3 Part 2: January 2027 Release, New Trailer and JAM Project Opening",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 953,
+  "editorialWords": 349,
   "cover": {
     "path": "/assets/images/external/45226d9fbc483ee612bb88cb6d4066c2cabd784e6d4d01b512ba72e9e3a206bf.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/45226d9fbc483ee612bb88cb6d4066c2cabd784e6d4d01b512ba72e9e3a206bf.webp",
@@ -13,8 +13,22 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://onepunchman-anime.net/news/archives/7808",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Replaced old unknown-day claim with December 1 January 9 23:00 TV start; retained distinction from January 27 disc and avoided unverified universal regional timing.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Replaced old unknown-day claim with December 1 January 9 23:00 TV start; retained distinction from January 27 disc and avoided unverified universal regional timing.",
+    "sources": [
+      "https://onepunchman-anime.net/news/archives/7997",
+      "https://onepunchman-anime.net/onair/",
+      "https://onepunchman-anime.net/goods/bd/season3_1.php",
+      "https://onepunchman-anime.net/news/archives/7808"
+    ],
+    "limits": "Public source checks only; no authenticated playback, complete regional language census or legal permission determination. Some primary text was indexed while direct retrieval failed. Tank Chair’s platform discrepancy remains qualified rather than invented away."
+  },
+  "publicationMediaScope": "Archived third-party raster identity is not copyright permission. Archived source images remain excluded from production; existing original cover inputs/provenance are retained."
 }

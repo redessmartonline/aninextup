@@ -1,8 +1,8 @@
 {
   "intent": "Is THE ONE PIECE a good first way into the story?",
-  "keyword": "THE ONE PIECE Release Date: February 2027, Episodes & Where to Watch",
+  "keyword": "THE ONE PIECE Netflix Release Date: February 4, 2027",
   "verifiedOn": "2026-11-15",
-  "editorialWords": 1203,
+  "editorialWords": 365,
   "cover": {
     "path": "/assets/images/external/67b9b7f3d42e3f9ec613e43732be4007bf25ff2dbb065594fdc2d8c895c87055.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/67b9b7f3d42e3f9ec613e43732be4007bf25ff2dbb065594fdc2d8c895c87055.webp",
@@ -13,8 +13,20 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://www.netflix.com/tudum/articles/the-one-piece-release-date",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official viewing and preview pages without embedding a player. It does not claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "revisionOn": "2026-12-14",
+  "revisionScope": "Updated month-only release to February 4 and added announced English cast from December Tudum; condensed remake/live-action/ongoing-anime and runtime guidance.",
+  "scopedSourceCheck": {
+    "checkedOn": "2026-12-14",
+    "scope": "Updated month-only release to February 4 and added announced English cast from December Tudum; condensed remake/live-action/ongoing-anime and runtime guidance.",
+    "sources": [
+      "https://www.netflix.com/tudum/articles/the-one-piece-release-date",
+      "https://about.netflix.com/en/news/netflix-previews-its-animation-slate-for-2026-and-beyond"
+    ],
+    "limits": "Public source checks only; no authenticated playback, complete regional language census or legal permission determination. Some primary text was indexed while direct retrieval failed. Tank Chair’s platform discrepancy remains qualified rather than invented away."
+  },
+  "publicationMediaScope": "Archived third-party raster identity is not copyright permission. Archived source images remain excluded from production; existing original cover inputs/provenance are retained."
 }
