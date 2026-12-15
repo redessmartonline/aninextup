@@ -1,14 +1,13 @@
 {
   "intent": "Find the confirmed premiere, resolve January 9 versus January 10, watch the official trailer and check streaming status.",
   "keyword": "A Pen Handcuffs and a Common-Law Marriage release date",
-  "verifiedOn": "2026-11-21",
-  "editorialWords": 1230,
+  "verifiedOn": "2026-12-15",
+  "editorialWords": 344,
   "sources": [
-    "https://pentowappa-anime.com/",
     "https://pentowappa-anime.com/news/",
+    "https://pentowappa-anime.com/#onair",
     "https://yenpress.com/titles/9798855417913-a-pen-handcuffs-and-a-common-law-marriage-vol-1",
-    "https://inoriminase.com/discography/2445/",
-    "https://www.hachette.co.nz/tank-gasuyama-shinichi-sawaragi/a-pen-handcuffs-and-a-common-law-marriage-vol-1"
+    "https://pentowappa-anime.com/"
   ],
   "limits": [
     "Japanese television slot is confirmed. Local times are editorial conversions, not streaming promises. No streaming platform, English dub date or episode count was confirmed."
@@ -22,13 +21,10 @@
     "verification": "Original generated thematic still-life; no copied character design, promotional composition, official logo or screenshot."
   },
   "video": {
-    "path": "/assets/images/covers/pen-handcuffs-common-law-marriage-original.webp",
-    "imageUrl": "https://aninextup.com/assets/article-covers/a-pen-handcuffs-common-law-marriage-release-date.png",
+    "status": "not-available",
     "sourceUrl": "https://pentowappa-anime.com/news/",
-    "credit": "Original editorial artwork by AniNextUp",
-    "sha256": "8c07725f8ad81cb3792216af49aea1daeeaa80bbf6c03e89165e98c7379420a3",
-    "verification": "Main PV linked by the official November 20 news page; original editorial thumbnail used.",
-    "status": "available",
-    "youtubeId": "pLuS4_5FziQ"
-  }
+    "reason": "This edition links to official promotional sources rather than embedding a player; no claim is made that official promotional videos do not exist."
+  },
+  "revisionOn": "2026-12-15",
+  "revisionScope": "Individual source review; update documented schedules/status, consolidate repeated answers and distinguish regional episodes from promotional, event and product dates."
 }

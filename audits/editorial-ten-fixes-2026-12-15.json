@@ -1,0 +1,163 @@
+{
+  "checkedOn": "2026-12-15",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 61,
+  "remaining": 101,
+  "changes": [
+    {
+      "slug": "a-certain-dark-item-release-date",
+      "beforeWords": 1234,
+      "afterWords": 327,
+      "sources": [
+        "https://toaru-project.com/item/news/index00190000.html",
+        "https://toaru-project.com/item/news/",
+        "https://toaru-project.com/item/onair/",
+        "https://www.crunchyroll.com/simulcasts",
+        "https://toaru-project.com/item/story/",
+        "https://toaru-project.com/item/"
+      ],
+      "titleChanged": false,
+      "scope": "Added December commentary-special interruption and December 18 episode-10 return; corrected Japanese advance stream and transactional Prime Video distinction."
+    },
+    {
+      "slug": "a-pen-handcuffs-common-law-marriage-release-date",
+      "beforeWords": 1230,
+      "afterWords": 344,
+      "sources": [
+        "https://pentowappa-anime.com/news/",
+        "https://pentowappa-anime.com/#onair",
+        "https://yenpress.com/titles/9798855417913-a-pen-handcuffs-and-a-common-law-marriage-vol-1",
+        "https://pentowappa-anime.com/"
+      ],
+      "titleChanged": false,
+      "scope": "Consolidated repeated midnight conversions and platform caveats; rechecked still-pending streaming, cast, music-product date and English manga route."
+    },
+    {
+      "slug": "ace-of-diamond-second-season",
+      "beforeWords": 835,
+      "afterWords": 347,
+      "sources": [
+        "https://diaace.com/products/8132/",
+        "https://diaace.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.youtube.com/watch?v=kLbI4teuPTc",
+        "https://diaace.com/arrivals/8274/"
+      ],
+      "titleChanged": false,
+      "scope": "Added official second-cour episodes 14–25 identifier and March 3 disc distinction; rechecked Japan and international schedules."
+    },
+    {
+      "slug": "aikatsu-stars-hoshiboshi-no-progress-release-date",
+      "beforeWords": 1144,
+      "afterWords": 347,
+      "sources": [
+        "https://www.aikatsu.net/aikatsustars_movie_progress/",
+        "https://www.aikatsu.net/aikatsustars_movie_progress/news/?id=30192",
+        "https://www.aikatsu.net/aikatsustars_movie_progress/news/?id=30191"
+      ],
+      "titleChanged": false,
+      "scope": "Added January 13 preview and December 17 lottery deadline plus December 11 guest voices; removed repetitive booking advice."
+    },
+    {
+      "slug": "akane-banashi-season-2-release-date",
+      "beforeWords": 957,
+      "afterWords": 356,
+      "sources": [
+        "https://www.aniplex.co.jp/lineup/akane-banashi_2",
+        "https://www.aniplex.co.jp/lineup/akane-banashi_2/news/detail/?id=71902",
+        "https://akane-banashi.com/news/?id=71285",
+        "https://www.viz.com/akane-banashi"
+      ],
+      "titleChanged": false,
+      "scope": "Replaced month-only window with dedicated Season 2 Aniplex dates and Japan streaming; added continuing episode numbering and venue-preview distinction."
+    },
+    {
+      "slug": "aoashi-season-2",
+      "beforeWords": 895,
+      "afterWords": 352,
+      "sources": [
+        "https://aoashi-pr.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://aoashi-pr.com/news/572/",
+        "https://aoashi-pr.com/",
+        "https://aoashi-pr.com/news/633/"
+      ],
+      "titleChanged": false,
+      "scope": "Added December 23 screening scope and current distributor sub/dub listing; retained documented 24-episode plan without inventing second-cour dates."
+    },
+    {
+      "slug": "aoharu-once-more-anime-release-date",
+      "beforeWords": 1253,
+      "afterWords": 353,
+      "sources": [
+        "https://animationid.com/post-3993/",
+        "https://animationid.com/",
+        "https://animationid.com/aoharuoncemore/",
+        "https://prtimes.jp/main/html/rd/p/000001831.000007785.html",
+        "https://www.youtube.com/watch?v=zydSyuyy0q8",
+        "https://livepocket.jp/e/cvquw",
+        "https://tokyopop.com/products/9781427888174_aoharu-once-more"
+      ],
+      "titleChanged": false,
+      "scope": "Rechecked month-only window, clarified Light Anime format and unresolved event weekday discrepancy, consolidated reading/platform advice."
+    },
+    {
+      "slug": "ascendance-of-a-bookworm-part-4",
+      "beforeWords": 1314,
+      "afterWords": 385,
+      "sources": [
+        "https://booklove-anime.jp/news/contents/article_qk1xesez9hf0kano.html",
+        "https://www.witstudio.co.jp/news/post-45",
+        "https://booklove-anime.jp/",
+        "https://j-novel.club/series/ascendance-of-a-bookworm"
+      ],
+      "titleChanged": false,
+      "scope": "Consolidated repeated unknown-date/season-number answers; separated October 3 production and October 5 studio notices and retained Part 4 Volume 1 reading route."
+    },
+    {
+      "slug": "black-clover-season-2",
+      "beforeWords": 1184,
+      "afterWords": 342,
+      "sources": [
+        "https://bclover.jp/story/index.php",
+        "https://bclover.jp/onair/",
+        "https://www.crunchyroll.com/simulcasts",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.youtube.com/watch?v=9QyiEgv33z4"
+      ],
+      "titleChanged": false,
+      "scope": "Replaced stale episode-4 snapshot with episode-12/page-182 index; clarified preview versus playback and corrected BS late-night calendar date."
+    },
+    {
+      "slug": "chitose-ramune-bottle-cour-2",
+      "beforeWords": 1034,
+      "afterWords": 344,
+      "sources": [
+        "https://chiramune.com/news/",
+        "https://chiramune.com/news/index00790000.html",
+        "https://chiramune.com/news/index00720000.html",
+        "https://chiramune.com/onair/",
+        "https://chiramune.com/news/index00630000.html",
+        "https://chiramune.com/books/"
+      ],
+      "titleChanged": false,
+      "scope": "Replaced stale episode-16 snapshot with December status, added episode-17 Haru marker and December 16 cast discussion; consolidated recap and domestic-clock guidance."
+    }
+  ],
+  "dependencySync": {
+    "path": "articles/anime-releasing-january-2027.html",
+    "scope": "Akane-banashi row, summary counts and dated scope note only",
+    "countsAsIndividualReview": false
+  },
+  "artwork": "No title, illustration input, provenance or cover manifest changed; all 162 cover images expected byte-identical.",
+  "validation": {
+    "sourceMedia": "11 pages passed, zero blocking findings",
+    "preparedMedia": "11 prepared pages passed: one original cover, no embedded video, unique IDs and valid fragment links; all 162 original artwork inputs verified",
+    "calendarRegression": "12-month rollover, date precision, filters and deduplication passed",
+    "live": "pending deployment",
+    "publicationDates": "11 original dates and cover titles preserved",
+    "tests": "publication media six tests, search index two tests and policy regression passed"
+  },
+  "limits": "No private AdSense account access or review submission; no approval guarantee or blanket rights determination.",
+  "sourceReviewMethod": "Official production, studio, publisher and distributor pages checked December 15. Where direct retrieval failed (notably diaace and Animation ID), indexed text from the primary page was cross-checked against the named producer notices; no full-episode availability was inferred from trailers or preview entries."
+}

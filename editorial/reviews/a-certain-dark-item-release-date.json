@@ -2,12 +2,15 @@
   "intent": "Find the A Certain Dark Item anime release schedule, local streaming availability and viewing order.",
   "keyword": "A Certain Dark Item where to watch",
   "sources": [
+    "https://toaru-project.com/item/news/index00190000.html",
+    "https://toaru-project.com/item/news/",
     "https://toaru-project.com/item/onair/",
+    "https://www.crunchyroll.com/simulcasts",
     "https://toaru-project.com/item/story/",
-    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+    "https://toaru-project.com/item/"
   ],
-  "editorialWords": 1234,
-  "verifiedOn": "2026-11-14",
+  "editorialWords": 327,
+  "verifiedOn": "2026-12-15",
   "cover": {
     "path": "/assets/images/generated/a-certain-dark-item-release-date.webp",
     "imageUrl": "https://aninextup.com/assets/images/generated/a-certain-dark-item-release-date.webp",
@@ -17,16 +20,10 @@
     "sourceUrl": "https://aninextup.com/assets/images/generated/a-certain-dark-item-release-date.webp"
   },
   "video": {
-    "path": "/assets/images/generated/a-certain-dark-item-release-date-trailer.webp",
-    "imageUrl": "https://aninextup.com/assets/images/generated/a-certain-dark-item-release-date-trailer.webp",
-    "sha256": "1f5bb62b569b92831e9afe612850a9ac62a60c3a2a33d03677322175accceaa3",
-    "credit": "AniNextUp",
-    "verification": "Original AniNextUp typography and geometric artwork. No third-party visual is used.",
-    "sourceUrl": "https://www.youtube.com/watch?v=bf6XcU3uL9I",
-    "status": "available",
-    "youtubeId": "bf6XcU3uL9I",
-    "channel": "Toaru Project"
+    "status": "not-available",
+    "sourceUrl": "https://toaru-project.com/item/news/index00190000.html",
+    "reason": "This edition links to official promotional sources rather than embedding a player; no claim is made that official promotional videos do not exist."
   },
-  "revisionOn": "2026-12-06",
-  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
+  "revisionOn": "2026-12-15",
+  "revisionScope": "Individual source review; update documented schedules/status, consolidate repeated answers and distinguish regional episodes from promotional, event and product dates."
 }

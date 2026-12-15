@@ -1,8 +1,8 @@
 {
   "intent": "How to catch up if you follow football but missed Season 1",
   "keyword": "Aoashi Season 2: Release Date and Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 895,
+  "verifiedOn": "2026-12-15",
+  "editorialWords": 352,
   "cover": {
     "path": "/assets/images/covers/aoashi-season-2-official.jpg",
     "imageUrl": "https://aninextup.com/assets/images/covers/aoashi-season-2-official.jpg",
@@ -13,8 +13,17 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://aoashi-pr.com/onair/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links to official promotional sources rather than embedding a player; no claim is made that official promotional videos do not exist."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://aoashi-pr.com/onair/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://aoashi-pr.com/news/572/",
+    "https://aoashi-pr.com/",
+    "https://aoashi-pr.com/news/633/"
+  ],
+  "revisionOn": "2026-12-15",
+  "revisionScope": "Individual source review; update documented schedules/status, consolidate repeated answers and distinguish regional episodes from promotional, event and product dates."
 }

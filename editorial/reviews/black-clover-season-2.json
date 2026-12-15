@@ -1,8 +1,8 @@
 {
   "intent": "Find your place when episode numbers differ",
   "keyword": "Black Clover Season 2 Schedule & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1184,
+  "verifiedOn": "2026-12-15",
+  "editorialWords": 342,
   "cover": {
     "path": "/assets/images/black-clover-season-2.jpg",
     "imageUrl": "https://aninextup.com/assets/images/black-clover-season-2.jpg",
@@ -12,9 +12,18 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://bclover.jp/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://bclover.jp/story/index.php",
+    "reason": "This edition links to official promotional sources rather than embedding a player; no claim is made that official promotional videos do not exist."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://bclover.jp/story/index.php",
+    "https://bclover.jp/onair/",
+    "https://www.crunchyroll.com/simulcasts",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://www.youtube.com/watch?v=9QyiEgv33z4"
+  ],
+  "revisionOn": "2026-12-15",
+  "revisionScope": "Individual source review; update documented schedules/status, consolidate repeated answers and distinguish regional episodes from promotional, event and product dates."
 }

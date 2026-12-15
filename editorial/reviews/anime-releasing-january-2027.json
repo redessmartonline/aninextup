@@ -23,7 +23,7 @@
     ],
     "scope": "Only the SAKAMOTO DAYS Season 2 row, comparison table and matching paragraphs were synchronized to Netflix Tudum's January 18, 2027 date. Other titles were not reverified."
   },
-  "editorialWords": 1692,
+  "editorialWords": 1706,
   "dependencyUpdates": [
     {
       "checkedOn": "2026-12-14",
@@ -33,6 +33,11 @@
         "https://sss-revival.com/onair/index.html",
         "https://onepunchman-anime.net/news/archives/7997"
       ]
+    },
+    {
+      "checkedOn": "2026-12-15",
+      "scope": "Akane-banashi row moved to dated table; summary counts aligned; not a full individual roundup review.",
+      "source": "https://www.aniplex.co.jp/lineup/akane-banashi_2"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "intent": "Find the watch order, first English novel and confirmed status of the Royal Academy anime.",
   "keyword": "Ascendance of a Bookworm Part 4 anime",
-  "verifiedOn": "2026-11-15",
+  "verifiedOn": "2026-12-15",
   "cover": {
     "path": "/assets/images/external/2ca9757745317315ad9bd2266c92716d1f8d96890f355a89c8b840c521000ba4.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/2ca9757745317315ad9bd2266c92716d1f8d96890f355a89c8b840c521000ba4.webp",
@@ -11,7 +11,16 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.witstudio.co.jp/news/post-45",
-    "reason": "The studio announcement does not provide a dedicated Part 4 trailer."
-  }
+    "sourceUrl": "https://booklove-anime.jp/news/contents/article_qk1xesez9hf0kano.html",
+    "reason": "This edition links to official promotional sources rather than embedding a player; no claim is made that official promotional videos do not exist."
+  },
+  "editorialWords": 385,
+  "sources": [
+    "https://booklove-anime.jp/news/contents/article_qk1xesez9hf0kano.html",
+    "https://www.witstudio.co.jp/news/post-45",
+    "https://booklove-anime.jp/",
+    "https://j-novel.club/series/ascendance-of-a-bookworm"
+  ],
+  "revisionOn": "2026-12-15",
+  "revisionScope": "Individual source review; update documented schedules/status, consolidate repeated answers and distinguish regional episodes from promotional, event and product dates."
 }
