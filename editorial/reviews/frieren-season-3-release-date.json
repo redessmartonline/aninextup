@@ -1,8 +1,8 @@
 {
-  "intent": "What to remember before the Golden Land Arc",
-  "keyword": "Frieren Season 3 Release Date: October 2027 & Golden Land Arc",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 877,
+  "intent": "Frieren: Beyond Journey’s End Season 3 is announced for October 2027 on Nippon TV’s network. The confirmed story is the Golden Land Arc; an exact premiere day has not been supplied in that announcement.",
+  "keyword": "frieren season 3 release date",
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 417,
   "cover": {
     "path": "/assets/images/external/0511bbb5e9b81ac2d27651bd7b913658f09c7656b719911437ee80e09b28a207.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/0511bbb5e9b81ac2d27651bd7b913658f09c7656b719911437ee80e09b28a207.webp",
@@ -13,8 +13,17 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://frieren-anime.jp/news/5417/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player; this is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://frieren-anime.jp/news/5417/",
+    "https://frieren-anime.jp/news/6192/",
+    "https://frieren-anime.jp/news/",
+    "https://www.viz.com/frieren-beyond-journeys-end"
+  ],
+  "limits": [
+    "Scoped editorial and source review, not legal clearance or an AdSense approval guarantee."
+  ]
 }

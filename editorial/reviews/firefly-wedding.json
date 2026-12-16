@@ -1,8 +1,8 @@
 {
-  "intent": "How to keep the anime and the live-action project separate",
-  "keyword": "Firefly Wedding Anime Release Date, Streaming & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 880,
+  "intent": "Firefly Wedding is in its weekly run. Fuji TV lists episode 11 for December 18, 2026, at 11:30 p.m. JST; Japanese streaming follows a separate after-midnight slot.",
+  "keyword": "firefly wedding",
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 404,
   "cover": {
     "path": "/assets/images/covers/firefly-wedding.jpg",
     "imageUrl": "https://aninextup.com/assets/images/covers/firefly-wedding.jpg",
@@ -12,9 +12,18 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://i0.wp.com/anitrendz.net/news/wp-content/uploads/2026/09/Firefly-Wedding-key-visual-1-e1788687986414.jpg?fit=850%2C480&ssl=1",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.fujitv.co.jp/b_hp/hotaru-anime/index.html",
+    "reason": "This edition links official promotional sources rather than embedding a player; this is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.fujitv.co.jp/b_hp/hotaru-anime/index.html",
+    "https://hotaru-anime.com/onair/",
+    "https://shogakukan-comic.jp/book?isbn=9784098548484",
+    "https://www.viz.com/firefly-wedding"
+  ],
+  "limits": [
+    "Scoped editorial and source review, not legal clearance or an AdSense approval guarantee."
+  ]
 }

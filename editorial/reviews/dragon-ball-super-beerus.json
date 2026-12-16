@@ -1,21 +1,20 @@
 {
-  "intent": "Find the English dub premiere time and Crunchyroll territories for the enhanced Beerus edition.",
-  "keyword": "Dragon Ball Super Beerus English dub release date and schedule",
+  "intent": "Dragon Ball Super: Beerus is an enhanced edition of Dragon Ball Super, rather than a sequel set after its ending. Crunchyroll lists separate weekly subtitled and dubbed release slots.",
+  "keyword": "dragon ball super beerus",
   "secondaryQuestions": [
     "Where is the dub available?",
     "How does the dub differ from the October simulcast?",
     "Which actors return?"
   ],
-  "editorialWords": 1274,
-  "verifiedOn": "2026-11-06",
+  "editorialWords": 439,
+  "verifiedOn": "2026-12-16",
   "sources": [
-    "https://www.crunchyroll.com/news/announcements/2026/11/5/dragon-ball-super-beerus-english-spanish-portuguese-dubs-stream-november-12",
-    "https://www.theouterhaven.net/dragon-ball-super-beerus-english-spanish-and-portuguese-dubs-arrive-november-12-on-crunchyroll/",
     "https://dragonball-super.com/en/",
-    "https://www.youtube.com/watch?v=4QE8zlsU_D4"
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
   ],
   "limits": [
-    "Weekly cadence announced; later individual episode times were not verified. Crunchyroll original announcement blocked direct text access in the verification environment; joint press release and official video checked."
+    "Scoped editorial and source review, not legal clearance or an AdSense approval guarantee."
   ],
   "cover": {
     "path": "/assets/images/external/7d7b33621b4a2237a7a06c78c52125800a86a1194508f4657363639745cad120.webp",
@@ -30,14 +29,8 @@
     "verification": "Existing series cover compared with official Super Surge artwork."
   },
   "video": {
-    "path": "/assets/images/covers/dragon-ball-super-beerus-dub-trailer.webp",
-    "imageUrl": "https://i.ytimg.com/vi/4QE8zlsU_D4/maxresdefault.jpg",
-    "sha256": "0a74cafb7ecb06c0ac2d14a102b5346b27052df132424d44d69542996b672c9d",
-    "status": "available",
-    "sourceUrl": "https://www.youtube.com/watch?v=4QE8zlsU_D4",
-    "youtubeId": "4QE8zlsU_D4",
-    "channel": "Crunchyroll",
-    "uploadDate": "2026-11-05T09:00:27-08:00",
-    "verification": "Original YouTube watch metadata matches the joint press release embed and reports embeddable."
+    "status": "not-available",
+    "sourceUrl": "https://dragonball-super.com/en/",
+    "reason": "This edition links official promotional sources rather than embedding a player; this is not a claim that no official video exists."
   }
 }

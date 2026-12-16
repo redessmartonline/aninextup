@@ -1,0 +1,134 @@
+{
+  "checkedOn": "2026-12-16",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 81,
+  "remaining": 81,
+  "changes": [
+    {
+      "slug": "dragon-ball-super-beerus",
+      "beforeWords": 1229,
+      "afterWords": 439,
+      "sources": [
+        "https://dragonball-super.com/en/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Dragon Ball Super: Beerus is an enhanced edition of Dragon Ball Super, rather than a sequel set after its ending. Crunchyroll lists separate weekly subtitled and dubbed release slots."
+    },
+    {
+      "slug": "dreamland-release-date",
+      "beforeWords": 925,
+      "afterWords": 455,
+      "sources": [
+        "https://www.dreamland-anime.com/",
+        "https://www.dreamland-anime.com/news/",
+        "https://www.ellipseanimation.com/production/dreamland/",
+        "https://www.dreamland-anime.com/abema%E3%81%A7%E3%81%AE%E4%B8%80%E6%8C%99%E6%94%BE%E9%80%81%E3%81%8C%E6%B1%BA%E5%AE%9A%EF%BC%81-2/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Dreamland is airing in Japan; the October premiere is no longer an upcoming launch. The Japanese site’s latest update is a December 14 ABEMA marathon announcement."
+    },
+    {
+      "slug": "eleceed-anime-april-2027-release-date",
+      "beforeWords": 862,
+      "afterWords": 407,
+      "sources": [
+        "https://eleceed-anime.com/",
+        "https://eleceed-anime.com/news/",
+        "https://eleceed-anime.com/news/the-official-english-trailer-is-here/",
+        "https://www.webtoons.com/en/action/eleceed/list?title_no=1571",
+        "https://www.crunchyroll.com/es-es/news/announcements/2026/8/1/shangri-la-frontier-3-eleceed-anime-en-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "ELECEED is scheduled for April 2027. The official October 21 update supersedes the older announcement that named 2026, but does not supply a premiere day."
+    },
+    {
+      "slug": "firefly-wedding",
+      "beforeWords": 880,
+      "afterWords": 404,
+      "sources": [
+        "https://www.fujitv.co.jp/b_hp/hotaru-anime/index.html",
+        "https://hotaru-anime.com/onair/",
+        "https://shogakukan-comic.jp/book?isbn=9784098548484",
+        "https://www.viz.com/firefly-wedding"
+      ],
+      "titleChanged": false,
+      "scope": "Firefly Wedding is in its weekly run. Fuji TV lists episode 11 for December 18, 2026, at 11:30 p.m. JST; Japanese streaming follows a separate after-midnight slot."
+    },
+    {
+      "slug": "fledgling-demon-lords-starter-shop",
+      "beforeWords": 1315,
+      "afterWords": 415,
+      "sources": [
+        "https://www.sudachi-anime.com/onair/",
+        "https://www.sudachi-anime.com/",
+        "https://kmanga.kodansha.com/title/10632/episode/360375"
+      ],
+      "titleChanged": false,
+      "scope": "The Fledgling Demon Lord’s Starter Shop premieres January 4, 2027, at 11:30 p.m. JST on TOKYO MX and BS11. MBS starts later, in a January 5 late-night programming slot."
+    },
+    {
+      "slug": "frieren-season-3-release-date",
+      "beforeWords": 877,
+      "afterWords": 417,
+      "sources": [
+        "https://frieren-anime.jp/news/5417/",
+        "https://frieren-anime.jp/news/6192/",
+        "https://frieren-anime.jp/news/",
+        "https://www.viz.com/frieren-beyond-journeys-end"
+      ],
+      "titleChanged": false,
+      "scope": "Frieren: Beyond Journey’s End Season 3 is announced for October 2027 on Nippon TV’s network. The confirmed story is the Golden Land Arc; an exact premiere day has not been supplied in that announcement."
+    },
+    {
+      "slug": "full-clearing-another-world-zero-believers-premiere",
+      "beforeWords": 1016,
+      "afterWords": 404,
+      "sources": [
+        "https://zero-believers-anime.com/",
+        "https://j-novel.club/series/full-clearing-another-world-under-a-goddess-with-zero-believers"
+      ],
+      "titleChanged": false,
+      "scope": "Full Clearing Another World under a Goddess with Zero Believers is airing in Japan. The official page has conflicting headline and detailed times, so the channel timetable needs to be read carefully."
+    },
+    {
+      "slug": "getting-shots-on-a-frying-pan-anime-release-date",
+      "beforeWords": 1222,
+      "afterWords": 392,
+      "sources": [
+        "https://nabetama.asmik-ace.co.jp/",
+        "https://nabetama.asmik-ace.co.jp/news/news04/",
+        "https://comic-walker.com/detail/KC_003969_S"
+      ],
+      "titleChanged": false,
+      "scope": "Getting Shots on a Frying Pan starts in Nippon TV’s January 5, 2027, 25:29 slot. On a normal calendar, that is January 6 at 1:29 a.m. JST; the first listed online release is later that morning."
+    },
+    {
+      "slug": "ghost-of-tsushima-legends-anime-2028",
+      "beforeWords": 1183,
+      "afterWords": 406,
+      "sources": [
+        "https://www.crunchyroll.com/es/news/latest/2026/12/8/ghost-of-tsushima-legends-anime-trailer-kappei-yamaguchi",
+        "https://www.crunchyroll.com/news/latest/2026/10/9/ghost-of-tsushima-legends-anime-2028-release",
+        "https://blog.playstation.com/2020/08/17/ghost-of-tsushima-legends-coming-to-ps4-fall-2020/",
+        "https://www.sonymusic.com/sonymusic/crunchyroll-aniplex-sme-and-playstation-productions-to-produce-anime-ghost-of-tsushima-legends/"
+      ],
+      "titleChanged": false,
+      "scope": "Ghost of Tsushima: Legends remains scheduled for 2028, replacing its original 2027 target. Crunchyroll’s December 8 update adds a short trailer and Kappei Yamaguchi to the cast."
+    },
+    {
+      "slug": "glasses-with-a-chance-of-delinquent-anime",
+      "beforeWords": 1310,
+      "afterWords": 410,
+      "sources": [
+        "https://otasukebu.com/news/post-114",
+        "https://otasukebu.com/",
+        "https://sevenseasentertainment.com/series/glasses-with-a-chance-of-delinquent/"
+      ],
+      "titleChanged": false,
+      "scope": "Glasses with a Chance of Delinquent is scheduled for April 2027 in Japan. Its announcement names the ANiMAZiNG television block, BS11 and ABEMA, without specifying an exact premiere day."
+    }
+  ]
+}

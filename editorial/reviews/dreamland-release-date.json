@@ -1,8 +1,8 @@
 {
-  "intent": "How to compare the French stream and the Japanese broadcast",
-  "keyword": "Dreamland Anime: Where to Watch, Episodes & Dub Status",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 925,
+  "intent": "Dreamland is airing in Japan; the October premiere is no longer an upcoming launch. The Japanese site’s latest update is a December 14 ABEMA marathon announcement.",
+  "keyword": "dreamland release date",
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 455,
   "cover": {
     "path": "/assets/images/external/464fe8b443351afa19e3034fb79825f137bd4119d17554ffd1f1fb6cb393c825.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/464fe8b443351afa19e3034fb79825f137bd4119d17554ffd1f1fb6cb393c825.webp",
@@ -12,9 +12,19 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.dreamland-anime.com/2026%E5%B9%B410%E6%9C%8817%E6%97%A5%E3%82%88%E3%82%8A%E6%94%BE%E9%80%81%E9%96%8B%E5%A7%8B%EF%BC%81/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.dreamland-anime.com/",
+    "reason": "This edition links official promotional sources rather than embedding a player; this is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.dreamland-anime.com/",
+    "https://www.dreamland-anime.com/news/",
+    "https://www.ellipseanimation.com/production/dreamland/",
+    "https://www.dreamland-anime.com/abema%E3%81%A7%E3%81%AE%E4%B8%80%E6%8C%99%E6%94%BE%E9%80%81%E3%81%8C%E6%B1%BA%E5%AE%9A%EF%BC%81-2/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+  ],
+  "limits": [
+    "Scoped editorial and source review, not legal clearance or an AdSense approval guarantee."
+  ]
 }

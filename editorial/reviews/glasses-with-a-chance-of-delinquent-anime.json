@@ -1,0 +1,27 @@
+{
+  "cover": {
+    "path": "/assets/images/covers/glasses-with-a-chance-of-delinquent-anime-project-art.webp",
+    "imageUrl": "https://aninextup.com/assets/images/covers/glasses-with-a-chance-of-delinquent-anime-project-art.webp",
+    "sourceUrl": "https://aninextup.com/assets/images/covers/glasses-with-a-chance-of-delinquent-anime-project-art.webp",
+    "sha256": "7d99b17f44d7666a7dd37de9c32a50097bfd1f4cbd181659a4206c2f50d0fd9d",
+    "credit": "AniNextUp original editorial artwork",
+    "verification": "Exact project artwork bytes from the existing provenance-reviewed cover manifest. Production retains its established panel and headline composition; archived input may be a multi-panel source sheet."
+  },
+  "intent": "Glasses with a Chance of Delinquent is scheduled for April 2027 in Japan. Its announcement names the ANiMAZiNG television block, BS11 and ABEMA, without specifying an exact premiere day.",
+  "keyword": "glasses with a chance of delinquent anime",
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 410,
+  "sources": [
+    "https://otasukebu.com/news/post-114",
+    "https://otasukebu.com/",
+    "https://sevenseasentertainment.com/series/glasses-with-a-chance-of-delinquent/"
+  ],
+  "limits": [
+    "Scoped editorial and source review, not legal clearance or an AdSense approval guarantee."
+  ],
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://otasukebu.com/news/post-114",
+    "reason": "This edition links official promotional sources rather than embedding a player; this is not a claim that no official video exists."
+  }
+}

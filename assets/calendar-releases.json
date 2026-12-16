@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-31",
+  "updated": "2026-12-16",
   "releases": [
     {
       "id": "ms-isshiki-love",
@@ -78,6 +78,19 @@
       "articleSlug": "articles/twisted-wonderland-savanaclaw",
       "verifiedOn": "2026-10-31",
       "status": "month-confirmed"
+    },
+    {
+      "id": "fledgling-demon-lords-starter-shop",
+      "title": "The Fledgling Demon Lord’s Starter Shop",
+      "date": "2027-01-04",
+      "dateLabel": "January 4, 2027 · 23:30 JST",
+      "platform": "TOKYO MX / BS11 (Japan); MBS later",
+      "category": "TV Anime",
+      "region": "Japan",
+      "sourceUrl": "https://www.sudachi-anime.com/onair/",
+      "articleSlug": "articles/fledgling-demon-lords-starter-shop",
+      "verifiedOn": "2026-12-16",
+      "status": "confirmed"
     }
   ]
 }

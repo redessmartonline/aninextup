@@ -1,0 +1,27 @@
+{
+  "cover": {
+    "path": "/assets/images/covers/fledgling-demon-lords-starter-shop-project-art.webp",
+    "imageUrl": "https://aninextup.com/assets/images/covers/fledgling-demon-lords-starter-shop-project-art.webp",
+    "sourceUrl": "https://aninextup.com/assets/images/covers/fledgling-demon-lords-starter-shop-project-art.webp",
+    "sha256": "c6a8c9f839d6fef990529d0cb1bd6a38aa87488baa27d3326f14ab663b369f56",
+    "credit": "AniNextUp original editorial artwork",
+    "verification": "Exact project artwork bytes from the existing provenance-reviewed cover manifest. Production retains its established panel and headline composition; archived input may be a multi-panel source sheet."
+  },
+  "intent": "The Fledgling Demon Lord’s Starter Shop premieres January 4, 2027, at 11:30 p.m. JST on TOKYO MX and BS11. MBS starts later, in a January 5 late-night programming slot.",
+  "keyword": "fledgling demon lords starter shop",
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 415,
+  "sources": [
+    "https://www.sudachi-anime.com/onair/",
+    "https://www.sudachi-anime.com/",
+    "https://kmanga.kodansha.com/title/10632/episode/360375"
+  ],
+  "limits": [
+    "Scoped editorial and source review, not legal clearance or an AdSense approval guarantee."
+  ],
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.sudachi-anime.com/onair/",
+    "reason": "This edition links official promotional sources rather than embedding a player; this is not a claim that no official video exists."
+  }
+}
