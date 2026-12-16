@@ -1,8 +1,8 @@
 {
   "intent": "Which Dandivine schedule should you follow?",
   "keyword": "Dandivine Release Date & Where to Watch: Japan Schedule, Cast and Story",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1175,
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 358,
   "cover": {
     "path": "/assets/images/external/d548e02cc2d509b8e38cf018d703a0dd7b201a443a324681d6983050449597d8.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/d548e02cc2d509b8e38cf018d703a0dd7b201a443a324681d6983050449597d8.webp",
@@ -12,9 +12,16 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://corporate.goodsmile.com/ja/news/4379/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://gattaishin.com/dandivine/news/977/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://gattaishin.com/dandivine/news/977/",
+    "https://gattaishin.com/dandivine/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+  ],
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Added dated December catch-up programs and current episode-11 promotional status; separated Japanese midnight labels from international schedule."
 }

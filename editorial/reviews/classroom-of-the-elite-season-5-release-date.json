@@ -1,12 +1,11 @@
 {
   "intent": "Find Season 5 first-half 2027 release window, interpret two-part Year 2 second-semester structure, watch official teaser and distinguish old Season 4 schedules.",
   "keyword": "Classroom of the Elite season 5 release date",
-  "verifiedOn": "2026-11-24",
-  "editorialWords": 1250,
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 389,
   "sources": [
     "https://you-zitsu.com/news.html",
     "https://you-zitsu.com/onair.html",
-    "https://you-zitsu.com/story.html",
     "https://www.youtube.com/watch?v=HGjA4D5IKPI",
     "https://www.penguinrandomhouse.com/books/725441/classroom-of-the-elite-year-2-light-novel-vol-5-by-syougo-kinugasa-illustrated-by-tomoseshunsaku/paperback/"
   ],
@@ -22,13 +21,10 @@
     "verification": "Original generated school-strategy illustration with chessboard; no official character likeness, poster composition, logo or screenshot."
   },
   "video": {
-    "path": "/assets/images/covers/classroom-elite-season-5-original.webp",
-    "imageUrl": "https://aninextup.com/assets/article-covers/classroom-of-the-elite-season-5-release-date.png",
+    "status": "not-available",
     "sourceUrl": "https://you-zitsu.com/news.html",
-    "credit": "Original editorial artwork by AniNextUp",
-    "sha256": "3d63c454d0e6af9455a102ef8993cd0aaee387a7da286614ac5142ef7d101e3a",
-    "verification": "The November 22 production announcement links this exact teaser visual movie; original editorial thumbnail used.",
-    "status": "available",
-    "youtubeId": "HGjA4D5IKPI"
-  }
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
+  },
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Added named fifth-season production staff, retained first-half-only 2027 scope, and separated fourth-season schedule and Year 2 novel numbering."
 }

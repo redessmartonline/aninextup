@@ -1,0 +1,169 @@
+{
+  "checkedOn": "2026-12-16",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 71,
+  "remaining": 91,
+  "changes": [
+    {
+      "slug": "evangelion-netflix-release-date-watch-order",
+      "beforeWords": 926,
+      "afterWords": 407,
+      "sources": [
+        "https://about.netflix.com/en/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary",
+        "https://www.netflix.com/title/83162991",
+        "https://www.netflix.com/title/70129020",
+        "https://www.netflix.com/title/70297628",
+        "https://www.netflix.com/title/83163001",
+        "https://store.gkids.com/pages/neon-genesis-evangelion"
+      ],
+      "titleChanged": false,
+      "scope": "Consolidated movie order and original-era distinctions; rechecked December 18 worldwide arrival without inventing upload or audio details."
+    },
+    {
+      "slug": "jump-festa-2027-schedule-dates-streaming",
+      "beforeWords": 1087,
+      "afterWords": 522,
+      "sources": [
+        "https://www.jumpfesta.com/",
+        "https://www.jumpfesta.com/stage/superstage/",
+        "https://www.jumpfesta.com/guide/attention/",
+        "https://www.jumpfesta.com/stage/program/",
+        "https://www.jumpfesta.com/guide/pm-ticket/",
+        "https://www.jumpfesta.com/stage/station/"
+      ],
+      "titleChanged": false,
+      "scope": "Rechecked all 15 Super Stage slots against current official program data; added explicit Jump Channel coverage, December afternoon-entry applications and US date conversions."
+    },
+    {
+      "slug": "bocchi-the-rock-starry-footprints-movie",
+      "beforeWords": 1411,
+      "afterWords": 344,
+      "sources": [
+        "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71600",
+        "https://en.cloverworks.co.jp/works/btr_m_hoshi/",
+        "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71720",
+        "https://bocchi.rocks/hoshinoashiato/",
+        "https://www.youtube.com/watch?v=4pYw8hZRVCM",
+        "https://bocchi.rocks/tv/introduction/",
+        "https://yenpress.com/titles/9781975378097-bocchi-the-rock-vol-5",
+        "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71601"
+      ],
+      "titleChanged": false,
+      "scope": "Added January 31 festival-appearance distinction and CloverWorks project credits; consolidated prequel/Season 2/compilation and ticket-date confusion."
+    },
+    {
+      "slug": "classroom-of-the-elite-season-5-release-date",
+      "beforeWords": 1250,
+      "afterWords": 389,
+      "sources": [
+        "https://you-zitsu.com/news.html",
+        "https://you-zitsu.com/onair.html",
+        "https://www.youtube.com/watch?v=HGjA4D5IKPI",
+        "https://www.penguinrandomhouse.com/books/725441/classroom-of-the-elite-year-2-light-novel-vol-5-by-syougo-kinugasa-illustrated-by-tomoseshunsaku/paperback/"
+      ],
+      "titleChanged": false,
+      "scope": "Added named fifth-season production staff, retained first-half-only 2027 scope, and separated fourth-season schedule and Year 2 novel numbering."
+    },
+    {
+      "slug": "cosmoship-yamato-root-2199",
+      "beforeWords": 1028,
+      "afterWords": 350,
+      "sources": [
+        "https://www.production-ig.co.jp/hotnews/2026/100601/",
+        "https://www.khara.co.jp/2026/10/06/261005-1/",
+        "https://yamato-r2199.jp/news/261210-1/",
+        "https://yamato-r2199.jp/news/",
+        "https://www.khara.co.jp/news-en/page/12/",
+        "https://www.khara.co.jp/2024/10/13/241013/"
+      ],
+      "titleChanged": false,
+      "scope": "Added December exhibition versus movie-release distinction, consolidated repeated unknown-date/route answers and retained both directing and animation partners."
+    },
+    {
+      "slug": "dandivine-release-date",
+      "beforeWords": 1175,
+      "afterWords": 358,
+      "sources": [
+        "https://gattaishin.com/dandivine/news/977/",
+        "https://gattaishin.com/dandivine/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Added dated December catch-up programs and current episode-11 promotional status; separated Japanese midnight labels from international schedule."
+    },
+    {
+      "slug": "dark-machine-the-animation",
+      "beforeWords": 950,
+      "afterWords": 359,
+      "sources": [
+        "https://www.fujitv.com/animation/darkmachinetheanimation/",
+        "https://www.fujitv.co.jp/darkmachine_anime/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://playdarkmachine.com/en/",
+        "https://www.fujitv.co.jp/darkmachine_anime/",
+        "https://www.youtube.com/watch?v=P8FfvDLyMrY"
+      ],
+      "titleChanged": false,
+      "scope": "Rechecked Japanese station starts including Fukushima via official page payload and replaced old weekly-calendar ambiguity with current distributor listing; consolidated repeated premise/time guidance."
+    },
+    {
+      "slug": "delicious-in-dungeon-season-2-release-date",
+      "beforeWords": 904,
+      "afterWords": 368,
+      "sources": [
+        "https://delicious-in-dungeon.com/news.html",
+        "https://about.netflix.com/en/news/anime-expo-2026",
+        "https://delicious-in-dungeon.com/en/",
+        "https://www.youtube.com/watch?v=qRrXciq7-88"
+      ],
+      "titleChanged": false,
+      "scope": "Added December exhibition announcement and retained October 2027 window; clarified Netflix confirmation versus worldwide exclusivity and older announcement-video provenance."
+    },
+    {
+      "slug": "detective-is-already-dead-season-2",
+      "beforeWords": 1014,
+      "afterWords": 324,
+      "sources": [
+        "https://tanmoshi-anime.jp/Season2/news/",
+        "https://tanmoshi-anime.jp/Season2/onair/index.html",
+        "https://tanmoshi-anime.jp/Season2/bd/index.html",
+        "https://tanmoshi-anime.jp/Season2/news/index00340000.html",
+        "https://tanmoshi-anime.jp/Season2/story/index.html"
+      ],
+      "titleChanged": false,
+      "scope": "Replaced stale episode-3 snapshot with December episode-11 previews, clarified satellite versus earliest terrestrial/streaming times, and separated exhibition and Volume 1 disc dates."
+    },
+    {
+      "slug": "dr-stone-terraforming-anime",
+      "beforeWords": 924,
+      "afterWords": 383,
+      "sources": [
+        "https://dr-stone.jp/news/6340/",
+        "https://dr-stone.jp/news/6328/",
+        "https://dr-stone.jp/news/",
+        "https://dr-stone.jp/movie/terraforming/"
+      ],
+      "titleChanged": false,
+      "scope": "Consolidated repeated format/Season 5 unknowns and distinguished December museum event and website MOVIE video navigation from the unannounced anime format."
+    }
+  ],
+  "sourceMethods": {
+    "primaryPages": "Official production, publisher, broadcaster, studio, event organizer and distributor material rechecked.",
+    "dynamicPrimaryData": [
+      "https://www.jumpfesta.com/assets/js/schedule.js",
+      "https://www.fujitv.co.jp/darkmachine_anime/onair/ (public payload https://darkmachine.caracol.jp/onair/)",
+      "https://gattaishin.com/dandivine/news/977/ (public article JSON)"
+    ],
+    "bocchi": "Production page read directly; CloverWorks and Aniplex checked separately.",
+    "limits": "No private account inspection or inferred universal playback access."
+  },
+  "artwork": "No article title or public illustration input changed. Bocchi lacked a source review record and used an archived official-visual hero: normalized its source to an exact copy of its existing reviewed editorial-artwork manifest bytes and added the missing review record. Public cover generation still uses the unchanged original manifest. All 162 public cover bytes are expected unchanged.",
+  "validation": {
+    "publicationMedia": "10 source pages passed, zero blocking findings",
+    "publicationDates": "10 original dates and cover titles preserved",
+    "preparedPages": "10 prepared pages passed: one original cover each, no embedded video, unique IDs and valid section fragments; all 162 original cover inputs passed provenance validation",
+    "tests": "six publication-media, two search-index and policy regression passed",
+    "production": "pending deployment"
+  },
+  "limits": "No guarantee of AdSense approval or blanket rights clearance."
+}

@@ -1,8 +1,8 @@
 {
   "intent": "How to follow the anime alongside the game project",
   "keyword": "DARK MACHINE THE ANIMATION Release Date & Time",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 950,
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 359,
   "cover": {
     "path": "/assets/images/external/49e31d4758930a93fcc1ffae88b8fea573562730264670e3e5e43bd3e0656e74.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/49e31d4758930a93fcc1ffae88b8fea573562730264670e3e5e43bd3e0656e74.webp",
@@ -12,9 +12,19 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.fujitv.co.jp/fujitv/news/20251389.html",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.fujitv.com/animation/darkmachinetheanimation/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://www.fujitv.com/animation/darkmachinetheanimation/",
+    "https://www.fujitv.co.jp/darkmachine_anime/onair/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://playdarkmachine.com/en/",
+    "https://www.fujitv.co.jp/darkmachine_anime/",
+    "https://www.youtube.com/watch?v=P8FfvDLyMrY"
+  ],
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Rechecked Japanese station starts including Fukushima via official page payload and replaced old weekly-calendar ambiguity with current distributor listing; consolidated repeated premise/time guidance."
 }

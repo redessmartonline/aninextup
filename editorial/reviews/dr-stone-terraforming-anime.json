@@ -1,12 +1,15 @@
 {
   "intent": "Distinguish confirmed production, format, date and viewing availability without unsupported assumptions.",
   "keyword": "Dr. STONE TERRAFORMING: Story, Trailer and Release Status",
-  "verifiedOn": "2026-11-26",
+  "verifiedOn": "2026-12-16",
   "reviewScope": "Copy and media-input review; compiled production uses the separately audited original cover registry.",
   "factualVerifiedOn": "2026-11-26",
-  "editorialWords": 924,
+  "editorialWords": 383,
   "sources": [
-    "https://dr-stone.jp/news/6340/"
+    "https://dr-stone.jp/news/6340/",
+    "https://dr-stone.jp/news/6328/",
+    "https://dr-stone.jp/news/",
+    "https://dr-stone.jp/movie/terraforming/"
   ],
   "limits": [
     "Source identity and output policy checked; no license for archived third-party imagery is asserted. Original illustration substituted in the source hero and preview."
@@ -20,12 +23,10 @@
     "verification": "Derived from the existing project-created cover input, whose identity and history are recorded in editorial/cover-provenance.json. Not an official promotional visual."
   },
   "video": {
-    "status": "available",
-    "youtubeId": "-Vk8vSnnmnY",
+    "status": "not-available",
     "sourceUrl": "https://dr-stone.jp/news/6340/",
-    "path": "/assets/images/covers/dr-stone-terraforming-anime-review-source.webp",
-    "imageUrl": "https://aninextup.com/assets/article-covers/dr-stone-terraforming-anime.png",
-    "sha256": "644b1b10b758b910dce2e0a0d002ae86f34f31ab7cb7b62ff78f842e77bcba35",
-    "verification": "Video reference retained from the existing source page; production publishes only an external link with no copied thumbnail or video player."
-  }
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
+  },
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Consolidated repeated format/Season 5 unknowns and distinguished December museum event and website MOVIE video navigation from the unannounced anime format."
 }

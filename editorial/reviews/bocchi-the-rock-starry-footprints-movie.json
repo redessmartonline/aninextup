@@ -1,0 +1,31 @@
+{
+  "intent": "Find the Bocchi prequel film window and distinguish festival, ticket and television-sequel announcements.",
+  "keyword": "Bocchi the Rock Hoshi no Ashiato release date",
+  "verifiedOn": "2026-12-16",
+  "cover": {
+    "path": "/assets/images/covers/bocchi-starry-footprints-editorial-original.webp",
+    "imageUrl": "https://aninextup.com/assets/images/covers/bocchi-starry-footprints-editorial-original.webp",
+    "sha256": "7a71cf540410b66902576208ef82827bf2505d79a038477e5782706a1097b713",
+    "credit": "AniNextUp",
+    "verification": "Exact existing project editorial-artwork input copied from the reviewed cover manifest; original generation provenance remains in editorial/cover-provenance.json. This does not assert character-rights clearance.",
+    "sourceUrl": "https://aninextup.com/assets/images/covers/bocchi-starry-footprints-editorial-original.webp"
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71600",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
+  },
+  "editorialWords": 344,
+  "sources": [
+    "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71600",
+    "https://en.cloverworks.co.jp/works/btr_m_hoshi/",
+    "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71720",
+    "https://bocchi.rocks/hoshinoashiato/",
+    "https://www.youtube.com/watch?v=4pYw8hZRVCM",
+    "https://bocchi.rocks/tv/introduction/",
+    "https://yenpress.com/titles/9781975378097-bocchi-the-rock-vol-5",
+    "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71601"
+  ],
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Added January 31 festival-appearance distinction and CloverWorks project credits; consolidated prequel/Season 2/compilation and ticket-date confusion."
+}

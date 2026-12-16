@@ -1,8 +1,8 @@
 {
   "intent": "How to return to the party without spoiling the next descent",
   "keyword": "Delicious in Dungeon Season 2 Release Date: October 2027",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 904,
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 368,
   "cover": {
     "path": "/assets/images/external/7f9de4c8899bb256561add15225c080446db15d8b7957c64eedf72d3eb99e7bf.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/7f9de4c8899bb256561add15225c080446db15d8b7957c64eedf72d3eb99e7bf.webp",
@@ -13,8 +13,16 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://delicious-in-dungeon.com/news.html",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://delicious-in-dungeon.com/news.html",
+    "https://about.netflix.com/en/news/anime-expo-2026",
+    "https://delicious-in-dungeon.com/en/",
+    "https://www.youtube.com/watch?v=qRrXciq7-88"
+  ],
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Added December exhibition announcement and retained October 2027 window; clarified Netflix confirmation versus worldwide exclusivity and older announcement-video provenance."
 }

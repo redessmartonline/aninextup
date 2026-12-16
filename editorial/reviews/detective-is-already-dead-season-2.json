@@ -1,8 +1,8 @@
 {
   "intent": "How to catch up on Season 2",
   "keyword": "The Detective Is Already Dead Season 2: Release Date, Episodes & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1014,
+  "verifiedOn": "2026-12-16",
+  "editorialWords": 324,
   "cover": {
     "path": "/assets/images/covers/detective-is-already-dead-season-2.jpg",
     "imageUrl": "https://aninextup.com/assets/images/covers/detective-is-already-dead-season-2.jpg",
@@ -12,9 +12,18 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://tanmoshi-anime.jp/Season2/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://tanmoshi-anime.jp/Season2/news/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is an editorial format choice, not a claim that official promotional videos do not exist."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://tanmoshi-anime.jp/Season2/news/",
+    "https://tanmoshi-anime.jp/Season2/onair/index.html",
+    "https://tanmoshi-anime.jp/Season2/bd/index.html",
+    "https://tanmoshi-anime.jp/Season2/news/index00340000.html",
+    "https://tanmoshi-anime.jp/Season2/story/index.html"
+  ],
+  "revisionOn": "2026-12-16",
+  "revisionScope": "Replaced stale episode-3 snapshot with December episode-11 previews, clarified satellite versus earliest terrestrial/streaming times, and separated exhibition and Volume 1 disc dates."
 }
