@@ -1,8 +1,18 @@
 {
-  "intent": "Which version should a new viewer look for?",
-  "keyword": "Inherit the Winds: January 2027 Anime, Cast & Theater Preview",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1189,
+  "intent": "Inherit the Winds premieres January 10, 2027, at 23:30 JST on CBC/TBS. Crunchyroll also lists January 10, while the earliest announced Japanese streaming slot is January 11 at midnight JST.",
+  "keyword": "Inherit the Winds: January 2027 Anime, Cast & Theater Preview — AniNextUp",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 398,
+  "sources": [
+    "https://www.aniplex.co.jp/lineup/kaze-tusgu/news/detail/?id=71782",
+    "https://www.youtube.com/watch?v=VMJnMpyTC5o",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://www.aniplex.co.jp/lineup/kaze-tusgu/news/detail/?id=71885",
+    "https://www.aniplex.co.jp/lineup/kaze-tusgu/"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
+  ],
   "cover": {
     "path": "/assets/images/external/8076d75dd1c45276da526837650d82751a31655d673ffe88bcdd56f5c7f79568.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/8076d75dd1c45276da526837650d82751a31655d673ffe88bcdd56f5c7f79568.webp",
@@ -12,9 +22,7 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://kaze-tsugu.com/theater/news/?id=71461",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
-  },
-  "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+    "sourceUrl": "https://www.aniplex.co.jp/lineup/kaze-tusgu/news/detail/?id=71782",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
 }

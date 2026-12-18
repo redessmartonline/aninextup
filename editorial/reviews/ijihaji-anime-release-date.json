@@ -1,20 +1,17 @@
 {
-  "intent": "Find the confirmed release window, published November 24 PV, complete principal cast and remaining streaming details.",
-  "keyword": "IjiHaji anime release date",
-  "verifiedOn": "2026-11-26",
-  "editorialWords": 1173,
+  "intent": "IjiHaji remains a 2027 television-anime announcement, without an exact month or premiere day in the official material checked December 17. Its announcement video and four principal Japanese cast members are already public.",
+  "keyword": "IjiHaji Anime: 2027 Release Window, Cast & What’s Confirmed",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 393,
   "sources": [
     "https://ijihaji-anime.com/",
     "https://ijihaji-anime.com/news/index00030000.html",
-    "https://x.com/ijihaji_anime/status/2123974682743648350",
     "https://www.kodansha.co.jp/comic/products/0000379168",
     "https://www.kodansha.co.jp/titles/1000045099",
-    "https://www.animatetimes.com/news/details.php?id=1795156679",
-    "https://ijihaji-anime.com/news/index00050000.html",
-    "https://www.youtube.com/watch?v=jAV5noX1OHM"
+    "https://news.kodansha.co.jp/comics/9902"
   ],
   "limits": [
-    "The official website and cast-comment notice were rechecked. Exact TV day, episode count, international streaming and English-dub date remain unannounced in those sources. No precise upload timestamp is asserted."
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
   ],
   "cover": {
     "path": "/assets/images/covers/ijihaji-original.webp",
@@ -25,13 +22,8 @@
     "verification": "Original generated school-rivalry still life with sports and gaming motifs; no copied character design, logo or official promotional composition."
   },
   "video": {
-    "status": "available",
-    "youtubeId": "jAV5noX1OHM",
+    "status": "not-available",
     "sourceUrl": "https://ijihaji-anime.com/",
-    "path": "/assets/images/covers/ijihaji-original.webp",
-    "imageUrl": "https://aninextup.com/assets/article-covers/ijihaji-anime-release-date.png",
-    "sha256": "c67591a03b2cea228a1c9f32228a3d43c706c0e71366744b3599e4ad3cd59145",
-    "channel": "Upload linked by official production website",
-    "verification": "Official November 24 homepage news entry links this YouTube ID. Original editorial illustration is used for the link artwork; no third-party thumbnail is reproduced."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

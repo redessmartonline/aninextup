@@ -1,0 +1,144 @@
+{
+  "checkedOn": "2026-12-17",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 91,
+  "remaining": 71,
+  "changes": [
+    {
+      "slug": "granite-waves-anime",
+      "beforeWords": 1297,
+      "afterWords": 414,
+      "sources": [
+        "https://granitewaves.ryuu.com/",
+        "https://granitewaves.com/",
+        "https://granitewaves.ryuu.com/people/tezeze?from=original-series",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.ryuu.app",
+        "https://www.youtube.com/watch?v=GlqBM__mVEc"
+      ],
+      "titleChanged": false,
+      "scope": "Granite Waves is streaming in the Ryuu mobile app. The free pilot and the regular subscription episodes are separate offerings; Ryuu’s website handles accounts and purchases rather than playback."
+    },
+    {
+      "slug": "hiragi-san-house-of-vampires-anime",
+      "beforeWords": 1327,
+      "afterWords": 387,
+      "sources": [
+        "https://hiragihouse-anime.com/",
+        "https://www.tms-e.co.jp/release/anime/entry-26221.html",
+        "https://kmanga.kodansha.com/title/10015/episode/365624"
+      ],
+      "titleChanged": false,
+      "scope": "Hiragi-san’s House of Vampires has a confirmed television-anime adaptation, but no broadcast year or premiere date in the official announcement checked December 17, 2026. December 16 refers to a manga volume."
+    },
+    {
+      "slug": "hirayasumi-anime-release-date",
+      "beforeWords": 1244,
+      "afterWords": 394,
+      "sources": [
+        "https://hirayasumi-anime.jp/news/zj7oah7e1/",
+        "https://hirayasumi-anime.jp/en/",
+        "https://hirayasumi-anime.jp/news/rbejqe0ky4z/",
+        "https://www.viz.com/hirayasumi"
+      ],
+      "titleChanged": false,
+      "scope": "Hirayasumi begins on NHK General on January 9, 2027, at 23:45 JST. Netflix and U-NEXT follow at 01:15 JST on January 10; the official English site identifies Netflix as worldwide and U-NEXT as Japan-only."
+    },
+    {
+      "slug": "i-got-a-cheat-skill-season-2-january-2027",
+      "beforeWords": 1174,
+      "afterWords": 408,
+      "sources": [
+        "https://www.iseleve.com/onair/2nd/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://www.iseleve.com/news/20261211-05/",
+        "https://www.iseleve.com/",
+        "https://www.iseleve.com/story/2nd/",
+        "https://www.iseleve.com/news/20261211-04/"
+      ],
+      "titleChanged": false,
+      "scope": "I Got a Cheat Skill Season 2 now has separate announced streaming and television dates: Crunchyroll lists January 10, 2027, while Japan’s FOD and broadcast schedules begin later."
+    },
+    {
+      "slug": "i-lost-my-adventurers-license-anime-january-2027",
+      "beforeWords": 896,
+      "afterWords": 380,
+      "sources": [
+        "https://boukensha-license-anime.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://boukensha-license-anime.com/",
+        "https://global.manga-up.com/manga/25"
+      ],
+      "titleChanged": false,
+      "scope": "I Lost My Adventurer’s License is listed for January 7, 2027, on Crunchyroll. Japanese television starts in a January 7 late-night slot, which means January 8 on an ordinary JST calendar."
+    },
+    {
+      "slug": "ijihaji-anime-release-date",
+      "beforeWords": 1173,
+      "afterWords": 393,
+      "sources": [
+        "https://ijihaji-anime.com/",
+        "https://ijihaji-anime.com/news/index00030000.html",
+        "https://www.kodansha.co.jp/comic/products/0000379168",
+        "https://www.kodansha.co.jp/titles/1000045099",
+        "https://news.kodansha.co.jp/comics/9902"
+      ],
+      "titleChanged": false,
+      "scope": "IjiHaji remains a 2027 television-anime announcement, without an exact month or premiere day in the official material checked December 17. Its announcement video and four principal Japanese cast members are already public."
+    },
+    {
+      "slug": "im-looking-for-a-zombie",
+      "beforeWords": 1175,
+      "afterWords": 423,
+      "sources": [
+        "https://zommasu.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.crunchyroll.com/watch/GE00384049JAJP",
+        "https://www.kadokawa.co.jp/product/322309001169/"
+      ],
+      "titleChanged": false,
+      "scope": "#I’m Looking for a Zombie is streaming on Crunchyroll in its announced regions. Its fall lineup lists Saturday releases at 08:00 PT, correcting this guide’s older claim that no international platform had been confirmed."
+    },
+    {
+      "slug": "in-a-world-full-of-zombies-january-2027",
+      "beforeWords": 868,
+      "afterWords": 415,
+      "sources": [
+        "https://zom-ore.com/",
+        "https://zom-ore.com/onair/",
+        "https://zom-ore.com/news/404/",
+        "https://www.fwinc.co.jp/news/114872/"
+      ],
+      "titleChanged": false,
+      "scope": "In a World Full of Zombies I’m the Only One Who Doesn’t Get Attacked now has an exact AT-X slot: January 1, 2027, at 25:00, meaning January 2 at 01:00 JST. Japanese streaming schedules also differ by edition."
+    },
+    {
+      "slug": "inherit-the-winds-anime-january-2027",
+      "beforeWords": 1189,
+      "afterWords": 398,
+      "sources": [
+        "https://www.aniplex.co.jp/lineup/kaze-tusgu/news/detail/?id=71782",
+        "https://www.youtube.com/watch?v=VMJnMpyTC5o",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://www.aniplex.co.jp/lineup/kaze-tusgu/news/detail/?id=71885",
+        "https://www.aniplex.co.jp/lineup/kaze-tusgu/"
+      ],
+      "titleChanged": false,
+      "scope": "Inherit the Winds premieres January 10, 2027, at 23:30 JST on CBC/TBS. Crunchyroll also lists January 10, while the earliest announced Japanese streaming slot is January 11 at midnight JST."
+    },
+    {
+      "slug": "iruma-kun-irumafia-edition-release-date",
+      "beforeWords": 1431,
+      "afterWords": 416,
+      "sources": [
+        "https://www.nhk-character.com/chara/irumafia/news/66/",
+        "https://www.nhk-character.com/chara/irumafia/streaming/",
+        "https://www.nhk-character.com/chara/irumafia/staffcast/",
+        "https://kodansha.us/series/welcome-to-demon-school-iruma-kun-irumafia-edition/volume-1/",
+        "https://www.akitashoten.co.jp/series/12862",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Iruma-kun: if Episode of Mafia begins January 4, 2027, at 23:00 JST on NHK General, with 12 episodes announced. Its first Japanese streaming group follows January 5 at noon."
+    }
+  ]
+}

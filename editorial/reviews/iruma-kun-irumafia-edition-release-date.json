@@ -1,0 +1,30 @@
+{
+  "intent": "Iruma-kun: if Episode of Mafia begins January 4, 2027, at 23:00 JST on NHK General, with 12 episodes announced. Its first Japanese streaming group follows January 5 at noon.",
+  "keyword": "Iruma-kun: IruMafia Edition Release Date, 12 Episodes & Official Teaser",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 416,
+  "sources": [
+    "https://www.nhk-character.com/chara/irumafia/news/66/",
+    "https://www.nhk-character.com/chara/irumafia/streaming/",
+    "https://www.nhk-character.com/chara/irumafia/staffcast/",
+    "https://kodansha.us/series/welcome-to-demon-school-iruma-kun-irumafia-edition/volume-1/",
+    "https://www.akitashoten.co.jp/series/12862",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
+  ],
+  "cover": {
+    "path": "/assets/images/covers/iruma-kun-irumafia-edition-release-date-project-art.webp",
+    "imageUrl": "https://aninextup.com/assets/images/covers/iruma-kun-irumafia-edition-release-date-project-art.webp",
+    "sourceUrl": "https://aninextup.com/assets/images/covers/iruma-kun-irumafia-edition-release-date-project-art.webp",
+    "sha256": "6c986ab8dc97804424b06172eda43c0104ddea8a0ad208bb4fdc719655d262fe",
+    "credit": "AniNextUp original editorial artwork",
+    "verification": "Exact existing project artwork from the provenance-reviewed production manifest. Production retains its established panel and headline composition; archived input may be a multi-panel source sheet."
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.nhk-character.com/chara/irumafia/news/66/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "intent": "Hiragi-san’s House of Vampires has a confirmed television-anime adaptation, but no broadcast year or premiere date in the official announcement checked December 17, 2026. December 16 refers to a manga volume.",
+  "keyword": "Hiragi-san's House of Vampires Anime: Release Date, Story & First Visual",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 387,
+  "sources": [
+    "https://hiragihouse-anime.com/",
+    "https://www.tms-e.co.jp/release/anime/entry-26221.html",
+    "https://kmanga.kodansha.com/title/10015/episode/365624"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
+  ],
+  "cover": {
+    "path": "/assets/images/covers/hiragi-san-house-of-vampires-anime-project-art.webp",
+    "imageUrl": "https://aninextup.com/assets/images/covers/hiragi-san-house-of-vampires-anime-project-art.webp",
+    "sourceUrl": "https://aninextup.com/assets/images/covers/hiragi-san-house-of-vampires-anime-project-art.webp",
+    "sha256": "910e4662994c65f9a8a7f86f4f2c861cd1d8b46c573097618434ffab3f7b6748",
+    "credit": "AniNextUp original editorial artwork",
+    "verification": "Exact existing project artwork from the provenance-reviewed production manifest. Production retains its established panel and headline composition; archived input may be a multi-panel source sheet."
+  },
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://hiragihouse-anime.com/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
+}

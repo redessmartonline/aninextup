@@ -1,7 +1,18 @@
 {
-  "intent": "Watch Granite Waves in the Ryuu app on iOS or Android. Find the free pilot, subscription steps, episode status and what the release date means.",
+  "intent": "Granite Waves is streaming in the Ryuu mobile app. The free pilot and the regular subscription episodes are separate offerings; Ryuu’s website handles accounts and purchases rather than playback.",
   "keyword": "Granite Waves: Where to Watch, Free Pilot & Episode 1",
-  "verifiedOn": "2026-11-19",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 414,
+  "sources": [
+    "https://granitewaves.ryuu.com/",
+    "https://granitewaves.com/",
+    "https://granitewaves.ryuu.com/people/tezeze?from=original-series",
+    "https://play.google.com/store/apps/details?hl=en_US&id=com.ryuu.app",
+    "https://www.youtube.com/watch?v=GlqBM__mVEc"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
+  ],
   "cover": {
     "path": "/assets/images/external/d815cef3a7b094cd18944ac1ada8f6a38922b51a1662a4ae24fc50da9f0a942f.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/d815cef3a7b094cd18944ac1ada8f6a38922b51a1662a4ae24fc50da9f0a942f.webp",
@@ -10,15 +21,8 @@
     "sourceUrl": "https://granitewaves.com/"
   },
   "video": {
-    "status": "available",
-    "youtubeId": "GlqBM__mVEc",
-    "sourceUrl": "https://www.youtube.com/watch?v=GlqBM__mVEc",
-    "path": "/assets/images/external/d815cef3a7b094cd18944ac1ada8f6a38922b51a1662a4ae24fc50da9f0a942f.webp",
-    "imageUrl": "https://i.ytimg.com/vi/GlqBM__mVEc/hqdefault.jpg",
-    "sha256": "5506c18386ca3111c59a9d10c6b583de58eedddb2a62cd4aef149ba4f8b19a43"
-  },
-  "editorialWords": 1297,
-  "updateNote": "Search Console guided revision: clearer viewing answer and current release status; original publication date retained.",
-  "revisionOn": "2026-12-06",
-  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
+    "status": "not-available",
+    "sourceUrl": "https://granitewaves.ryuu.com/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
 }

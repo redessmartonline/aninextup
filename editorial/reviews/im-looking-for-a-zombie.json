@@ -1,8 +1,17 @@
 {
-  "intent": "What to look for when a search drops the hashtag",
-  "keyword": "#I'm Looking For a Zombie: Release Date, Schedule & Story",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1175,
+  "intent": "#I’m Looking for a Zombie is streaming on Crunchyroll in its announced regions. Its fall lineup lists Saturday releases at 08:00 PT, correcting this guide’s older claim that no international platform had been confirmed.",
+  "keyword": "#I'm Looking For a Zombie: Release Date, Schedule & Where to Watch",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 423,
+  "sources": [
+    "https://zommasu.com/onair/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://www.crunchyroll.com/watch/GE00384049JAJP",
+    "https://www.kadokawa.co.jp/product/322309001169/"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
+  ],
   "cover": {
     "path": "/assets/images/covers/im-looking-for-a-zombie.jpg",
     "imageUrl": "https://aninextup.com/assets/images/covers/im-looking-for-a-zombie.jpg",
@@ -13,8 +22,6 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://zommasu.com/onair/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
-  },
-  "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
 }

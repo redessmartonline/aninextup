@@ -1,8 +1,17 @@
 {
-  "intent": "Why Douglas and Rabi are the best identifiers for this adaptation",
-  "keyword": "I Lost My Adventurer's License Anime: January 2027 Premiere, Trailer and Cast",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 896,
+  "intent": "I Lost My Adventurer’s License is listed for January 7, 2027, on Crunchyroll. Japanese television starts in a January 7 late-night slot, which means January 8 on an ordinary JST calendar.",
+  "keyword": "I Lost My Adventurer's License Anime: January 2027 Premiere, Trailer and Cast — AniNextUp",
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 380,
+  "sources": [
+    "https://boukensha-license-anime.com/onair/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://boukensha-license-anime.com/",
+    "https://global.manga-up.com/manga/25"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee."
+  ],
   "cover": {
     "path": "/assets/images/external/44d2d21d622186715e5b201f8af36921d5b052149f807c3a086570596e9e4b32.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/44d2d21d622186715e5b201f8af36921d5b052149f807c3a086570596e9e4b32.webp",
@@ -12,11 +21,7 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://natalie.mu/comic/news/654890",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
-  },
-  "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
-  "revisionOn": "2026-12-06",
-  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
+    "sourceUrl": "https://boukensha-license-anime.com/onair/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
 }
