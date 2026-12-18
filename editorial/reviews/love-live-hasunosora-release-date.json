@@ -1,8 +1,18 @@
 {
-  "intent": "How to start with Hasunosora if you are new to Love Live!",
+  "intent": "Love Live! Hasunosora Jyogakuin School Idol Club begins January 10, 2027, at 22:30 JST on TOKYO MX. Its seven episodes cover April through June of the project’s 106th-class story, not an April-to-June broadcast window.",
   "keyword": "Love Live! Hasunosora Release Date: January 10, 2027 & Episodes",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1185,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 412,
+  "sources": [
+    "https://www.sunrise-world.net/news/news.php?id=26813",
+    "https://www.bnfw.co.jp/eye/articles/n26813/",
+    "https://www.youtube.com/watch?v=o1_YosA1cLU",
+    "https://www.crunchyroll.com/es/news/latest/2026/10/19/love-live-hasunosora-jyogakuin-school-idol-club-anime-10-de-enero-de-2027-imagen"
+  ],
+  "limits": [
+    "Scoped factual and editorial review; not blanket legal clearance or an AdSense approval guarantee.",
+    "Original project on-air page returned 403 in this verification environment. Broadcast table cross-checked against official Sunrise and Bandai Namco Filmworks notices; seven-episode scope corroborated by the dated Crunchyroll report."
+  ],
   "cover": {
     "path": "/assets/images/love-live-hasunosora-official-key-visual.jpg",
     "imageUrl": "https://aninextup.com/assets/images/love-live-hasunosora-official-key-visual.jpg",
@@ -12,9 +22,7 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://v-storage.jp/anime/lovelive/288785/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
-  },
-  "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+    "sourceUrl": "https://www.sunrise-world.net/news/news.php?id=26813",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  }
 }

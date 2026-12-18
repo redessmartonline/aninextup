@@ -1,0 +1,14 @@
+# Ten scoped editorial revisions — December 17, 2026
+
+- **jirai-girl-chihara-san-anime-january-2027**: Are You a Landmine, Chihara-san? is listed for January 7, 2027, on Crunchyroll. Japan’s Thursday late-night television slot falls on January 8 at 00:26 JST on an ordinary calendar.
+- **kagurabachi-anime-world-tour-finale**: Kagurabachi’s first two complete anime episodes will premiere at Tokyo’s Kabukiza Theatre on March 25, 2027. The tour also lists a February 14 Bangkok preview; regular Crunchyroll streaming remains an April 2027 release.
+- **laid-off-cheat-granting-mage**: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life is already airing. Crunchyroll’s fall schedule lists both subtitled and dubbed episodes on Tuesdays at 08:30 PT.
+- **le-college-noir-season-2-trailer-october-2026**: Le Collège Noir Season 2 had an announced French launch on October 31, 2026, through ADN. The date has passed; the useful questions now are which regional service carries it and whether its six episodes are available to your account.
+- **live-action-firefly-wedding-tv-drama-announced-for-2027-a1ac1e86**: Fuji TV has announced a Firefly Wedding live-action drama for 2027. Its production notice does not supply a premiere month or actors; the currently airing anime is a separate adaptation.
+- **love-live-hasunosora-release-date**: Love Live! Hasunosora Jyogakuin School Idol Club begins January 10, 2027, at 22:30 JST on TOKYO MX. Its seven episodes cover April through June of the project’s 106th-class story, not an April-to-June broadcast window.
+- **made-in-abyss-awakening-mystery-release-date**: Made in Abyss: Awakening Mystery opened in Japan on October 23, 2026. Its December 5 North American convention premiere is now past; HIDIVE’s wider release is announced for 2027, without an exact date in the cited notice.
+- **maebashi-witches-emoemories-release-date**: Maebashi Witches – Emoemories adds Japanese digital rental and purchase from December 19, 2026, at 00:00 JST. The December 12 announcement replaces this guide’s older statement that no online movie release had been named.
+- **magic-knight-rayearth-2026**: Magic Knight Rayearth’s second cour begins January 6, 2027, at 23:45 JST on TV Asahi. Crunchyroll lists its return that day at 07:15 PT, while the Japanese streaming table begins January 7 at 00:15 JST.
+- **manchuria-opium-squad-anime**: Manchuria Opium Squad has an anime adaptation announcement, but Pony Canyon’s checked notice supplies no release window, format or cast. Its manga continuation and the anime project are separate developments.
+
+Original titles, publication dates and production cover assignments retained. One archived unreviewed hero input now uses exact existing original project artwork. Individual source reviews total 101 of 162, with 61 remaining. This is not a blanket copyright clearance or AdSense approval.
