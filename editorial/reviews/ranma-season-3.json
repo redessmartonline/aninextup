@@ -1,8 +1,8 @@
 {
-  "intent": "Which Ranma listing takes you to the new episodes?",
+  "intent": "Why do the premiere dates appear to differ?",
   "keyword": "Ranma 1/2 Season 3: Netflix Schedule, Cast and Watch Guide",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 986,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 426,
   "cover": {
     "path": "/assets/images/ranma-season-3.jpeg",
     "imageUrl": "https://aninextup.com/assets/images/ranma-season-3.jpeg",
@@ -13,8 +13,14 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://ranma-pr.com/news/2467/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://ranma-pr.com/news/2467/",
+    "https://ranma-pr.com/onair/",
+    "https://about.netflix.com/en/news/netflix-anime-titles-revealed-mappa-15th-anniversary"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

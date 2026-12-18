@@ -1,8 +1,8 @@
 {
-  "intent": "How to sample PSYREN without reading past its opening mystery",
+  "intent": "Where can you watch, and is the English dub confirmed?",
   "keyword": "PSYREN Anime Release Date, Time & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 879,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 444,
   "cover": {
     "path": "/assets/images/psyren.jpg",
     "imageUrl": "https://aninextup.com/assets/images/psyren.jpg",
@@ -12,9 +12,17 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://psyren-anime-global.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://www.crunchyroll.com/pl/news/announcements/2026/10/18/psyren-anime-english-dub-release-date-cast-crew",
+    "https://psyren-anime.com/on-air",
+    "https://psyren-anime-global.com/staff-cast",
+    "https://www.viz.com/psyren"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

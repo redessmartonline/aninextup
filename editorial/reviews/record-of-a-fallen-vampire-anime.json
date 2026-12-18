@@ -1,8 +1,8 @@
 {
-  "intent": "How to decide whether to start with the manga",
+  "intent": "What is confirmed about the release?",
   "keyword": "The Record of a Fallen Vampire Anime: 2027, Cast and Trailer",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1170,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 432,
   "cover": {
     "path": "/assets/images/covers/record-of-a-fallen-vampire-teaser.webp",
     "imageUrl": "https://aninextup.com/assets/images/covers/record-of-a-fallen-vampire-teaser.webp",
@@ -13,8 +13,15 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://vampirex-anime.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://vampirex-anime.com/",
+    "https://www.youtube.com/watch?v=qbfo4EyFeNw",
+    "https://www.viz.com/manga-books/manga/record-of-a-fallen-vampire-volume-1/product/1431",
+    "https://www.viz.com/manga-books/manga/record-of-a-fallen-vampire/all"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

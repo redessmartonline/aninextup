@@ -1,22 +1,20 @@
 {
-  "intent": "Compare the anime premiere and English manga publication dates, and find the correct first volume.",
-  "keyword": "Rainy Day Serenade anime release date and English manga",
+  "intent": "Does April 2027 have an exact premiere day?",
+  "keyword": "Rainy Day Serenade Anime Release Date and English Manga Guide",
   "secondaryQuestions": [
     "Where can I read in English?",
     "What volumes are in the first omnibus?",
     "Is international streaming confirmed?"
   ],
-  "editorialWords": 1265,
-  "verifiedOn": "2026-11-06",
+  "editorialWords": 428,
+  "verifiedOn": "2026-12-18",
   "sources": [
     "https://namidaame-anime.com/",
     "https://namidaame-anime.com/news/26",
     "https://www.penguinrandomhouse.com/books/826316/rainy-day-serenade-omnibus-1-vol-1-2-by-haruka-kawachi/",
-    "https://www.youtube.com/watch?v=UoP07Op8NSw"
+    "https://namidaame-anime.com/news/11"
   ],
-  "limits": [
-    "April is a month-only Japanese broadcast window. No international streaming or English dub was confirmed. No search volume was assumed."
-  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval.",
   "cover": {
     "path": "/assets/images/covers/rainy-day-serenade-official.webp",
     "imageUrl": "https://namidaame-anime.com/common/images/kv01.jpg",
@@ -30,14 +28,8 @@
     "verification": "Official key visual downloaded and decoded."
   },
   "video": {
-    "path": "/assets/images/covers/rainy-day-serenade-teaser.webp",
-    "imageUrl": "https://i.ytimg.com/vi/UoP07Op8NSw/maxresdefault.jpg",
-    "sha256": "ec55f13001ebceacd68f52693a82958458f3ce17cde7727b505d117f2056b42a",
-    "status": "available",
-    "sourceUrl": "https://namidaame-anime.com/news/26",
-    "youtubeId": "UoP07Op8NSw",
-    "channel": "Bandai Namco Filmworks",
-    "uploadDate": "2026-11-06T03:00:25-08:00",
-    "verification": "Official announcement matches the original YouTube watch metadata and embeddable status."
+    "status": "not-available",
+    "sourceUrl": "https://namidaame-anime.com/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

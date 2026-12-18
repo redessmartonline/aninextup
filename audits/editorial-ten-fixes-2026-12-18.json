@@ -1,0 +1,133 @@
+{
+  "checkedOn": "2026-12-18",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 131,
+  "remaining": 31,
+  "changes": [
+    {
+      "slug": "pokemon-horizons-season-4-wonders-ahead",
+      "beforeWords": 1178,
+      "afterWords": 435,
+      "sources": [
+        "https://press.pokemon.com/en/releases/Pokemon-Horizons-The-Series-to-Return-for-Fourth-Season",
+        "https://press.pokemon.com/es-MX/Pokemon-Horizons-The-Series-to-Return-for-Fourth-Season"
+      ],
+      "titleChanged": false,
+      "scope": "Pokémon Horizons: Season 4—Wonders Ahead Part 1 premieres February 27, 2027, on Netflix in the United States and Latin America. The official notices describe a first batch, with more episodes to follow later."
+    },
+    {
+      "slug": "psyren-release-date",
+      "beforeWords": 879,
+      "afterWords": 444,
+      "sources": [
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.crunchyroll.com/pl/news/announcements/2026/10/18/psyren-anime-english-dub-release-date-cast-crew",
+        "https://psyren-anime.com/on-air",
+        "https://psyren-anime-global.com/staff-cast",
+        "https://www.viz.com/psyren"
+      ],
+      "titleChanged": false,
+      "scope": "PSYREN premiered October 5, 2026. Crunchyroll now lists both subtitled and dubbed episodes on Mondays; the English dub began October 19, with Dylan Ray Owen as Ageha and Kelly Greenshield as Amamiya."
+    },
+    {
+      "slug": "rainy-day-serenade-anime-release-date",
+      "beforeWords": 1221,
+      "afterWords": 428,
+      "sources": [
+        "https://namidaame-anime.com/",
+        "https://namidaame-anime.com/news/26",
+        "https://www.penguinrandomhouse.com/books/826316/rainy-day-serenade-omnibus-1-vol-1-2-by-haruka-kawachi/",
+        "https://namidaame-anime.com/news/11"
+      ],
+      "titleChanged": false,
+      "scope": "Rainy Day Serenade is announced for April 2027 in Japan. Its first English manga omnibus is listed for January 19, 2027, collecting Japanese volumes 1–2; that book date is separate from the anime premiere."
+    },
+    {
+      "slug": "ranma-season-3",
+      "beforeWords": 986,
+      "afterWords": 426,
+      "sources": [
+        "https://ranma-pr.com/news/2467/",
+        "https://ranma-pr.com/onair/",
+        "https://about.netflix.com/en/news/netflix-anime-titles-revealed-mappa-15th-anniversary"
+      ],
+      "titleChanged": false,
+      "scope": "Ranma 1/2 Season 3 is already airing on Netflix. Japan’s October 3, 2026 late-night premiere was October 4 at 00:55 JST on a standard calendar, with Netflix distribution following the television broadcast."
+    },
+    {
+      "slug": "reborn-space-mercenary",
+      "beforeWords": 888,
+      "afterWords": 440,
+      "sources": [
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.crunchyroll.com/news/announcements/2026/10/2/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-anime-english-dub-release-date-cast-crew",
+        "https://sevenseasentertainment.com/series/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-light-novel/"
+      ],
+      "titleChanged": false,
+      "scope": "Reborn as a Space Mercenary premiered October 4, 2026. Crunchyroll’s fall lineup lists both subtitled and English-dubbed episodes on Sundays at 07:00 PT in its announced territories."
+    },
+    {
+      "slug": "record-of-a-fallen-vampire-anime",
+      "beforeWords": 1170,
+      "afterWords": 432,
+      "sources": [
+        "https://vampirex-anime.com/",
+        "https://www.youtube.com/watch?v=qbfo4EyFeNw",
+        "https://www.viz.com/manga-books/manga/record-of-a-fallen-vampire-volume-1/product/1431",
+        "https://www.viz.com/manga-books/manga/record-of-a-fallen-vampire/all"
+      ],
+      "titleChanged": false,
+      "scope": "The Record of a Fallen Vampire is announced for television in 2027. The official production and teaser still give a year-only window; they do not establish a premiere month or an international streaming service."
+    },
+    {
+      "slug": "red-riding-hood-detective-story",
+      "beforeWords": 866,
+      "afterWords": 413,
+      "sources": [
+        "https://akazukin-anime.com/onair/",
+        "https://akazukin-anime.com/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Red Riding Hood: A Detective Story begins regular Japanese television and Crunchyroll release on January 11, 2027. Japan’s d Anime Store separately offers episode 1 in advance on January 3 at 23:00 JST."
+    },
+    {
+      "slug": "reincarnated-as-a-sword-season-2-english-dub-release-date",
+      "beforeWords": 869,
+      "afterWords": 437,
+      "sources": [
+        "https://news.hidive.com/2026/9/30/heres-the-anime-coming-to-and-leaving-hidive-in-october-2026",
+        "https://news.hidive.com/2026/12/15/check-out-the-official-reincarnated-as-a-sword-season-2-english-cast-list",
+        "https://news.hidive.com/2026/12/1/heres-the-anime-coming-to-and-leaving-hidive-in-december-2026",
+        "https://sevenseasentertainment.com/series/reincarnated-as-a-sword-light-novel/"
+      ],
+      "titleChanged": false,
+      "scope": "Reincarnated as a Sword Season 2’s English dub began October 21, 2026, on HIDIVE. The service’s December 15 cast notice confirms Melissa Molano as Fran and Ty Mahany as Teacher."
+    },
+    {
+      "slug": "reincarnated-goblin",
+      "beforeWords": 1171,
+      "afterWords": 429,
+      "sources": [
+        "https://tengobu-anime.com/onair/index.html",
+        "https://tengobu-anime.com/introduction/index.html",
+        "https://tengobu-anime.com/staffcast/index.html",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "So What’s Wrong with Getting Reborn as a Goblin? premiered October 5, 2026. Japan’s ABEMA and Prime Video advance arrangement begins with episode 2; it is separate from international Crunchyroll availability."
+    },
+    {
+      "slug": "returners-magic-season-2",
+      "beforeWords": 1157,
+      "afterWords": 429,
+      "sources": [
+        "https://www.aniplex.co.jp/lineup/kikansha_season2/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://www.crunchyroll.com/pl/news/announcements/2026/10/6/a-returners-magic-should-be-special-anime-english-dub-release-date-cast-crew"
+      ],
+      "titleChanged": false,
+      "scope": "A Returner’s Magic Should Be Special Season 2 began on Crunchyroll October 7, 2026, with a same-day English dub. Japan’s October 7 slot at 24:45 means October 8 at 00:45 JST on a standard calendar."
+    }
+  ]
+}

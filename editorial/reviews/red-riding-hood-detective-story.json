@@ -1,8 +1,8 @@
 {
-  "intent": "How to tell this mystery apart from other Red Riding Hood adaptations",
+  "intent": "What is the difference between January 3 and January 11?",
   "keyword": "Red Riding Hood: A Detective Story Premieres January 2027 on Crunchyroll",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 866,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 413,
   "cover": {
     "path": "/assets/images/external/d31992c996cc370046faf0a14c68ac987b604e784ce864ef25d588cd85981593.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/d31992c996cc370046faf0a14c68ac987b604e784ce864ef25d588cd85981593.webp",
@@ -12,9 +12,15 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://akazukin-anime.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://akazukin-anime.com/onair/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://akazukin-anime.com/onair/",
+    "https://akazukin-anime.com/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

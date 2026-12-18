@@ -1,8 +1,8 @@
 {
-  "intent": "Check the dub by episode, not just by series listing",
+  "intent": "Is October 21 the start of Season 2 itself?",
   "keyword": "Reincarnated as a Sword Season 2 English Dub Release Date on HIDIVE",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 869,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 437,
   "cover": {
     "path": "/assets/images/external/0aa553719847b02cac63ab3996596db56c6ebcd1c05521da2bbcf0ed8d8c0701.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/0aa553719847b02cac63ab3996596db56c6ebcd1c05521da2bbcf0ed8d8c0701.webp",
@@ -13,8 +13,15 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://news.hidive.com/2026/9/30/heres-the-anime-coming-to-and-leaving-hidive-in-october-2026",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://news.hidive.com/2026/9/30/heres-the-anime-coming-to-and-leaving-hidive-in-october-2026",
+    "https://news.hidive.com/2026/12/15/check-out-the-official-reincarnated-as-a-sword-season-2-english-cast-list",
+    "https://news.hidive.com/2026/12/1/heres-the-anime-coming-to-and-leaving-hidive-in-december-2026",
+    "https://sevenseasentertainment.com/series/reincarnated-as-a-sword-light-novel/"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

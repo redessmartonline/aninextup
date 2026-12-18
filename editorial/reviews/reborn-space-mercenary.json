@@ -1,8 +1,8 @@
 {
-  "intent": "What to look for if you came for the space-mercenary premise",
+  "intent": "Where can you watch the series now?",
   "keyword": "Reborn as a Space Mercenary Anime: Release Date & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 888,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 440,
   "cover": {
     "path": "/assets/images/reborn-space-mercenary.jpeg",
     "imageUrl": "https://aninextup.com/assets/images/reborn-space-mercenary.jpeg",
@@ -12,9 +12,15 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.crunchyroll.com/news/announcements/2026/10/2/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-anime-english-dub-release-date",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://www.crunchyroll.com/news/announcements/2026/10/2/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-anime-english-dub-release-date-cast-crew",
+    "https://sevenseasentertainment.com/series/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship-light-novel/"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

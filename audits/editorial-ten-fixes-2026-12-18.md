@@ -1,0 +1,16 @@
+# Ten further scoped editorial reviews — December 18, 2026
+
+- **pokemon-horizons-season-4-wonders-ahead**: Pokémon Horizons: Season 4—Wonders Ahead Part 1 premieres February 27, 2027, on Netflix in the United States and Latin America. The official notices describe a first batch, with more episodes to follow later.
+- **psyren-release-date**: PSYREN premiered October 5, 2026. Crunchyroll now lists both subtitled and dubbed episodes on Mondays; the English dub began October 19, with Dylan Ray Owen as Ageha and Kelly Greenshield as Amamiya.
+- **rainy-day-serenade-anime-release-date**: Rainy Day Serenade is announced for April 2027 in Japan. Its first English manga omnibus is listed for January 19, 2027, collecting Japanese volumes 1–2; that book date is separate from the anime premiere.
+- **ranma-season-3**: Ranma 1/2 Season 3 is already airing on Netflix. Japan’s October 3, 2026 late-night premiere was October 4 at 00:55 JST on a standard calendar, with Netflix distribution following the television broadcast.
+- **reborn-space-mercenary**: Reborn as a Space Mercenary premiered October 4, 2026. Crunchyroll’s fall lineup lists both subtitled and English-dubbed episodes on Sundays at 07:00 PT in its announced territories.
+- **record-of-a-fallen-vampire-anime**: The Record of a Fallen Vampire is announced for television in 2027. The official production and teaser still give a year-only window; they do not establish a premiere month or an international streaming service.
+- **red-riding-hood-detective-story**: Red Riding Hood: A Detective Story begins regular Japanese television and Crunchyroll release on January 11, 2027. Japan’s d Anime Store separately offers episode 1 in advance on January 3 at 23:00 JST.
+- **reincarnated-as-a-sword-season-2-english-dub-release-date**: Reincarnated as a Sword Season 2’s English dub began October 21, 2026, on HIDIVE. The service’s December 15 cast notice confirms Melissa Molano as Fran and Ty Mahany as Teacher.
+- **reincarnated-goblin**: So What’s Wrong with Getting Reborn as a Goblin? premiered October 5, 2026. Japan’s ABEMA and Prime Video advance arrangement begins with episode 2; it is separate from international Crunchyroll availability.
+- **returners-magic-season-2**: A Returner’s Magic Should Be Special Season 2 began on Crunchyroll October 7, 2026, with a same-day English dub. Japan’s October 7 slot at 24:45 means October 8 at 00:45 JST on a standard calendar.
+
+Condensed duplicate text, refreshed distributor and publisher sources, distinguished subtitled and dubbed launches, normalized Japanese midnight dates, and removed embedded players in favor of official source links. Red Riding Hood retains a January 11 regular TV/Crunchyroll calendar entry with the January 3 Japanese episode-one preview explicitly separate. Rainy Day Serenade keeps its April window separate from the January English omnibus. Pokémon metadata now reflects both officially announced regions. Original publication dates, titles, cover assignments, artwork manifests and provenance records remain unchanged.
+
+131 individually reviewed articles; 31 pending, out of 162. The word-count guard detects truncation; it is not an AdSense quality score. These scoped reviews do not certify legacy archive-artwork rights or guarantee Google approval.

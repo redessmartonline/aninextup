@@ -1,8 +1,8 @@
 {
-  "intent": "Why the Japanese streaming date can get ahead of television",
+  "intent": "How did the Japanese opening work?",
   "keyword": "So What's Wrong with Getting Reborn as a Goblin? Release Guide",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1171,
+  "verifiedOn": "2026-12-18",
+  "editorialWords": 429,
   "cover": {
     "path": "/assets/images/covers/reincarnated-goblin.jpeg",
     "imageUrl": "https://aninextup.com/assets/images/covers/reincarnated-goblin.jpeg",
@@ -12,9 +12,16 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://tengobu-anime.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://tengobu-anime.com/onair/index.html",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://tengobu-anime.com/onair/index.html",
+    "https://tengobu-anime.com/introduction/index.html",
+    "https://tengobu-anime.com/staffcast/index.html",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }
