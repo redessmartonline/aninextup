@@ -1,0 +1,131 @@
+{
+  "checkedOn": "2026-12-17",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 121,
+  "remaining": 41,
+  "changes": [
+    {
+      "slug": "naruto-ninku-anime",
+      "beforeWords": 873,
+      "afterWords": 411,
+      "sources": [
+        "https://www.viz.com/press-releases/v/1006772",
+        "https://naruto-official.com/en/special/naruto-ninku?nolangsuggestion=1"
+      ],
+      "titleChanged": false,
+      "scope": "Naruto × Ninkū is a four-episode crossover announced by VIZ in October 2026. The production sources reviewed do not establish its premiere date or streaming service; the June 2027 card-game date belongs to a different project."
+    },
+    {
+      "slug": "nia-liston-release-date",
+      "beforeWords": 1160,
+      "afterWords": 428,
+      "sources": [
+        "https://kyoranreijo-pr.com/",
+        "https://news.hidive.com/2026/11/3/heres-the-anime-coming-to-and-leaving-hidive-in-november-2026",
+        "https://news.hidive.com/2026/11/20/hidive-reveals-the-nia-liston-the-merciless-maiden-english-dub-cast-list",
+        "https://news.hidive.com/2026/12/1/heres-the-anime-coming-to-and-leaving-hidive-in-december-2026"
+      ],
+      "titleChanged": false,
+      "scope": "Nia Liston: The Merciless Maiden is already airing. HIDIVE lists Tuesday simulcasts and an English dub that began November 18, 2026, on Wednesdays; Japanese Blu-ray listings cover 25 episodes."
+    },
+    {
+      "slug": "no-clipping-my-way-to-supremacy-anime",
+      "beforeWords": 1442,
+      "afterWords": 432,
+      "sources": [
+        "https://kabenukebug-anime.com/",
+        "https://kabenukebug-anime.com/news/20261029_01.html",
+        "https://kmanga.kodansha.com/title/10704"
+      ],
+      "titleChanged": false,
+      "scope": "No-Clipping My Way to Supremacy! has a 2027 Japanese television window. Its official site names the cast and production team, but the sources reviewed do not narrow the premiere to a month or identify an overseas service."
+    },
+    {
+      "slug": "noa-is-my-senior-anime-2027",
+      "beforeWords": 859,
+      "afterWords": 398,
+      "sources": [
+        "https://noasenpai-anime.com/",
+        "https://www.youtube.com/watch?v=3HpfSIPXhU8"
+      ],
+      "titleChanged": false,
+      "scope": "Noa Is My Senior, and My Friend is scheduled for 2027. KADOKAWA released an animated teaser on November 28, 2026, superseding this guide’s earlier statement that no anime trailer had been verified."
+    },
+    {
+      "slug": "now-that-we-draw-anime-january-2027",
+      "beforeWords": 1171,
+      "afterWords": 408,
+      "sources": [
+        "https://kakunaru-anime.com/",
+        "https://kakunaru-anime.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://sevenseasentertainment.com/series/now-that-we-draw/"
+      ],
+      "titleChanged": false,
+      "scope": "Now That We Draw launches January 8, 2027, on Crunchyroll. Japan’s January 8 television slot is 24:30, meaning January 9 at 00:30 JST on a standard calendar."
+    },
+    {
+      "slug": "nues-exorcist-anime-summer-2027",
+      "beforeWords": 1003,
+      "afterWords": 416,
+      "sources": [
+        "https://www.nues-exorcist.com/",
+        "https://www.nues-exorcist.com/news/post-12",
+        "https://www.nues-exorcist.com/news/post-13",
+        "https://www.viz.com/shonenjump/chapters/nues-exorcist"
+      ],
+      "titleChanged": false,
+      "scope": "Nue’s Exorcist is scheduled for summer 2027 on TV Asahi’s nationwide Japanese network. The production’s December event update retains that window; it does not announce a first episode day."
+    },
+    {
+      "slug": "one-piece-elbaph-arc-english-dub-october-2026",
+      "beforeWords": 856,
+      "afterWords": 404,
+      "sources": [
+        "https://www.crunchyroll.com/news/announcements/2026/8/24/one-piece-elbaph-arc-english-dub-weekly-stream-crunchyroll-starting-october-20",
+        "https://www.crunchyroll.com/watch/GE00350806ENUS/the-long-sought-elbaph-the-big-reunion-banquet"
+      ],
+      "titleChanged": false,
+      "scope": "The ONE PIECE Elbaph Arc English dub began on Crunchyroll on October 20, 2026, starting with episode 1156. The announced rollout is weekly; it is no longer an upcoming October premiere."
+    },
+    {
+      "slug": "otome-heroines-fight-for-survival-anime",
+      "beforeWords": 1011,
+      "afterWords": 417,
+      "sources": [
+        "https://otosaba-anime.com/news/45/",
+        "https://otosaba-anime.com/news/46/",
+        "https://otosaba-anime.com/"
+      ],
+      "titleChanged": false,
+      "scope": "The Otome Heroine’s Fight for Survival is scheduled for July 2027. The official announcement introduces Alia’s battle-fantasy story, but does not yet provide an episode-one day or international streaming service."
+    },
+    {
+      "slug": "paw-palaces-creditless-ending-october-2026",
+      "beforeWords": 972,
+      "afterWords": 425,
+      "sources": [
+        "https://nekokeibishitsu-anime.com/news/post-163/",
+        "https://nekokeibishitsu-anime.com/news/post-136/"
+      ],
+      "titleChanged": false,
+      "scope": "Paw & Palaces’ October 10, 2026 update released its Japanese edition’s creditless ending, “Chill Choose!” The clip is a closing sequence, distinct from the episode-five preview and the opening song “Truly.”"
+    },
+    {
+      "slug": "pok-mon-horizons-anime-unseals-treasures-of-ruin-in-latest-wonder-a6b9d2d5",
+      "beforeWords": 921,
+      "afterWords": 436,
+      "sources": [
+        "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202610/27491_202610161855.html",
+        "https://www.pokemon.co.jp/info/2026/05/260508_a01.html",
+        "https://press.pokemon.com/en/releases/Pokemon-Horizons-The-Series-to-Return-for-Fourth-Season",
+        "https://sg.portal-pokemon.com/pokedex/1001/",
+        "https://sg.portal-pokemon.com/pokedex/1002/",
+        "https://sg.portal-pokemon.com/pokedex/1003/",
+        "https://sg.portal-pokemon.com/pokedex/1004/"
+      ],
+      "titleChanged": false,
+      "scope": "Pokémon Horizons’ October 2026 Wonder Voyage preview concerns the Japanese Paldea storyline. Its Treasures of Ruin coverage should be kept separate from the February 27, 2027 U.S. Netflix launch of Wonders Ahead."
+    }
+  ]
+}

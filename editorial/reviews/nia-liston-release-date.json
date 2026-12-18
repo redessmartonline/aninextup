@@ -1,8 +1,8 @@
 {
-  "intent": "What the Blu-ray count tells you about the weekly run",
+  "intent": "Where can you watch the subtitled and dubbed versions?",
   "keyword": "Nia Liston Anime Release Date, 25-Episode Count & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1160,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 428,
   "cover": {
     "path": "/assets/images/external/1b28bf36dc298cae32e36b201776061b8adb397ff09a1a17099446329b77b6ea.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/1b28bf36dc298cae32e36b201776061b8adb397ff09a1a17099446329b77b6ea.webp",
@@ -13,8 +13,15 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://kyoranreijo-pr.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://kyoranreijo-pr.com/",
+    "https://news.hidive.com/2026/11/3/heres-the-anime-coming-to-and-leaving-hidive-in-november-2026",
+    "https://news.hidive.com/2026/11/20/hidive-reveals-the-nia-liston-the-merciless-maiden-english-dub-cast-list",
+    "https://news.hidive.com/2026/12/1/heres-the-anime-coming-to-and-leaving-hidive-in-december-2026"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

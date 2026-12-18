@@ -1,0 +1,16 @@
+# Ten further scoped editorial reviews — December 17, 2026
+
+- **naruto-ninku-anime**: Naruto × Ninkū is a four-episode crossover announced by VIZ in October 2026. The production sources reviewed do not establish its premiere date or streaming service; the June 2027 card-game date belongs to a different project.
+- **nia-liston-release-date**: Nia Liston: The Merciless Maiden is already airing. HIDIVE lists Tuesday simulcasts and an English dub that began November 18, 2026, on Wednesdays; Japanese Blu-ray listings cover 25 episodes.
+- **no-clipping-my-way-to-supremacy-anime**: No-Clipping My Way to Supremacy! has a 2027 Japanese television window. Its official site names the cast and production team, but the sources reviewed do not narrow the premiere to a month or identify an overseas service.
+- **noa-is-my-senior-anime-2027**: Noa Is My Senior, and My Friend is scheduled for 2027. KADOKAWA released an animated teaser on November 28, 2026, superseding this guide’s earlier statement that no anime trailer had been verified.
+- **now-that-we-draw-anime-january-2027**: Now That We Draw launches January 8, 2027, on Crunchyroll. Japan’s January 8 television slot is 24:30, meaning January 9 at 00:30 JST on a standard calendar.
+- **nues-exorcist-anime-summer-2027**: Nue’s Exorcist is scheduled for summer 2027 on TV Asahi’s nationwide Japanese network. The production’s December event update retains that window; it does not announce a first episode day.
+- **one-piece-elbaph-arc-english-dub-october-2026**: The ONE PIECE Elbaph Arc English dub began on Crunchyroll on October 20, 2026, starting with episode 1156. The announced rollout is weekly; it is no longer an upcoming October premiere.
+- **otome-heroines-fight-for-survival-anime**: The Otome Heroine’s Fight for Survival is scheduled for July 2027. The official announcement introduces Alia’s battle-fantasy story, but does not yet provide an episode-one day or international streaming service.
+- **paw-palaces-creditless-ending-october-2026**: Paw & Palaces’ October 10, 2026 update released its Japanese edition’s creditless ending, “Chill Choose!” The clip is a closing sequence, distinct from the episode-five preview and the opening song “Truly.”
+- **pok-mon-horizons-anime-unseals-treasures-of-ruin-in-latest-wonder-a6b9d2d5**: Pokémon Horizons’ October 2026 Wonder Voyage preview concerns the Japanese Paldea storyline. Its Treasures of Ruin coverage should be kept separate from the February 27, 2027 U.S. Netflix launch of Wonders Ahead.
+
+Removed repeated filler, expired ticket guidance and embedded players. Linked primary production/distributor sources, preserved titles and public cover scene assignments, and synchronized release metadata. One missing review record uses the original project cover illustration as its archive input. Year-only and month-only announcements remain undated rather than receiving placeholder days. Original publication dates remain unchanged.
+
+121 individually reviewed articles; 41 pending, out of 162. The word-count guard detects truncated articles; it is not an AdSense quality score. This review does not certify copyright clearance for legacy archive inputs or guarantee Google approval.

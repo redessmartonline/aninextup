@@ -1,8 +1,8 @@
 {
-  "intent": "Do Naruto and Ninkū viewers need the same preparation?",
+  "intent": "What has actually been announced?",
   "keyword": "Naruto × Ninkū Anime: Four Episodes, Official Teaser and Release Status",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 873,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 411,
   "cover": {
     "path": "/assets/images/external/523b25ea4874331e304188ee0ecc799df1fb4ce554340d20c2484e1f4a0729d0.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/523b25ea4874331e304188ee0ecc799df1fb4ce554340d20c2484e1f4a0729d0.webp",
@@ -13,10 +13,15 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://www.viz.com/press-releases/v/1006772",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
   "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
   "revisionOn": "2026-12-06",
-  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article.",
+  "sources": [
+    "https://www.viz.com/press-releases/v/1006772",
+    "https://naruto-official.com/en/special/naruto-ninku?nolangsuggestion=1"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

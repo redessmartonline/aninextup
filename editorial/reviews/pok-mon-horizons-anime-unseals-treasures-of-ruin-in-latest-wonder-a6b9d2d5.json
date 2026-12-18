@@ -1,8 +1,8 @@
 {
-  "intent": "What the Treasures mean for anime viewers who know the games",
+  "intent": "Where does the Paldea story fit?",
   "keyword": "Pokémon Horizons Anime Unseals Treasures of Ruin in Latest Wonder Voyage Arc Trailer",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 921,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 436,
   "cover": {
     "path": "/assets/images/external/3d90e2bf64143e37b1f058623a73a0a4fe34d885d15aa1dae4ca4a7408e9a6c8.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/3d90e2bf64143e37b1f058623a73a0a4fe34d885d15aa1dae4ca4a7408e9a6c8.webp",
@@ -12,9 +12,19 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://a.storyblok.com/f/178900/1460x821/0f0acf9126/pokemon-horizons-new-visual.png/m/filters%3Aquality%2895%29format%28webp%29",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202610/27491_202610161855.html",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202610/27491_202610161855.html",
+    "https://www.pokemon.co.jp/info/2026/05/260508_a01.html",
+    "https://press.pokemon.com/en/releases/Pokemon-Horizons-The-Series-to-Return-for-Fourth-Season",
+    "https://sg.portal-pokemon.com/pokedex/1001/",
+    "https://sg.portal-pokemon.com/pokedex/1002/",
+    "https://sg.portal-pokemon.com/pokedex/1003/",
+    "https://sg.portal-pokemon.com/pokedex/1004/"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

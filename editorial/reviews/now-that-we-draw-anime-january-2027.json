@@ -1,8 +1,8 @@
 {
-  "intent": "What to look for in a romance about making manga",
+  "intent": "Why are both January 8 and January 9 listed?",
   "keyword": "Now That We Draw Anime Sets January 2027 Premiere",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1171,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 408,
   "cover": {
     "path": "/assets/images/news/now-that-we-draw-anime-january-2027-official.webp",
     "imageUrl": "https://aninextup.com/assets/images/news/now-that-we-draw-anime-january-2027-official.webp",
@@ -13,8 +13,15 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://kakunaru-anime.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://kakunaru-anime.com/",
+    "https://kakunaru-anime.com/onair/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://sevenseasentertainment.com/series/now-that-we-draw/"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }
