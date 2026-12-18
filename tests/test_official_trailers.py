@@ -41,9 +41,18 @@ class OfficialTrailerTests(unittest.TestCase):
             self.assertEqual(publisher.official_trailer_embed(response.geturl(), 'Premiere'), '')
 
     def test_registered_available_video_cannot_be_silently_omitted(self):
-        path = ROOT / 'articles/mashle-season-3-release-date.html'
-        source = path.read_text()
+        # A fixture keeps this validation independent of editorial decisions
+        # to replace an article's embedded player with official source links.
+        trailer = {'youtubeId': 'Ak8DnZUIPSk', 'title': 'Official teaser',
+                   'sourceUrl': 'https://example.org/official-announcement',
+                   'thumbnail': '/assets/verified.webp', 'verifiedOn': '2026-12-17'}
+        source = ('<script type="application/json" id="aninextup-index">'
+                  + json.dumps({'trailer': trailer}) + '</script>'
+                  '<div class="lite-trailer" data-youtube="Ak8DnZUIPSk">'
+                  '<button class="trailer-play"><img src="/assets/verified.webp" alt="Teaser">'
+                  '<span class="trailer-overlay">Play</span></button></div>')
         self.assertEqual(video_schema_errors(source), [])
+        self.assertTrue(video_schema_errors(source.split('<div class=')[0]))
         self.assertTrue(video_schema_errors(source.replace('data-youtube="Ak8DnZUIPSk"', 'data-youtube="wrong-id"')))
         self.assertTrue(video_schema_errors(source.replace('data-youtube="Ak8DnZUIPSk"', 'data-external-only="true" data-youtube="Ak8DnZUIPSk"')))
         self.assertTrue(video_schema_errors(source.replace('class="trailer-play"', 'class="missing-button"')))

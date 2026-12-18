@@ -9,6 +9,7 @@ on:
       - 'scripts/audit_all_articles_preflight.py'
       - 'scripts/editorial_dates.py'
       - 'tests/test_editorial_dates.py'
+      - 'tests/test_official_trailers.py'
       - '.github/workflows/all-articles-preflight.yml'
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - 'scripts/audit_all_articles_preflight.py'
       - 'scripts/editorial_dates.py'
       - 'tests/test_editorial_dates.py'
+      - 'tests/test_official_trailers.py'
       - '.github/workflows/all-articles-preflight.yml'
 
 permissions:
