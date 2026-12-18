@@ -1,0 +1,125 @@
+{
+  "checkedOn": "2026-12-17",
+  "targetedRevisions": 10,
+  "cumulativeIndividualScopedRevisions": 111,
+  "remaining": 51,
+  "changes": [
+    {
+      "slug": "mashle-season-3-release-date",
+      "beforeWords": 899,
+      "afterWords": 396,
+      "sources": [
+        "https://www.aniplex.co.jp/lineup/mashle-3rd",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "MASHLE Season 3 is scheduled for January 9, 2027, on Crunchyroll. Japan’s January 9 late-night slot begins at midnight, making its calendar date January 10 at 00:00 JST."
+    },
+    {
+      "slug": "medaka-kuroiwa-season-2-release-date",
+      "beforeWords": 1248,
+      "afterWords": 389,
+      "sources": [
+        "https://monaxmedaka.com/",
+        "https://monaxmedaka.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Medaka Kuroiwa is Impervious to My Charms Season 2 is listed for January 5, 2027, on Crunchyroll. Its Japanese TV Tokyo slot is January 5 at 24:00, or January 6 at 00:00 JST."
+    },
+    {
+      "slug": "medalist-movie-release-date",
+      "beforeWords": 954,
+      "afterWords": 402,
+      "sources": [
+        "https://medalist-pr.com/"
+      ],
+      "titleChanged": false,
+      "scope": "The Medalist movie opens in Japanese cinemas on February 19, 2027. It continues Inori and Tsukasa’s skating story after the television anime; the Japanese opening is not a worldwide streaming date."
+    },
+    {
+      "slug": "mercedes-and-the-waning-moon-anime",
+      "beforeWords": 1456,
+      "afterWords": 413,
+      "sources": [
+        "https://mercedes-anime.com/",
+        "https://mercedes-anime.com/onair/",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://j-novel.club/series/mercedes-and-the-waning-moon-the-dungeoneering-feats-of-a-discarded-vampire-aristocrat"
+      ],
+      "titleChanged": false,
+      "scope": "Mercedes and the Waning Moon premieres January 10, 2027, at 16:30 JST on Japan’s TBS network. Crunchyroll also lists January 10 for its international launch, with the streaming hour still unannounced."
+    },
+    {
+      "slug": "mobile-suit-gundam-seed-freedom-zero-release-date",
+      "beforeWords": 1185,
+      "afterWords": 411,
+      "sources": [
+        "https://gundam-official.com/seed/freedom/news/item.php?id=u41ricmmmttp4p014dosmk9p",
+        "https://en.gundam-official.com/seed/freedom/news/item.php?id=u41ricmmmttp4p014dosmk9p",
+        "https://en.gundam-official.com/seed/freedom/news/item.php?id=vbo69ahpcntchc4hruoi1qso",
+        "https://en.gundam-official.com/seed/freedom/news/"
+      ],
+      "titleChanged": false,
+      "scope": "Mobile Suit Gundam SEED FREEDOM ZERO opens in Japan on January 15, 2027. North America has a February window, while Spain has a separately announced February 19 special event screening."
+    },
+    {
+      "slug": "ms-isshiki-wants-to-know-about-love",
+      "beforeWords": 1372,
+      "afterWords": 404,
+      "sources": [
+        "https://isshikisan-anime.com/",
+        "https://isshikisan-anime.com/onair/index.html",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+      ],
+      "titleChanged": false,
+      "scope": "Isshiki-san Wants to Know Love begins January 7, 2027, on AT-X at 21:30 JST in Japan. Crunchyroll lists the same launch day internationally, with its own airtime still to be announced."
+    },
+    {
+      "slug": "multi-mind-mayhem-anime-release-date",
+      "beforeWords": 1288,
+      "afterWords": 409,
+      "sources": [
+        "https://www.soudouki.com/onair/index.html",
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://www.onepeacebooks.com/jt/MultiMind.html"
+      ],
+      "titleChanged": false,
+      "scope": "Multi-Mind Mayhem begins January 6, 2027. Japan’s d Anime Store, ABEMA and U-NEXT list episodes 1 and 2 together that evening; Crunchyroll has its own January 6 launch listing."
+    },
+    {
+      "slug": "my-crushs-crush-anime-release-date",
+      "beforeWords": 1311,
+      "afterWords": 410,
+      "sources": [
+        "https://bokusuki.com/",
+        "https://yenpress.com/titles/9798855429411-my-crush-s-crush-vol-1"
+      ],
+      "titleChanged": false,
+      "scope": "My Crush’s Crush is announced for April 2027 in Japan. Yen Press lists English manga Volume 1 for February 23, 2027; that book date is separate from the anime premiere."
+    },
+    {
+      "slug": "my-death-flags-anime-release-date",
+      "beforeWords": 1234,
+      "afterWords": 422,
+      "sources": [
+        "https://mangabox.ink/special/orefura",
+        "https://prtimes.jp/main/html/rd/p/000000054.000070922.html",
+        "https://onepeacebooks.com/jt/DeathFlags.html"
+      ],
+      "titleChanged": false,
+      "scope": "My Death Flags Show No Sign of Ending has a television anime announced for 2027. The production announcement gives a year, not a premiere month, episode-one date or streaming timetable."
+    },
+    {
+      "slug": "nanatsuya-shinobu-jewelry-box-anime-release-date",
+      "beforeWords": 1252,
+      "afterWords": 415,
+      "sources": [
+        "https://nanatsuya-shinobu-anime.com/news/46/",
+        "https://news.ponycanyon.co.jp/2026/11/127721"
+      ],
+      "titleChanged": false,
+      "scope": "Nanatsu-ya: Shinobu and Her Jewelry Box is announced for television in 2027. The November 11 reveal introduces the adaptation and teaser, while leaving a precise premiere date unannounced."
+    }
+  ]
+}

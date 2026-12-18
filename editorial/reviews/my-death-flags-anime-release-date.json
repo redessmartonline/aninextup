@@ -1,23 +1,19 @@
 {
-  "intent": "Find the 2027 TV anime release status and identify the official English manga starting volume.",
-  "keyword": "My Death Flags Show No Sign of Ending anime release date",
+  "intent": "What does the 2027 announcement confirm?",
+  "keyword": "My Death Flags Show No Sign of Ending Anime: 2027 Release & English Manga Guide",
   "secondaryQuestions": [
     "Where can I read the English manga?",
     "Will the anime stream outside Japan?",
     "Is the original story a novel or a manga?"
   ],
-  "editorialWords": 1234,
-  "verifiedOn": "2026-11-11",
+  "editorialWords": 422,
+  "verifiedOn": "2026-12-17",
   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000054.000070922.html",
     "https://mangabox.ink/special/orefura",
-    "https://onepeacebooks.com/jt/DeathFlags.html",
-    "https://www.onepeacebooks.com/blog/?p=388",
-    "https://www.mangabox.me/reader/127460/episodes/52977/"
+    "https://prtimes.jp/main/html/rd/p/000000054.000070922.html",
+    "https://onepeacebooks.com/jt/DeathFlags.html"
   ],
-  "limits": [
-    "Only the 2027 TV anime window is confirmed. Premiere month, broadcaster, studio, cast, episode count and international streaming were not announced."
-  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval.",
   "cover": {
     "path": "/assets/images/covers/my-death-flags-official-announcement.webp",
     "imageUrl": "https://prcdn.freetls.fastly.net/release_image/70922/54/70922-54-4b2a94241a5948aade4648e28c02e1ca-1906x2700.png?width=900&format=jpeg&quality=90",
@@ -32,7 +28,7 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000054.000070922.html",
-    "reason": "The initial announcement contains the commemorative illustration and creator messages but no official anime trailer."
+    "sourceUrl": "https://mangabox.ink/special/orefura",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

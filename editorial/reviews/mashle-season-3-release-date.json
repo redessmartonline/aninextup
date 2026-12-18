@@ -1,8 +1,8 @@
 {
-  "intent": "What to rewatch before the Divine Visionary final exam",
+  "intent": "When does Season 3 begin?",
   "keyword": "MASHLE Season 3 Release Date: January 2027, Arc and Teaser",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 899,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 396,
   "cover": {
     "path": "/assets/images/news/mashle-season-3-official.webp",
     "imageUrl": "https://aninextup.com/assets/images/news/mashle-season-3-official.webp",
@@ -11,13 +11,15 @@
     "sourceUrl": "https://mashle.pw/news/?id=70740"
   },
   "video": {
-    "status": "available",
-    "youtubeId": "Ak8DnZUIPSk",
-    "sourceUrl": "https://mashle.pw/news/?id=70740",
-    "path": "/assets/images/news/mashle-season-3-official.webp",
-    "imageUrl": "https://aninextup.com/assets/images/news/mashle-season-3-official.webp",
-    "sha256": "2d8921b5dee8463c1125157bd6307d7bdb01219da0a6673ff084f3de3e0c6f09"
+    "status": "not-available",
+    "sourceUrl": "https://www.aniplex.co.jp/lineup/mashle-3rd",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.aniplex.co.jp/lineup/mashle-3rd",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }

@@ -1,8 +1,8 @@
 {
-  "intent": "What to check before booking the Medalist film",
+  "intent": "What does February 19 cover?",
   "keyword": "Medalist Movie Release Date: February 19, 2027, Story and Cast",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 954,
+  "verifiedOn": "2026-12-17",
+  "editorialWords": 402,
   "cover": {
     "path": "/assets/images/news/medalist-movie-official.webp",
     "imageUrl": "https://aninextup.com/assets/images/news/medalist-movie-official.webp",
@@ -13,8 +13,12 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://medalist-pr.com/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://medalist-pr.com/"
+  ],
+  "limits": "Scoped factual and editorial review; not a legal clearance or an AdSense approval."
 }
