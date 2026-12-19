@@ -56,6 +56,22 @@ class WorkerBundleTests(unittest.TestCase):
         (self.root / 'articles/second.html').write_text('<article>New article</article>')
         self.assertTrue(module.bundle_errors(self.root))
 
+    def test_production_asset_exclusions_pass(self):
+        self.assertEqual(module.asset_exclusion_errors(ROOT), [])
+
+    def test_internal_review_folder_cannot_become_public(self):
+        rules = (ROOT / '.assetsignore').read_text().replace('\neditorial/\n', '\n')
+        (self.root / '.assetsignore').write_text(rules)
+        self.assertIn('Missing public asset exclusion: editorial/', module.asset_exclusion_errors(self.root))
+
+    def test_cannot_reinclude_archived_images(self):
+        rules = (ROOT / '.assetsignore').read_text() + '\n!assets/images/external/*\n'
+        (self.root / '.assetsignore').write_text(rules)
+        self.assertTrue(module.asset_exclusion_errors(self.root))
+
+    def test_missing_exclusion_file_blocks_deployment(self):
+        self.assertTrue(module.asset_exclusion_errors(self.root))
+
 
 if __name__ == '__main__':
     unittest.main()

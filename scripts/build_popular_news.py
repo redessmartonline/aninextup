@@ -56,8 +56,10 @@ def select(snapshot, root):
 
 def render(source, snapshot, selected):
     esc = lambda value: html.escape(str(value), quote=True)
+    start, end = (date.fromisoformat(snapshot[key]) for key in ('dateFrom', 'dateTo'))
+    period = f'{start:%b} {start.day}, {start.year} – {end:%b} {end.day}, {end.year}'
     cards = ''.join(f'<a class="popular-news-card" href="{esc(i["url"])}"><div class="popular-news-copy"><span class="popular-news-rank">#{rank} · MOST VIEWED</span><h3>{esc(i["title"])}</h3><span class="more">READ ARTICLE →</span></div></a>' for rank, i in enumerate(selected, 1))
-    section = '<section class="home-popular-news" aria-labelledby="popular-news-title"><div class="section-head"><div><span class="kicker">MOST VIEWED · LAST 30 COMPLETE DAYS</span><h2 id="popular-news-title">Popular News</h2></div></div><div class="home-popular-news-grid">'+cards+'</div></section>'
+    section = '<section class="home-popular-news" aria-labelledby="popular-news-title"><div class="section-head"><div><span class="kicker">MOST VIEWED · GA4 SNAPSHOT</span><h2 id="popular-news-title">Popular News</h2><p>Recorded page views: '+esc(period)+'. Snapshot checked '+esc(snapshot['checkedAt'][:10])+'.</p></div></div><div class="home-popular-news-grid">'+cards+'</div></section>'
     result, count = re.subn(r'<section class="home-popular-news".*?</section>', lambda _:section, source, flags=re.S)
     if count != 1:
         raise ValueError('Expected one Popular News section')

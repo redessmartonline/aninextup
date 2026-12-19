@@ -74,8 +74,28 @@ def bundle_errors(root):
     return errors
 
 
+def asset_exclusion_errors(root):
+    """Keep repository-only reviews and retired media outside the asset bundle."""
+    path = root / '.assetsignore'
+    if not path.is_file():
+        return ['Missing public asset exclusion file.']
+    rules = [line.strip() for line in path.read_text().splitlines()
+             if line.strip() and not line.lstrip().startswith('#')]
+    required = {'editorial/', 'scripts/', 'audits/', 'reports/', 'previews/',
+                'assets/images/*', '!assets/images/anime-image-fallback.svg'}
+    errors = [f'Missing public asset exclusion: {rule}' for rule in sorted(required - set(rules))]
+    allowed_exception = '!assets/images/anime-image-fallback.svg'
+    for rule in rules:
+        if rule.startswith('!') and rule != allowed_exception:
+            errors.append(f'Unreviewed public asset exception: {rule}')
+    if ('assets/images/*' in rules and allowed_exception in rules and
+            rules.index(allowed_exception) < rules.index('assets/images/*')):
+        errors.append('Fallback image exception must follow the archive exclusion.')
+    return errors
+
+
 def main():
-    errors = bundle_errors(ROOT)
+    errors = bundle_errors(ROOT) + asset_exclusion_errors(ROOT)
     if errors:
         print('DEPLOYMENT BLOCKED: the website has not been fully prepared.', file=sys.stderr)
         print('\n'.join(errors[:12]), file=sys.stderr)
