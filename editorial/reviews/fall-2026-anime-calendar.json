@@ -1,8 +1,8 @@
 {
-  "intent": "Turn the fall calendar into a weekly watchlist",
-  "keyword": "Fall 2026 Anime Release Schedule & Calendar: October–December 2026",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1040,
+  "intent": "This Fall 2026 calendar covers selected October–December launches and explains how television premieres, streaming batches and Japanese movies fit together. December entries now include exact Savanaclaw and Spirit Circle dates instead of month-only placeholders.",
+  "keyword": "Fall 2026 Anime Release Schedule & Calendar (Oct–Dec) — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 559,
   "cover": {
     "path": "/assets/images/fall-2026-calendar.jpeg",
     "imageUrl": "https://aninextup.com/assets/images/fall-2026-calendar.jpeg",
@@ -12,9 +12,23 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.crunchyroll.com/es/news/seasonal-lineup/2026/10/11/crunchyroll-calendario-semanal-otono-2026",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://about.netflix.com/en/news/romance-anime-lineup-october",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://about.netflix.com/en/news/romance-anime-lineup-october",
+    "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-news",
+    "https://about.netflix.com/ja/news/anime-nyc-2026",
+    "https://www.universal-music.co.jp/soala/news/2026-10-02/",
+    "https://www.disneyplus.com/ja-jp/explore/articles/campaign-1-savanaclaw",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://tenseielf.asmik-ace.co.jp/onair/",
+    "https://about.netflix.com/en/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary",
+    "https://www.crunchyroll.com/news/announcements/2026/12/9/the-apothecary-diaries-the-late-ladys-treasure-anime-movie-worldwide-release-dates"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

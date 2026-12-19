@@ -1,7 +1,7 @@
 {
-  "intent": "December 2026 anime releases include The Apothecary Diaries movie, Spirit Circle, Twisted-Wonderland and Tensei Elf early streaming. Compare dates and regions.",
-  "keyword": "December 2026 Anime Releases: Dates & Streaming Guide",
-  "verifiedOn": "2026-11-19",
+  "intent": "December 2026 includes Evangelion’s Netflix catalog arrival, Savanaclaw on Disney+ Japan from December 23 and Spirit Circle’s seven-episode opening on December 27. Tensei Elf has a separate December 30 Crunchyroll date and a December 31 civil-date Japanese advance stream.",
+  "keyword": "December 2026 Anime Releases: Dates & Streaming Guide | AniNextUp",
+  "verifiedOn": "2026-12-19",
   "cover": {
     "path": "/assets/images/external/582cef8b1b9429dee6c4489009b16fd1cba9bb8396e9fcb2eeb08f7804caa868.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/582cef8b1b9429dee6c4489009b16fd1cba9bb8396e9fcb2eeb08f7804caa868.webp",
@@ -10,15 +10,24 @@
     "sourceUrl": "https://kusuriyanohitorigoto.jp/movie/assets/img/top/kv.jpg"
   },
   "video": {
-    "status": "available",
-    "youtubeId": "dipjaCmYris",
-    "sourceUrl": "https://www.youtube.com/watch?v=dipjaCmYris",
-    "path": "/assets/images/external/9152b8945a652c77e42616eedf0ad7ced37f416cdb5eebac15f52144e42aeedb.webp",
-    "imageUrl": "https://i.ytimg.com/vi/dipjaCmYris/hqdefault.jpg",
-    "sha256": "f27ae34e0e5188c9c811799c5d208ded500a6cf0944fe121960983afdc5ab66e"
+    "status": "not-available",
+    "sourceUrl": "https://www.spiritcircle.jp/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
-  "editorialWords": 1631,
+  "editorialWords": 535,
   "updateNote": "Search Console guided revision: clearer viewing answer and current release status; original publication date retained.",
   "revisionOn": "2026-12-06",
-  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article.",
+  "sources": [
+    "https://www.spiritcircle.jp/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://www.disneyplus.com/ja-jp/explore/articles/campaign-1-savanaclaw",
+    "https://tenseielf.asmik-ace.co.jp/onair/",
+    "https://about.netflix.com/en/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary",
+    "https://kusuriyanohitorigoto.jp/news/2520/",
+    "https://www.crunchyroll.com/news/announcements/2026/12/9/the-apothecary-diaries-the-late-ladys-treasure-anime-movie-worldwide-release-dates"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

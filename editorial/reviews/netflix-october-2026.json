@@ -1,8 +1,8 @@
 {
-  "intent": "Use the October archive to decide what to catch up on",
-  "keyword": "New Anime on Netflix in October 2026: What to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 938,
+  "intent": "This Netflix October 2026 archive compares two weekly romance sequels, Ranma 1/2 Season 3, Cyberpunk: Edgerunners 2 and My Happy Marriage’s special episodes. The launch dates are past; use Netflix’s regional episode list for catch-up availability.",
+  "keyword": "New Anime on Netflix in October 2026: What to Watch — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 504,
   "cover": {
     "path": "/assets/images/netflix-october-2026.jpg",
     "imageUrl": "https://aninextup.com/assets/images/netflix-october-2026.jpg",
@@ -13,10 +13,19 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://about.netflix.com/en/news/romance-anime-lineup-october",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
   "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
   "archiveLabelAddedOn": "2026-12-11",
-  "archiveLabelScope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck."
+  "archiveLabelScope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck.",
+  "sources": [
+    "https://about.netflix.com/en/news/romance-anime-lineup-october",
+    "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-news",
+    "https://about.netflix.com/en/news/netflix-anime-titles-revealed-mappa-15th-anniversary",
+    "https://ranma-pr.com/onair/"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

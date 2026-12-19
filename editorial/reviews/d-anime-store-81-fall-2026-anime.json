@@ -1,8 +1,8 @@
 {
-  "intent": "How to use the lineup figure before paying for a service",
-  "keyword": "d Anime Store Announces 81 Anime Titles for Fall 2026 in Japan",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 841,
+  "intent": "d Anime Store’s 81-title figure is the company’s October 13, 2026 fall-lineup snapshot, not a current total or a worldwide license list. The useful distinctions are subscription, rental, exclusive and early-distribution labels for each Japanese listing.",
+  "keyword": "d Anime Store Announces 81 Anime Titles for Fall 2026 in Japan — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 426,
   "cover": {
     "path": "/assets/images/external/353437d911b1cc81d6eb688a73cde51df3843467c33c5144045a1df5b6240266.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/353437d911b1cc81d6eb688a73cde51df3843467c33c5144045a1df5b6240266.webp",
@@ -12,9 +12,17 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13659",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000792.000005738.html",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000792.000005738.html",
+    "https://animestore.docomo.ne.jp/animestore/CQ/notice-13659",
+    "https://animestore.docomo.ne.jp/animestore/CF/fall"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

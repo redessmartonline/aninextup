@@ -1,8 +1,8 @@
 {
-  "intent": "Sort the November slate by how you can actually watch",
-  "keyword": "November 2026 Anime Releases: Dates & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1373,
+  "intent": "This November 2026 release archive records three announced streaming launches and five Japanese theatrical openings. All listed premiere dates are now past; it separates what debuted then from what can be watched in your region today.",
+  "keyword": "November 2026 Anime Releases: Dates & Where to Watch | AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 522,
   "cover": {
     "path": "/assets/images/external/5b99045ade93940fa12b44de70038e19402fa31801833eaf54b64c39696a6b89.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/5b99045ade93940fa12b44de70038e19402fa31801833eaf54b64c39696a6b89.webp",
@@ -12,11 +12,25 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.votoms-gh.com/news/detail.php?id=23579",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://about.netflix.com/en/news/netflix-unveils-upcoming-anime-slate-out-of-annecy-festival",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
   "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
   "archiveLabelAddedOn": "2026-12-11",
-  "archiveLabelScope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck."
+  "archiveLabelScope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck.",
+  "sources": [
+    "https://about.netflix.com/en/news/netflix-unveils-upcoming-anime-slate-out-of-annecy-festival",
+    "https://about.netflix.com/ja/news/anime-nyc-2026",
+    "https://www.universal-music.co.jp/soala/news/2026-10-02/",
+    "https://movie-gtq123.com/",
+    "https://rakuen-tsuiho-r.com/",
+    "https://www.aniplex.co.jp/lineup/mahoyo-movie/news/detail/?id=71584",
+    "https://www.votoms-gh.com/news/detail.php?id=26614",
+    "https://www.votoms-gh.com/news/detail.php?id=30287",
+    "https://www.tbs.co.jp/anime/takopi_project/news/news20260818.html"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }
