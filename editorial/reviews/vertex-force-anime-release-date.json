@@ -1,16 +1,19 @@
 {
-  "intent": "Distinguish confirmed production, format, date and viewing availability without unsupported assumptions.",
-  "keyword": "VERTEX FORCE: Release Date, Streaming &amp; Official Trailer",
-  "verifiedOn": "2026-11-26",
+  "intent": "VERTEX FORCE began October 3, 2026, in Japan. Aniplex’s December 16 climax PV dates the main-station finale to December 19 at 23:30 JST; the earlier October ABEMA free catch-up offer has expired.",
+  "keyword": "VERTEX FORCE: Release Date, Streaming & Official Trailer",
+  "verifiedOn": "2026-12-19",
   "reviewScope": "Copy and media-input review; compiled production uses the separately audited original cover registry.",
   "factualVerifiedOn": "2026-10-30",
-  "editorialWords": 1236,
+  "editorialWords": 434,
   "sources": [
-    "https://vertexforce.jp/"
+    "https://www.youtube.com/watch?v=78dkjQJYNFA",
+    "https://vertexforce.jp/onair/",
+    "https://vertexforce.jp/news/?id=71515",
+    "https://vertexforce.jp/",
+    "https://vertexforce.jp/bluray/"
   ],
   "limits": [
-    "Source identity and output policy checked; no license for archived third-party imagery is asserted. Original illustration substituted in the source hero and preview.",
-    "No fresh factual or playback check is claimed; the official homepage was inaccessible to web retrieval. Existing dated release information retained."
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
   ],
   "cover": {
     "path": "/assets/images/covers/vertex-force-anime-release-date-review-source.webp",
@@ -21,13 +24,9 @@
     "verification": "Derived from the existing project-created cover input, whose identity and history are recorded in editorial/cover-provenance.json. Not an official promotional visual."
   },
   "video": {
-    "status": "available",
-    "youtubeId": "7ph13UeZOtM",
-    "sourceUrl": "https://vertexforce.jp/",
-    "path": "/assets/images/covers/vertex-force-anime-release-date-review-source.webp",
-    "imageUrl": "https://aninextup.com/assets/article-covers/vertex-force-anime-release-date.png",
-    "sha256": "5659e16294d549e1a68b64a8659d0360d32d8f62b034db66d43968b7566ceb5c",
-    "verification": "Video reference retained from the existing source page; production publishes only an external link with no copied thumbnail or video player."
+    "status": "not-available",
+    "sourceUrl": "https://www.youtube.com/watch?v=78dkjQJYNFA",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "revisionOn": "2026-12-06",
   "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."

@@ -1,8 +1,8 @@
 {
-  "intent": "What the masks tell you to watch for in the opening episode",
-  "keyword": "The Vermilion Mask Release Date, Time & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 881,
+  "intent": "The Vermilion Mask began October 10, 2026. Crunchyroll’s current fall lineup lists subtitled episodes on Saturdays at 02:30 PT across its announced territories, including the Americas and Indian subcontinent.",
+  "keyword": "The Vermilion Mask Release Date, Time & Where to Watch — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 408,
   "cover": {
     "path": "/assets/images/external/669fbd29a4c92a3f54428df5dcb0a434bb6be133fc5c29686d868c2f48c62b83.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/669fbd29a4c92a3f54428df5dcb0a434bb6be133fc5c29686d868c2f48c62b83.webp",
@@ -12,9 +12,19 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://the-vermilion-mask.com/en/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.crunchyroll.com/zh-tw/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://www.crunchyroll.com/zh-tw/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://the-vermilion-mask.com/en/",
+    "https://the-vermilion-mask.com/en/staff/",
+    "https://prtimes.jp/main/html/rd/p/000000815.000051825.html",
+    "https://www.crunchyroll.com/id/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-music-videos"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

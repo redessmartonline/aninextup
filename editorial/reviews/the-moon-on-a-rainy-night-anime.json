@@ -1,8 +1,8 @@
 {
-  "intent": "A spoiler-light way to choose the manga or the anime",
-  "keyword": "The Moon on a Rainy Night Anime: 2027 Release, Trailer & Cast",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 902,
+  "intent": "The Moon on a Rainy Night remains announced for television in 2027. Its official site names Iori Saeki and Sora Amamiya as the leads, but the reviewed production notices still give no premiere month or named streaming service.",
+  "keyword": "The Moon on a Rainy Night Anime: 2027 Release, Trailer & Cast — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 391,
   "cover": {
     "path": "/assets/images/external/b3bc1cade7f2663f6499720843f6e92f131d142099de19b4669de6b52ec3840c.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/b3bc1cade7f2663f6499720843f6e92f131d142099de19b4669de6b52ec3840c.webp",
@@ -13,8 +13,17 @@
   "video": {
     "status": "not-available",
     "sourceUrl": "https://www.amayonotsuki.jp/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.amayonotsuki.jp/",
+    "https://amayonotsuki.jp/news/",
+    "https://kodansha.us/2024/11/15/anime-announcement-the-moon-on-a-rainy-night/",
+    "https://kodansha.us/series/the-moon-on-a-rainy-night/"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

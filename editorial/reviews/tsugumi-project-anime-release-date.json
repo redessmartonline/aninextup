@@ -1,21 +1,19 @@
 {
-  "intent": "Find the Tsugumi Project anime release window, cast, official teaser and English manga.",
-  "keyword": "Tsugumi Project anime release date",
+  "intent": "Tsugumi Project premieres January 7, 2027, at 23:30 JST on TOKYO MX. The December 3 announcement adds a main trailer, Mili’s opening song “SHIMA” and Japanese streaming from January 8.",
+  "keyword": "Tsugumi Project Anime Release Date, Cast & English Manga Guide",
   "secondaryQuestions": [
     "Where can I read the English manga?",
     "Who voices the main characters?"
   ],
-  "editorialWords": 1216,
-  "verifiedOn": "2026-11-12",
+  "editorialWords": 405,
+  "verifiedOn": "2026-12-19",
   "sources": [
-    "https://toratsugumi.jp/news/2026-11-12_01.html",
+    "https://toratsugumi.jp/news/2026-12-03_04.html",
     "https://toratsugumi.jp/",
-    "https://kodansha.us/book/tsugumi-project/",
-    "https://kodansha.us/book/tsugumi-project/tsugumi-project-volume-1/",
-    "https://www.crunchyroll.com/news/latest/2026/10/19/tsugumi-project-anime-main-cast"
+    "https://kodansha.us/book/tsugumi-project/"
   ],
   "limits": [
-    "January 2027 is the confirmed Japanese window. Exact premiere day and overseas streaming remain unannounced."
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
   ],
   "cover": {
     "path": "/assets/images/covers/tsugumi-project-official-visual.webp",
@@ -30,17 +28,8 @@
     "verification": "Main artwork directly from the official November 12 news post."
   },
   "video": {
-    "path": "/assets/images/covers/tsugumi-project-teaser.webp",
-    "imageUrl": "https://i.ytimg.com/vi/v79n9_MRLrk/maxresdefault.jpg",
-    "sourceUrl": "https://www.youtube.com/watch?v=v79n9_MRLrk",
-    "originalDimensions": [
-      1280,
-      720
-    ],
-    "sha256": "be3a151312b78793458c8aa217155456b1e7a6874ab8f1e2ff109a694bc629c8",
-    "status": "available",
-    "youtubeId": "v79n9_MRLrk",
-    "channel": "NBCUniversal Anime/Music",
-    "verification": "Official anime site embeds this exact teaser ID. YouTube oEmbed confirms publisher and availability."
+    "status": "not-available",
+    "sourceUrl": "https://toratsugumi.jp/news/2026-12-03_04.html",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

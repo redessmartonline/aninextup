@@ -1,8 +1,8 @@
 {
-  "intent": "How to decide whether to revisit VOTOMS before the movie",
-  "keyword": "Armored Trooper VOTOMS: The Gray Witch Part 1",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 891,
+  "intent": "VOTOMS: The Gray Witch Part 1 opened in Japan on November 20, 2026. A December 18 announcement adds a 4DX release from January 8, 2027, at 61 Japanese cinemas; that is not the second film’s premiere.",
+  "keyword": "Armored Trooper VOTOMS: The Gray Witch Part 1 Release Date, Trailer & Cast — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 410,
   "cover": {
     "path": "/assets/images/external/5b99045ade93940fa12b44de70038e19402fa31801833eaf54b64c39696a6b89.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/5b99045ade93940fa12b44de70038e19402fa31801833eaf54b64c39696a6b89.webp",
@@ -12,9 +12,17 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.votoms-gh.com/news/detail.php?id=26614",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.votoms-gh.com/news/detail.php?id=30287",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://www.votoms-gh.com/news/detail.php?id=30287",
+    "https://www.votoms-gh.com/",
+    "https://www.votoms-gh.com/news/detail.php?id=26614"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

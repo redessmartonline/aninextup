@@ -1,8 +1,8 @@
 {
-  "intent": "How to judge Lorna's Internet skill from the first episode",
-  "keyword": "The World's Strongest Witch Release Date, Time & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 885,
+  "intent": "The World’s Strongest Witch began October 7, 2026. Crunchyroll’s current lineup lists subtitled and dubbed episodes on Wednesdays at 06:00 PT; Japan’s advance streaming and a December character-song release follow separate schedules.",
+  "keyword": "The World's Strongest Witch Release Date, Time & Where to Watch — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 430,
   "cover": {
     "path": "/assets/images/external/5b403fec023ba3effa5fcc0f861c8bed1523be1bc512c5ccb746a92029f7251b.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/5b403fec023ba3effa5fcc0f861c8bed1523be1bc512c5ccb746a92029f7251b.webp",
@@ -12,9 +12,19 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://www.yte.co.jp/program/list/sekamajo/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://www.crunchyroll.com/zh-tw/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained."
+  "copyEdit": "Condensed repetitive appended advice to title-specific guidance; prior factual review date retained.",
+  "sources": [
+    "https://www.crunchyroll.com/zh-tw/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+    "https://sekamajo-anime.com/onair/",
+    "https://www.yte.co.jp/program/list/sekamajo/",
+    "https://sekamajo-anime.com/news/information/154/",
+    "https://magazine.jp.square-enix.com/sqexnovel/series/detail/sekaisaikyonomajo/"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

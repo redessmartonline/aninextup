@@ -1,8 +1,8 @@
 {
-  "intent": "How to resume without jumping over earlier arcs",
-  "keyword": "Tokyo Revengers: War of the Three Titans Release Schedule & Where to Watch",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 893,
+  "intent": "Tokyo Revengers: War of the Three Titans is already airing. Japan’s October 2 late-night launch means October 3, 2026, at 01:23 JST on MBS/TBS; Disney’s US announcement separately dates Hulu’s premiere to October 2.",
+  "keyword": "Tokyo Revengers: War of the Three Titans Release Schedule & Where to Watch — AniNextUp",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 406,
   "cover": {
     "path": "/assets/images/external/f796263d724f6eecae33e28be7794e353171657f9761472d40a7ce804fa4270c.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/f796263d724f6eecae33e28be7794e353171657f9761472d40a7ce804fa4270c.webp",
@@ -12,9 +12,17 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://press.disneyplus.com/news/next-on-disney-plus-october-2026",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://tokyo-revengers-anime.com/onair/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged."
+  "copyEdit": "Condensed repetitive catch-up advice, retaining title-specific guidance and publisher links. Earlier factual verification date unchanged.",
+  "sources": [
+    "https://tokyo-revengers-anime.com/onair/",
+    "https://press.disneyplus.com/news/next-on-disney-plus-october-2026",
+    "https://tokyo-revengers-anime.com/"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

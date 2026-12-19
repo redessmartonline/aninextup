@@ -1,18 +1,17 @@
 {
-  "intent": "Find Sono Mono Nochi ni / The One Later On anime 2027 release window, cast, studio, opening performer, streaming status and legal English manga.",
-  "keyword": "Sono Mono Nochi ni anime release date",
-  "verifiedOn": "2026-11-24",
-  "editorialWords": 1357,
+  "intent": "The One. Later On… (Sono Mono. Nochi ni…) is announced for 2027. The official project still lists a year-only TV window, Kento Ito as Wazu and Yui Ogura as Mear; no streaming service is established in the reviewed notices.",
+  "keyword": "The One. Later On… Anime: 2027 Release, Cast & Streaming Status",
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 409,
   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000742.000101562.html",
-    "https://comic-earthstar.com/article/entry/2026/11/24/100000",
-    "https://news.ponycanyon.co.jp/2026/11/128104",
-    "https://news.ponycanyon.co.jp/2026/11/128093",
-    "https://titan-comics.com/manga/2407-the-one-later-on/",
-    "https://sonomono-anime.com/"
+    "https://sonomono-anime.com/",
+    "https://sonomono-anime.com/news/20/",
+    "https://sonomono-anime.com/news/23/",
+    "https://sonomono-anime.com/news/",
+    "https://titan-comics.com/manga/2407-the-one-later-on/"
   ],
   "limits": [
-    "Exact premiere month and date, streaming, English dub, episode count and opening track title not established. Production site blocked by fetch; official publisher and music-label announcements used. No relevant published anime PV verified; manga previews are not anime trailers."
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
   ],
   "cover": {
     "path": "/assets/images/covers/the-one-later-on-original.webp",
@@ -24,7 +23,7 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000742.000101562.html",
-    "reason": "Reviewed anime announcement presents a teaser visual and lead cast; no relevant published television-anime trailer was verified. Book and corporate preview embeds are not treated as anime footage."
+    "sourceUrl": "https://sonomono-anime.com/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

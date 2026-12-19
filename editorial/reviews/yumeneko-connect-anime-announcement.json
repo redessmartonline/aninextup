@@ -1,7 +1,7 @@
 {
-  "intent": "Yumeneko Connect has a TV anime announcement, but no release date or streaming platform in the official pages checked November 19. See cast, teaser and manga.",
+  "intent": "Yumeneko Connect has a confirmed TV adaptation, but no premiere window or streaming service appears in the official project and news pages reviewed December 19, 2026. The announced leads remain Yusuke Kobayashi and Yu Sasahara.",
   "keyword": "Yumeneko Connect Anime: Is a Release Date Confirmed?",
-  "verifiedOn": "2026-11-19",
+  "verifiedOn": "2026-12-19",
   "cover": {
     "path": "/assets/images/external/214a908c106e0f88349a9f2a139a7ba957ec74dafe6f29768644b9af4b4f12aa.webp",
     "imageUrl": "https://aninextup.com/assets/images/external/214a908c106e0f88349a9f2a139a7ba957ec74dafe6f29768644b9af4b4f12aa.webp",
@@ -10,15 +10,20 @@
     "sourceUrl": "https://sh-anime.shochiku.co.jp/yumeconne-anime/"
   },
   "video": {
-    "status": "available",
-    "youtubeId": "LCAL2iL5vLc",
-    "sourceUrl": "https://www.youtube.com/watch?v=LCAL2iL5vLc",
-    "path": "/assets/images/external/b04bd2fd9a5bb46bcc29a18cbe0662243058235fafb8f50471e76b731b591d15.webp",
-    "imageUrl": "https://i.ytimg.com/vi/LCAL2iL5vLc/hqdefault.jpg",
-    "sha256": "abc2a6b48e72d67303927942dce8233460cdd49fa3600a6f42057ec46ff7cc60"
+    "status": "not-available",
+    "sourceUrl": "https://sh-anime.shochiku.co.jp/yumeconne-anime/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
-  "editorialWords": 1064,
+  "editorialWords": 411,
   "updateNote": "Search Console guided revision: clearer viewing answer and current release status; original publication date retained.",
   "revisionOn": "2026-12-06",
-  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article."
+  "revisionScope": "Correct removed-player descriptions, consolidate repeated questions or apply the specifically documented streaming/monthly-guide update. Other factual check dates remain as stated in the article.",
+  "sources": [
+    "https://sh-anime.shochiku.co.jp/yumeconne-anime/",
+    "https://sh-anime.shochiku.co.jp/yumeconne-anime-info/news/",
+    "https://pocket.shonenmagazine.com/title/02631/episode/402635"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }

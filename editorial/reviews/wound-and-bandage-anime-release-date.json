@@ -1,22 +1,22 @@
 {
-  "intent": "Find the premiere date and understand the Japan TV and streaming timetable, including whether it applies outside Japan.",
-  "keyword": "Wound & Bandage anime release date and where to watch",
+  "intent": "Wound & Bandage premieres January 9, 2027, at 23:00 JST on AT-X. Crunchyroll now confirms a January 9 international launch in its winter lineup, with the streaming hour still unannounced.",
+  "keyword": "Wound & Bandage Anime Release Date, Japan Schedule & Streaming — AniNextUp",
   "secondaryQuestions": [
     "What does Saturday 26:30 mean?",
     "Is the ABEMA special Episode 1?",
     "Is international streaming confirmed?",
     "What did the November 6 trailer reveal?"
   ],
-  "editorialWords": 1323,
-  "verifiedOn": "2026-11-06",
+  "editorialWords": 415,
+  "verifiedOn": "2026-12-19",
   "sources": [
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://houtaidoumei.com/onair/",
     "https://houtaidoumei.com/news/37/",
-    "https://houtaidoumei.com/news/22/",
-    "https://houtaidoumei.com/",
-    "https://www.youtube.com/watch?v=DyimnIi9nJk"
+    "https://houtaidoumei.com/"
   ],
   "limits": [
-    "Japanese time conversions do not establish international availability. International license, subtitles and dub unconfirmed in the reviewed announcements. No query volume used."
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
   ],
   "cover": {
     "path": "/assets/images/covers/wound-and-bandage-official.webp",
@@ -31,14 +31,8 @@
     "verification": "Official November 6 visual downloaded and decoded from the production announcement and visually matched."
   },
   "video": {
-    "path": "/assets/images/covers/wound-and-bandage-trailer.webp",
-    "imageUrl": "https://i.ytimg.com/vi/DyimnIi9nJk/maxresdefault.jpg",
-    "sha256": "7609bfe601caaabb393697a8cd996b2003092499b20a0199d98ae0f720fd54c9",
-    "status": "available",
-    "sourceUrl": "https://houtaidoumei.com/news/37/",
-    "youtubeId": "DyimnIi9nJk",
-    "channel": "ABC Animation Channel",
-    "uploadDate": "2026-11-05T23:00:18-08:00",
-    "verification": "Production announcement and original YouTube metadata match ID. Original watch page reports OK playability and embedding enabled."
+    "status": "not-available",
+    "sourceUrl": "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

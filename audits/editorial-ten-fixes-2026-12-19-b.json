@@ -1,0 +1,125 @@
+{
+  "checkedOn": "2026-12-19",
+  "articles": [
+    {
+      "slug": "the-moon-on-a-rainy-night-anime",
+      "beforeWords": 902,
+      "afterWords": 391,
+      "sources": [
+        "https://www.amayonotsuki.jp/",
+        "https://amayonotsuki.jp/news/",
+        "https://kodansha.us/2024/11/15/anime-announcement-the-moon-on-a-rainy-night/",
+        "https://kodansha.us/series/the-moon-on-a-rainy-night/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "the-one-later-on-anime-release-date",
+      "beforeWords": 1357,
+      "afterWords": 409,
+      "sources": [
+        "https://sonomono-anime.com/",
+        "https://sonomono-anime.com/news/20/",
+        "https://sonomono-anime.com/news/23/",
+        "https://sonomono-anime.com/news/",
+        "https://titan-comics.com/manga/2407-the-one-later-on/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "tokyo-revengers-war-three-titans",
+      "beforeWords": 893,
+      "afterWords": 406,
+      "sources": [
+        "https://tokyo-revengers-anime.com/onair/",
+        "https://press.disneyplus.com/news/next-on-disney-plus-october-2026",
+        "https://tokyo-revengers-anime.com/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "tsugumi-project-anime-release-date",
+      "beforeWords": 1216,
+      "afterWords": 405,
+      "sources": [
+        "https://toratsugumi.jp/news/2026-12-03_04.html",
+        "https://toratsugumi.jp/",
+        "https://kodansha.us/book/tsugumi-project/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "vermilion-mask-release-date",
+      "beforeWords": 881,
+      "afterWords": 408,
+      "sources": [
+        "https://www.crunchyroll.com/zh-tw/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://the-vermilion-mask.com/en/",
+        "https://the-vermilion-mask.com/en/staff/",
+        "https://prtimes.jp/main/html/rd/p/000000815.000051825.html",
+        "https://www.crunchyroll.com/id/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-music-videos"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "vertex-force-anime-release-date",
+      "beforeWords": 1236,
+      "afterWords": 434,
+      "sources": [
+        "https://www.youtube.com/watch?v=78dkjQJYNFA",
+        "https://vertexforce.jp/onair/",
+        "https://vertexforce.jp/news/?id=71515",
+        "https://vertexforce.jp/",
+        "https://vertexforce.jp/bluray/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "votoms-gray-witch-part-1",
+      "beforeWords": 891,
+      "afterWords": 410,
+      "sources": [
+        "https://www.votoms-gh.com/news/detail.php?id=30287",
+        "https://www.votoms-gh.com/",
+        "https://www.votoms-gh.com/news/detail.php?id=26614"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "worlds-strongest-witch",
+      "beforeWords": 885,
+      "afterWords": 430,
+      "sources": [
+        "https://www.crunchyroll.com/zh-tw/news/seasonal-lineup/2026/9/15/fall-anime-2026-crunchyroll",
+        "https://sekamajo-anime.com/onair/",
+        "https://www.yte.co.jp/program/list/sekamajo/",
+        "https://sekamajo-anime.com/news/information/154/",
+        "https://magazine.jp.square-enix.com/sqexnovel/series/detail/sekaisaikyonomajo/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "wound-and-bandage-anime-release-date",
+      "beforeWords": 1280,
+      "afterWords": 415,
+      "sources": [
+        "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+        "https://houtaidoumei.com/onair/",
+        "https://houtaidoumei.com/news/37/",
+        "https://houtaidoumei.com/"
+      ],
+      "titleChanged": false
+    },
+    {
+      "slug": "yumeneko-connect-anime-announcement",
+      "beforeWords": 1064,
+      "afterWords": 411,
+      "sources": [
+        "https://sh-anime.shochiku.co.jp/yumeconne-anime/",
+        "https://sh-anime.shochiku.co.jp/yumeconne-anime-info/news/",
+        "https://pocket.shonenmagazine.com/title/02631/episode/402635"
+      ],
+      "titleChanged": false
+    }
+  ]
+}
