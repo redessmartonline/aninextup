@@ -15,7 +15,7 @@ import prepare_public_media
 
 class PublicationMediaTests(unittest.TestCase):
     def setUp(self):
-        self.article = (ROOT / 'tests/fixtures/reviewed-trailer.html').read_text()
+        self.article = (ROOT / 'tests/fixtures/reviewed-trailer.txt').read_text()
         self.review = json.loads((ROOT / 'tests/fixtures/reviewed-trailer.json').read_text())
 
     def test_publication_with_reviewed_cover_and_video(self):
