@@ -1,19 +1,20 @@
 {
-  "intent": "Find the premiere window, streaming service and the new trailer for Skip and Loafer Season 2.",
-  "keyword": "Skip and Loafer Season 2 release date",
+  "intent": "Skip and Loafer Season 2 is announced for April 2027 and will stream on Crunchyroll. The production’s November updates introduce Chieri Yasaka and Kiyohiko Ujiie while leaving the first episode’s day unannounced.",
+  "keyword": "Skip and Loafer Season 2: April 2027 Release Window, Trailer & Where to Watch",
   "secondaryQuestions": [
     "Where will Season 2 stream?",
     "Who are the new cast members?"
   ],
-  "editorialWords": 1267,
-  "verifiedOn": "2026-11-16",
+  "editorialWords": 405,
+  "verifiedOn": "2026-12-19",
   "sources": [
+    "https://skip-and-loafer.com/",
     "https://skip-and-loafer.com/news.html",
-    "https://www.crunchyroll.com/news/latest/2026/8/16/skip-and-loafer-season-2-anime-april-2027-premiere-teaser-trailer",
+    "https://www.crunchyroll.com/pl/news/latest/2026/8/16/skip-and-loafer-season-2-anime-april-2027-premiere-teaser-trailer",
     "https://sevenseasentertainment.com/series/skip-and-loafer/"
   ],
   "limits": [
-    "April 2027 is the confirmed Japanese window. Exact premiere day and regional episode schedules remain open."
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
   ],
   "cover": {
     "path": "/assets/images/covers/skip-and-loafer-season-2-release-date-editorial.webp",
@@ -24,12 +25,8 @@
     "verification": "Original anime-style school illustration with AniNextUp typography, shared by the article and homepage."
   },
   "video": {
-    "path": "/assets/images/covers/skip-and-loafer-season-2-release-date-trailer.webp",
-    "imageUrl": "https://i.ytimg.com/vi/Mu1bChJEm1c/hqdefault.jpg",
-    "sourceUrl": "https://www.youtube.com/watch?v=Mu1bChJEm1c",
-    "sha256": "9ecc9af0bd5246d3796ef78485a1dfd2453ea612842a940c37fdaad8301ec045",
-    "status": "available",
-    "youtubeId": "Mu1bChJEm1c",
-    "verification": "Linked under the November 16 promotional video heading on the official anime news page."
+    "status": "not-available",
+    "sourceUrl": "https://skip-and-loafer.com/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   }
 }

@@ -15,9 +15,8 @@ import prepare_public_media
 
 class PublicationMediaTests(unittest.TestCase):
     def setUp(self):
-        slug = 'the-dangers-in-my-heart-season-3'
-        self.article = (ROOT / 'articles' / f'{slug}.html').read_text()
-        self.review = json.loads((ROOT / 'editorial/reviews' / f'{slug}.json').read_text())
+        self.article = (ROOT / 'tests/fixtures/reviewed-trailer.html').read_text()
+        self.review = json.loads((ROOT / 'tests/fixtures/reviewed-trailer.json').read_text())
 
     def test_publication_with_reviewed_cover_and_video(self):
         self.assertEqual(media_errors(self.article, self.review), [])

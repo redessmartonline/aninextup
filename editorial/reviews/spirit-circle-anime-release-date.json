@@ -1,0 +1,28 @@
+{
+  "cover": {
+    "path": "/assets/images/covers/spirit-circle-project-art.webp",
+    "imageUrl": "https://aninextup.com/assets/images/covers/spirit-circle-project-art.webp",
+    "sourceUrl": "https://aninextup.com/assets/images/covers/spirit-circle-project-art.webp",
+    "sha256": "2883c2ee0a10090f7bc7c93c02ac7273e421d99969491b02b748ce7d38877516",
+    "credit": "Original AniNextUp illustration",
+    "verification": "Existing original source artwork preserved byte for byte; public cover assignment unchanged."
+  },
+  "intent": "Spirit Circle premieres December 27, 2026, with episodes 1–7 together. TOKYO MX starts at 18:00 JST; Crunchyroll also lists the seven-episode launch, followed by episode 8 from January 8, 2027.",
+  "keyword": "Spirit Circle Anime: December 2026 Release, 18 Episodes & First Trailer",
+  "verifiedOn": "2026-12-19",
+  "sources": [
+    "https://www.spiritcircle.jp/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+    "https://twinengine.jp/news/21168",
+    "https://sevenseasentertainment.com/series/spirit-circle/"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ],
+  "video": {
+    "status": "not-available",
+    "sourceUrl": "https://www.spiritcircle.jp/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
+  },
+  "editorialWords": 405
+}

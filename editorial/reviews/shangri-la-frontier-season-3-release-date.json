@@ -1,8 +1,8 @@
 {
-  "intent": "How to catch up before the exhibition match",
+  "intent": "Shangri-La Frontier Season 3 begins January 10, 2027, on Japan’s MBS/TBS network at 17:00 JST. Crunchyroll confirms the same launch day internationally, with its own streaming hour still to be announced.",
   "keyword": "Shangri-La Frontier Season 3 Release Date: January 10, 2027",
-  "verifiedOn": "2026-11-15",
-  "editorialWords": 1200,
+  "verifiedOn": "2026-12-19",
+  "editorialWords": 398,
   "cover": {
     "path": "/assets/images/shangri-la-frontier-season-3-official-visual.webp",
     "imageUrl": "https://aninextup.com/assets/images/shangri-la-frontier-season-3-official-visual.webp",
@@ -12,9 +12,18 @@
   },
   "video": {
     "status": "not-available",
-    "sourceUrl": "https://anime.shangrilafrontier.com/topics/32/",
-    "reason": "This edition does not embed a video player. Official previews, when listed, are linked from the article."
+    "sourceUrl": "https://anime.shangrilafrontier.com/onair/",
+    "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
   },
   "copyEditedOn": "2026-11-26",
-  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged."
+  "copyEdit": "Removed technical video-upload/structured-data commentary that did not answer viewing questions; underlying factual review date unchanged.",
+  "sources": [
+    "https://anime.shangrilafrontier.com/onair/",
+    "https://anime.shangrilafrontier.com/",
+    "https://anime.shangrilafrontier.com/staffcast/",
+    "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
+  ],
+  "limits": [
+    "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
+  ]
 }
