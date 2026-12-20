@@ -8,7 +8,7 @@
     "https://www.nhk-character.com/chara/irumafia/streaming/",
     "https://www.nhk-character.com/chara/irumafia/staffcast/",
     "https://kodansha.us/series/welcome-to-demon-school-iruma-kun-irumafia-edition/volume-1/",
-    "https://www.akitashoten.co.jp/series/12862",
+    "https://www.akitashoten.co.jp/books/complete/cmwd9h1kc03mo16xkp7cuvx7z?format=paper",
     "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll"
   ],
   "limits": [
@@ -26,5 +26,6 @@
     "status": "not-available",
     "sourceUrl": "https://www.nhk-character.com/chara/irumafia/news/66/",
     "reason": "This edition links official promotional sources rather than embedding a player. This is not a claim that no official video exists."
-  }
+  },
+  "sourceLinkMaintenanceOn": "2026-12-19"
 }

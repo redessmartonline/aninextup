@@ -21,6 +21,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links, self.images, self.embeds, self.heroes = [], [], [], []
+        self.source_links = []
         self.prose, self.depth, self.text, self.title = 0, 0, [], []
         self.in_title = False
 
@@ -34,6 +35,8 @@ class Page(HTMLParser):
                 self.prose = self.depth
         if tag == 'a' and a.get('href'):
             self.links.append(a['href'])
+            if self.prose:
+                self.source_links.append(a['href'])
         if tag == 'img':
             self.images.append(a.get('src', ''))
             if 'article-original-cover' in a.get('class', '').split():
@@ -56,11 +59,11 @@ class Page(HTMLParser):
             self.title.append(data)
 
 
-def fetch(url):
-    for attempt in range(2):
+def fetch(url, timeout=25, attempts=2):
+    for attempt in range(attempts):
         try:
             request = urllib.request.Request(url, headers={'User-Agent': 'AniNextUpReadOnlyReview/1.0'})
-            with urllib.request.urlopen(request, timeout=25) as response:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
                 body = response.read()
                 return {'status': response.status, 'final_url': response.url,
                         'content_type': response.headers.get('Content-Type', ''),
@@ -96,6 +99,7 @@ def run(date, output, external=False):
             return result, parser, set(zip(*(tokens[i:] for i in range(5))))
         return result, parser, set()
 
+    print(f'Checking {len(paths)} public pages', flush=True)
     with ThreadPoolExecutor(max_workers=8) as pool:
         for result, parser, words in pool.map(inspect, paths):
             records.append(result)
@@ -105,7 +109,8 @@ def run(date, output, external=False):
             if result.get('cover'):
                 covers.add(result['cover'])
                 covers.update(result['responsive_candidates'])
-            sources.update(u for u in parser.links if u.startswith('https:') and urllib.parse.urlsplit(u).hostname != 'aninextup.com')
+            sources.update(u for u in parser.source_links if u.startswith('https:') and urllib.parse.urlsplit(u).hostname != 'aninextup.com')
+        print(f'Checking {len(covers)} cover resources', flush=True)
         image_results = list(pool.map(lambda url: {**fetch(url)[0], 'url': url}, sorted(covers)))
 
     blocked = ['/scripts/auto_publish_news.py', '/editorial/cover-provenance.json',
@@ -128,8 +133,9 @@ def run(date, output, external=False):
                 duplicate_candidates.append({'a': a, 'b': b, 'five_word_jaccard': round(similarity, 3)})
     external_results = []
     if external:
+        print(f'Checking {len(sources)} editorial source links (share widgets excluded)', flush=True)
         with ThreadPoolExecutor(max_workers=8) as pool:
-            external_results = list(pool.map(lambda u: {**fetch(u)[0], 'url': u}, sorted(sources)))
+            external_results = list(pool.map(lambda u: {**fetch(u, timeout=10, attempts=1)[0], 'url': u}, sorted(sources)))
     articles = [r for r in records if r['path'].startswith('/articles/')]
     findings = [r['path'] for r in records if r['status'] != (404 if r['path'] == '/404' else 200)]
     findings += [r['path'] for r in articles if r.get('hero_count') != 1 or r['embeds'] or r['external_images'] or r['flagged_file_links']]

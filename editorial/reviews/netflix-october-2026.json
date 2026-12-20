@@ -21,11 +21,12 @@
   "archiveLabelScope": "Historical period label and current-guide navigation only; original factual verification dates retained. No complete title-by-title recheck.",
   "sources": [
     "https://about.netflix.com/en/news/romance-anime-lineup-october",
-    "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-news",
+    "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-release-date-news",
     "https://about.netflix.com/en/news/netflix-anime-titles-revealed-mappa-15th-anniversary",
     "https://ranma-pr.com/onair/"
   ],
   "limits": [
     "Scoped factual and presentation review; not blanket copyright clearance or AdSense approval."
-  ]
+  ],
+  "sourceLinkMaintenanceOn": "2026-12-19"
 }
