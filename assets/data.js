@@ -1,5 +1,5 @@
 window.ANINEXTUP_DATA={
-updated:"2026-12-19",
+updated:"2026-12-20",
 site:{timezone:"America/Santo_Domingo",season:"Fall 2026"},
 anime:[
 {"id":"sss-class-revival-hunter-anime-january-2027","image":"/assets/images/news/sss-class-revival-hunter-anime-january-2027-official.webp","title":"SSS-Class Revival Hunter Anime: January 2027 Premiere, New Trailer, Cast and Crunchyroll","date":"2027-01-07","dateLabel":"January 6 late-night / January 7 at 00:45 JST","platform":"Crunchyroll (announced territories; hour TBA)","article":"articles/sss-class-revival-hunter-anime-january-2027","category":"Premiere","status":"confirmed"},
