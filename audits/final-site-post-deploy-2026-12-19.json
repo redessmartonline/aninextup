@@ -1,0 +1,69 @@
+{
+  "commit": "5ac43a28ea5ae8148cbe4a23be1d41749d146756",
+  "workflow_run": 50515637666,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 185236,
+      "ads": true,
+      "corrected_snapshot_dates": true,
+      "january_guide": true,
+      "old_rolling_claim": false
+    },
+    {
+      "path": "/editorial/ava-review-20261104.json",
+      "status": 404,
+      "bytes": 0,
+      "ads": false,
+      "corrected_snapshot_dates": false,
+      "january_guide": false,
+      "old_rolling_claim": false
+    },
+    {
+      "path": "/editorial/seo-opportunities.json",
+      "status": 404,
+      "bytes": 0,
+      "ads": false,
+      "corrected_snapshot_dates": false,
+      "january_guide": false,
+      "old_rolling_claim": false
+    },
+    {
+      "path": "/editorial/cover-provenance.json",
+      "status": 404,
+      "bytes": 0,
+      "ads": false,
+      "corrected_snapshot_dates": false,
+      "january_guide": false,
+      "old_rolling_claim": false
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "bytes": 20829,
+      "ads": false,
+      "corrected_snapshot_dates": false,
+      "january_guide": false,
+      "old_rolling_claim": false
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "bytes": 10793,
+      "ads": false,
+      "corrected_snapshot_dates": false,
+      "january_guide": false,
+      "old_rolling_claim": false
+    },
+    {
+      "path": "/404",
+      "status": 404,
+      "bytes": 0,
+      "ads": false,
+      "corrected_snapshot_dates": false,
+      "january_guide": false,
+      "old_rolling_claim": false
+    }
+  ]
+}

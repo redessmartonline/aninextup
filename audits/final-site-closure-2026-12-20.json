@@ -1,0 +1,1353 @@
+{
+  "checkedOn": "2026-12-20",
+  "contentCommit": "d85bae6a81c4dcbf6dcd3421b8c9f1bbe75da45b",
+  "workflowRun": 50625327718,
+  "pages": [
+    {
+      "status": 200,
+      "final_url": "https://aninextup.com/articles/fall-2026-anime-calendar",
+      "content_type": "text/html",
+      "bytes": 29544,
+      "sha256": "6c69d3a37aa77d0b0bf0cbbf6182f908648da3942a0513e8296aba2f2c2a99db",
+      "slug": "fall-2026-anime-calendar",
+      "obsolete_links": [],
+      "replacement_links": [
+        "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-release-date-news"
+      ]
+    },
+    {
+      "status": 200,
+      "final_url": "https://aninextup.com/articles/netflix-october-2026",
+      "content_type": "text/html",
+      "bytes": 27759,
+      "sha256": "22c5fc387e37261d29ce76e73ff30b196bc79b621b9793675393f803b9b29845",
+      "slug": "netflix-october-2026",
+      "obsolete_links": [],
+      "replacement_links": [
+        "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-release-date-news"
+      ]
+    },
+    {
+      "status": 200,
+      "final_url": "https://aninextup.com/articles/iruma-kun-irumafia-edition-release-date",
+      "content_type": "text/html",
+      "bytes": 25721,
+      "sha256": "a38a54736735f6d836bea1e83c4510e041aa9123d0c07843629e0683adf6011b",
+      "slug": "iruma-kun-irumafia-edition-release-date",
+      "obsolete_links": [],
+      "replacement_links": [
+        "https://www.akitashoten.co.jp/books/complete/cmwd9h1kc03mo16xkp7cuvx7z?format=paper"
+      ]
+    }
+  ],
+  "covers": [
+    {
+      "url": "https://aninextup.com/assets/article-covers/a-certain-dark-item-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/a-certain-dark-item-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 84028,
+      "sha256": "71daf826b1939f1579598275e7d29e1025648be7bcf8ad4b88cceb68cb681e4b"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/a-pen-handcuffs-common-law-marriage-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/a-pen-handcuffs-common-law-marriage-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 100484,
+      "sha256": "8b44f0d1aa3564ab998f1e7fd8787787196f225a81d82e5cca430f36496e3255"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ace-of-diamond-second-season.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ace-of-diamond-second-season.webp",
+      "content_type": "image/webp",
+      "bytes": 70292,
+      "sha256": "726cd32abe9c6e48d9e1344cb61d5da1a516ceca12d4dadcbf81f2267548dadb"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/aikatsu-stars-hoshiboshi-no-progress-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/aikatsu-stars-hoshiboshi-no-progress-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 98092,
+      "sha256": "56f5caf8fffe257e376923264ad097d2fa5cd82ef07369266f23b20860750b39"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/akane-banashi-season-2-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/akane-banashi-season-2-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 91738,
+      "sha256": "279e36ef177359ee14bd03dbcf6a0cbb3a548cc03a07a182c70118c5acba7ea1"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-crusaders-x-codes.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-crusaders-x-codes.webp",
+      "content_type": "image/webp",
+      "bytes": 154468,
+      "sha256": "159cb2796084245c3676e040e3e7cca473c8398792ab9ec67c73b2d54d2ccbb4"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-crusaders-x-tier-list.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-crusaders-x-tier-list.webp",
+      "content_type": "image/webp",
+      "bytes": 167434,
+      "sha256": "3371a245256c3c86a0002ab4dd475734c7d1d872d1518d641b281e7df20398a2"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-expeditions-codes.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-expeditions-codes.webp",
+      "content_type": "image/webp",
+      "bytes": 83922,
+      "sha256": "b2c48aab81310eddf5b9650e70f0c115dbee62f131ef26857c95a57f53e9304d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-frontier-2026-crunchyroll-premieres-schedule.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-frontier-2026-crunchyroll-premieres-schedule.webp",
+      "content_type": "image/webp",
+      "bytes": 130504,
+      "sha256": "1ced85614d8da1ade7fd2987c7f915ca3447cd3353fb8f8f68d92571d3c7c313"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-mysterious-codes-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-mysterious-codes-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 81598,
+      "sha256": "1a72146dd7338ab59a6660e2559e09e84cd3c7f067984e104fa1ba3d744081ee"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-news-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-news-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 67698,
+      "sha256": "fa3ffa175d49a006772217f591ce1405393d763c720afcc66863226873f3ff99"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-releasing-december-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-releasing-december-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 63776,
+      "sha256": "d2187d67d0c6ad4afd9d0b16bc0d51efe29947bf72fc0ef3056b95b14865fb16"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-releasing-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-releasing-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 65074,
+      "sha256": "b4652d06098cece49554623c651ca1682b9980eab2dffdcb5f0b43add76a5505"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-releasing-november-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-releasing-november-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 65804,
+      "sha256": "0f2a404dec1cc20461c37867d89d1ef5a1225eb9600f732918d23eb8b0cb5ac7"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/anime-vs-anime-codes.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/anime-vs-anime-codes.webp",
+      "content_type": "image/webp",
+      "bytes": 93650,
+      "sha256": "ab7811ceb39f1fa10310ffe199eca6124b11444ac494e8cf104f0900495a6ec7"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/aoashi-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/aoashi-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 81030,
+      "sha256": "2baca1edb410ee5a2b3cf5d21dcee00f06702614dd066481d5a180d3eafffd23"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/aoharu-once-more-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/aoharu-once-more-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 59120,
+      "sha256": "2cd4feb94e7f64dec94d58e07e86b4f39c0dd82a29ece4f8eea1a0959055d17d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/apothecary-diaries-movie-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/apothecary-diaries-movie-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 73738,
+      "sha256": "033e9a199e7e57a2288aea5c187667ed1a0fa42adc3a6540d988c4b57f8a77ab"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/apothecary-diaries-season-3.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/apothecary-diaries-season-3.webp",
+      "content_type": "image/webp",
+      "bytes": 79018,
+      "sha256": "39d129d040b5c54ccbc76575379de492912b85660f47b20a0bfd50318b26d6ed"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ascendance-of-a-bookworm-part-4.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ascendance-of-a-bookworm-part-4.webp",
+      "content_type": "image/webp",
+      "bytes": 72458,
+      "sha256": "1593995881227bef7eb8083fac73080842ffd3c7510d2413f108b499d9ebbaaa"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/bass-x-machina-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/bass-x-machina-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 61370,
+      "sha256": "4077b1719521be1611c025961f51e05519890594c620e4277b0b67214abede68"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/because-i-the-true-saint-was-banished-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/because-i-the-true-saint-was-banished-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 74588,
+      "sha256": "c60ea097f395db828905d092c5629d5a08a38ce4ec01b1e3f1b892ea18db50b0"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/berserk-of-gluttony-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/berserk-of-gluttony-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 60050,
+      "sha256": "baf2cba8a42326d42c0b05144dd4e51a71d4dfc0ab0978a9ea1382792f7141a2"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/black-clover-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/black-clover-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 69278,
+      "sha256": "61f83541a1b22b207b417eb3fcf8ae36120534077192ab8cac3a7992b37d1563"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/bleach-thousand-year-blood-war-graniph-collection-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/bleach-thousand-year-blood-war-graniph-collection-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 68798,
+      "sha256": "343340d7ab261e0f1f00ce4e3665a3246bf4f251cf09029ebee46749287d897e"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/bleach-thousand-year-blood-war-the-last-pv-episodes-49-50.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/bleach-thousand-year-blood-war-the-last-pv-episodes-49-50.webp",
+      "content_type": "image/webp",
+      "bytes": 57908,
+      "sha256": "dd62045835ed84729b9f445a3509876e8be616c65efa8c23665de94612171630"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/bless-anime-akiharu-nakano-koki-uchiyama-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/bless-anime-akiharu-nakano-koki-uchiyama-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 121370,
+      "sha256": "f1cfd74f3ebdec5d3fec60057ad8a417afcc9ff8278217d0f5e4740433ec7e31"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/blue-box-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/blue-box-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 83814,
+      "sha256": "cc290138d65eb70469dee7a4d16647e856fc8190cbf4f8cc23309396815a5c22"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/bocchi-the-rock-starry-footprints-movie-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/bocchi-the-rock-starry-footprints-movie-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 107220,
+      "sha256": "94203a9ba299a4ad620e352e61ccea66d38e4a7ebbdfcb27a4815855e1737dfc"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/chao-uk-ireland-cinema-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/chao-uk-ireland-cinema-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 99696,
+      "sha256": "5c75c5f1c259162f11e9d42031d9863b2cd621b5c30537d3fd7b5397477347cc"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/charisma-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/charisma-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 100270,
+      "sha256": "d53d8819f6ff151fc1464e1549104498948af5fbc6b14297b9368a272038c5a4"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/chitose-ramune-bottle-cour-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/chitose-ramune-bottle-cour-2.webp",
+      "content_type": "image/webp",
+      "bytes": 72062,
+      "sha256": "11842b56d7f943d9d29b77c3218c7e7306b8846081385f1b1e57a552fbe50561"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/classroom-of-the-elite-season-5-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/classroom-of-the-elite-season-5-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 87354,
+      "sha256": "f46e9e35fb70e8900f05cf1f7961c24c6f87215cbb2f120d923e6db03a96f523"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/cosmoship-yamato-root-2199.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/cosmoship-yamato-root-2199.webp",
+      "content_type": "image/webp",
+      "bytes": 56510,
+      "sha256": "17462adc9872406c1ddf0abd16d33af05c2fdbbb4b9ce871396a303e8a602fc6"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/cyberpunk-edgerunners-2-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/cyberpunk-edgerunners-2-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 151308,
+      "sha256": "e59cb015027c2548363f4b38a0bba14c174ffc35a9babe5319f39eabf5c61988"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/d-anime-store-81-fall-2026-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/d-anime-store-81-fall-2026-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 68358,
+      "sha256": "216267dd512d0f03134f195aa179211c8473ec26df1969ac7dcaae3ff235ab4c"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dandivine-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dandivine-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 125750,
+      "sha256": "00209bb668a2cdb2ba0690601d9c6e98ad97680e66da9f2a1d4d51476c479f05"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dark-machine-the-animation.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dark-machine-the-animation.webp",
+      "content_type": "image/webp",
+      "bytes": 61310,
+      "sha256": "f701cb30a8c49731d55fe1637f5163a8de97c2961fbbf6ec08e6fcb7c614b981"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dark-summoner-omake-shorts-watch-order.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dark-summoner-omake-shorts-watch-order.webp",
+      "content_type": "image/webp",
+      "bytes": 106346,
+      "sha256": "3cff1473ab267ff6073aacb8ac5fd24240a2db40625b9aff43091070fddcc0c4"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/death-stranding-isolations-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/death-stranding-isolations-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 66940,
+      "sha256": "6a1b3b49b96a1adf9525e536c767611422e091d191fb1a135cbe8d26146f026c"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/delicious-in-dungeon-season-2-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/delicious-in-dungeon-season-2-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 129094,
+      "sha256": "d1296cb326e36f1e125f345c4b4ac4fe221900e75c75151e6aa24f5b2005f916"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/demons-crest-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/demons-crest-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 56284,
+      "sha256": "314a840f8dc958ebd265394af312670b7b671c99c823d394ff153b66a66477c3"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dengeki-daisy-anime-january-2027-trailer-cast.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dengeki-daisy-anime-january-2027-trailer-cast.webp",
+      "content_type": "image/webp",
+      "bytes": 120374,
+      "sha256": "8b24e14904026861c7f881ff115b7b486bac61ca98a8d0861171dc06b42b3c28"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/detective-is-already-dead-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/detective-is-already-dead-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 78154,
+      "sha256": "a36217ace6d9a40474055f2e47c099c220140800ab1e5168c90506f1b22aa145"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dr-stone-terraforming-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dr-stone-terraforming-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 79024,
+      "sha256": "0f111a52f2e4a279d0e43cb8add8da463dfb3c9a9b8b99fe0a229f79b7585fdb"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dragon-ball-super-beerus-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dragon-ball-super-beerus-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 60488,
+      "sha256": "8d9b8a44818c28008b737f4a0d9764dc7bb3811c7259d72e99e3df69225f77c6"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dreamland-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dreamland-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 75344,
+      "sha256": "e61b0af5fcaf4cddaaf0da095249fa9d5fee5795cece6065d5b2dc397502c428"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/dual-shadow-precure-villain-heroines-anime-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/dual-shadow-precure-villain-heroines-anime-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 115646,
+      "sha256": "911ff975d6a621e48824b323fdeb071bf999c260d9eedece74dffe0b514e9136"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/eleceed-anime-april-2027-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/eleceed-anime-april-2027-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 63628,
+      "sha256": "9f3626edca857193daccfb9991a4b70bc64807bbfdfe9edb0a52ad42eabcada0"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/evangelion-netflix-release-date-watch-order.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/evangelion-netflix-release-date-watch-order.webp",
+      "content_type": "image/webp",
+      "bytes": 84790,
+      "sha256": "111bc311cc366c19ba3f0d084e1d8287cadc5ed5910c1764996705172dfdaeed"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/fall-2026-anime-calendar.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/fall-2026-anime-calendar.webp",
+      "content_type": "image/webp",
+      "bytes": 69360,
+      "sha256": "94588e5554c266cc33cff85da915a9c35b4406311ceb266621349517153380b3"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/firefly-wedding.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/firefly-wedding.webp",
+      "content_type": "image/webp",
+      "bytes": 76530,
+      "sha256": "df3d2a9162340da424a4d5068cb9d1744c3d0be93fc4f2e50e4c3d18c7992c28"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/fledgling-demon-lords-starter-shop.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/fledgling-demon-lords-starter-shop.webp",
+      "content_type": "image/webp",
+      "bytes": 61828,
+      "sha256": "6d6ea72ff53e7d72c70282f883a246cdd4f3c950f84c3fbc4882e888d1e961d4"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/fool-night-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/fool-night-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 101828,
+      "sha256": "aef1b63b70bbaf37dc31a1f995da571942986ac25ef83a618f0c94cd8bc438dc"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/frieren-season-3-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/frieren-season-3-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 153188,
+      "sha256": "2349d371c7b773890fcf0df6031fc6da3831da69163a9b5c8ade144a7925b01d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/full-clearing-another-world-zero-believers-premiere.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/full-clearing-another-world-zero-believers-premiere.webp",
+      "content_type": "image/webp",
+      "bytes": 81452,
+      "sha256": "9ca4f5b8b544037f62f2a388f44b21188791d19032eeaa4dc7bc1507b392c40d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/getting-shots-on-a-frying-pan-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/getting-shots-on-a-frying-pan-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 91634,
+      "sha256": "2563257433a2551572832c525e007c137b59df0df4a2d5d4c84ed391d4a7d9ac"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ghost-of-tsushima-legends-anime-2028.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ghost-of-tsushima-legends-anime-2028.webp",
+      "content_type": "image/webp",
+      "bytes": 74926,
+      "sha256": "4cb193e3db8e192e3b76d7d1260119d7817ac2ee4d792dea9cb3252300b5c7d8"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/glasses-with-a-chance-of-delinquent-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/glasses-with-a-chance-of-delinquent-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 82974,
+      "sha256": "603c02ba71039d8faa0d925af99d7cf1d3276bd42103af642526b51d1418d2fc"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/granite-waves-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/granite-waves-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 153164,
+      "sha256": "5f1e41d79b5b95aed4064fa54a187d346126ab075bb582cf457200b2d73befce"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/grotesqqque-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/grotesqqque-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 139982,
+      "sha256": "3e0937124dd501e6ec2cc65a5c467a01501259df5f409e9a8310bb8dd664aa60"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/haru-to-gen-anime-january-4-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/haru-to-gen-anime-january-4-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 110370,
+      "sha256": "9d363c97205531ece3f397ce894f49ddc9f88457d95e66b42206c7c228c755ab"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/hello-witch-love-potion-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/hello-witch-love-potion-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 67862,
+      "sha256": "3dbd0ab69f62cd0f59ffdec3f24286aafcc590ddba8e6ab431c32db5ba7bf321"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/hiragi-san-house-of-vampires-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/hiragi-san-house-of-vampires-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 60864,
+      "sha256": "04acf19b0a6a73063a6d2400f16ae12c432609e4c5b5d672d1e64b8104b871fd"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/hirayasumi-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/hirayasumi-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 93468,
+      "sha256": "3ecae155451235a2ff57b23daabd2009a6af8824889c268b54ae9dfac602c167"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/horror-collector-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/horror-collector-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 68904,
+      "sha256": "23165aad759457467c3d27afe424f699d0f07843fbcec665a4e31f8dd9f49658"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/i-got-a-cheat-skill-season-2-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/i-got-a-cheat-skill-season-2-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 82916,
+      "sha256": "e4ffb970976fa9ede5023554f9ee53d95b2947e832026f9e7b28ea3f9d05f81b"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/i-lost-my-adventurers-license-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/i-lost-my-adventurers-license-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 81996,
+      "sha256": "3e740a704d7f0ffbe927a7c556875305f607a502c695b4dacfc18b235445a153"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/iceblade-sorcerer-ii.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/iceblade-sorcerer-ii.webp",
+      "content_type": "image/webp",
+      "bytes": 73056,
+      "sha256": "fd4044d94a3999e16b2637ababc5eaa5ac750b114c63ad4a9ddc266f3335f3db"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ijihaji-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ijihaji-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 118080,
+      "sha256": "6f42ee52fe300d5f4d69b45e1625d0a5d935c2ce63cfa7c70f1a339e5f756450"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/im-looking-for-a-zombie.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/im-looking-for-a-zombie.webp",
+      "content_type": "image/webp",
+      "bytes": 67164,
+      "sha256": "c76662a1f57210dbf7d4a36f2fc8cdae6dcbe98694c7adba6dec774c0715266d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/in-a-world-full-of-zombies-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/in-a-world-full-of-zombies-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 77128,
+      "sha256": "799c887a4e86f825dd991161155aa7a5f53df1aa9e5708fd18e1d6e16f0b8bd4"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/inherit-the-winds-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/inherit-the-winds-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 77488,
+      "sha256": "5ded7d4b05dde06147afa6e6e6d450a162921a1315b20b510d600cd08383562f"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/iruma-kun-irumafia-edition-release-date-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/iruma-kun-irumafia-edition-release-date-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 71876,
+      "sha256": "f5b001c1c2dea376fec7b28133748e50b00779bd398c45d087dca31d2db1e923"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/jirai-girl-chihara-san-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/jirai-girl-chihara-san-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 86692,
+      "sha256": "1f7cba85aac06e3404a607468d6bf8ae4096c069d8cf8813eaca516fab6e51b1"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/jump-festa-2027-schedule-dates-streaming.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/jump-festa-2027-schedule-dates-streaming.webp",
+      "content_type": "image/webp",
+      "bytes": 50090,
+      "sha256": "c70e96d769be9cd72d92c1639efabbb03a9bb8bbc27fd8b49c577aea48409a7e"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/kagurabachi-anime-world-tour-finale.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/kagurabachi-anime-world-tour-finale.webp",
+      "content_type": "image/webp",
+      "bytes": 58922,
+      "sha256": "bb6f5c502321edbe7247c14f8a03117013bdf2d61eb1a386b90cefded783daf3"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/kinioto-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/kinioto-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 81840,
+      "sha256": "47431d0f26e6f233ae2eeb8f902366f259f0bd0b8dc6c0529d287c4d6e7dab02"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/laid-off-cheat-granting-mage.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/laid-off-cheat-granting-mage.webp",
+      "content_type": "image/webp",
+      "bytes": 78678,
+      "sha256": "f43a9746b4b7896f50581290130e1095a8a22e24377844799dd8c8d7fe5fffbd"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/le-college-noir-season-2-trailer-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/le-college-noir-season-2-trailer-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 52798,
+      "sha256": "83efc2f296de8a849cbfde833af3cee1578b4a9b62a5484778bd9b89e1f9eaba"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/live-action-firefly-wedding-tv-drama-announced-for-2027-a1ac1e86.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/live-action-firefly-wedding-tv-drama-announced-for-2027-a1ac1e86.webp",
+      "content_type": "image/webp",
+      "bytes": 81864,
+      "sha256": "1545795aa2f66e5474cc61b74f4e4a4127d1b584cbc1a1cf7b7ff480bb330249"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/love-live-hasunosora-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/love-live-hasunosora-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 140006,
+      "sha256": "e8c6fea14f97538a03fbc4cc1c8afd287cedad6d8961ec740201c8b56647d4bb"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/made-in-abyss-awakening-mystery-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/made-in-abyss-awakening-mystery-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 140134,
+      "sha256": "c9dec13308140d57380894a55ddf6a2ac4e89ac6a71bb4d1f5df2d332634f35d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/maebashi-witches-emoemories-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/maebashi-witches-emoemories-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 144882,
+      "sha256": "c710ac66cd60c55b6a4ca7e3e49b69793fb7e9de6e4e519743b1c6545ab0e64e"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/magic-knight-rayearth-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/magic-knight-rayearth-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 83838,
+      "sha256": "02c353ddf9112d2afb3ab8a45f3644635da7a995d133e55abd0a76389ea9715e"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/manchuria-opium-squad-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/manchuria-opium-squad-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 76538,
+      "sha256": "751af9e50019b12e83c60204e193d1805a60745a602490a59d8c14a317574899"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/mashle-season-3-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/mashle-season-3-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 125006,
+      "sha256": "9cb6bd9c594c2ad39b5bfe25e7ff770414d9dc10da3f210e342ceda8cfff4bc0"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/medaka-kuroiwa-season-2-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/medaka-kuroiwa-season-2-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 101080,
+      "sha256": "7df309559faa819f400d4444f95a5407dbe5c86c41b33c8d69350a973b4020ec"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/medalist-movie-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/medalist-movie-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 121102,
+      "sha256": "ca3187162a19ed38d0573e9fbff9fa8ab10f6869f23d05b187a277d6760a9d95"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/mercedes-and-the-waning-moon-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/mercedes-and-the-waning-moon-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 60690,
+      "sha256": "c3eb96b4a0dda2bf8862adffcfe96ccb29eb0e1ceb5a40dd4d005361c05ef6c9"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/minami-ke-season-5-korekara-release-date-watch-order.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/minami-ke-season-5-korekara-release-date-watch-order.webp",
+      "content_type": "image/webp",
+      "bytes": 63122,
+      "sha256": "e3ef09f6844bc3182c6e13939ae9e80bba9140f812bd8366a96fefcfd65c385d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/mobile-suit-gundam-seed-freedom-zero-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/mobile-suit-gundam-seed-freedom-zero-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 68090,
+      "sha256": "82763148b46430052f50035f39d6148b2d882bb7139e993a4ba0a89fefa73ba7"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ms-isshiki-wants-to-know-about-love.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ms-isshiki-wants-to-know-about-love.webp",
+      "content_type": "image/webp",
+      "bytes": 69034,
+      "sha256": "e48aad257639202fdb44084c4f8042be45c8c94872204c987077f49599e8f321"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/multi-mind-mayhem-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/multi-mind-mayhem-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 86810,
+      "sha256": "2807b4bcb0d91577ac89e0757b99cf4290ca0854170005a041fbbf5775d6265f"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/murcielago-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/murcielago-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 56544,
+      "sha256": "c262e9e3ad8ce76c501ece0f4609b92c5b69e7ef9bb2419c35439f6f339dda13"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/my-crushs-crush-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/my-crushs-crush-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 53694,
+      "sha256": "003adb1889f5e502ded667b8ac859c899037d08ac81af38b709e9f2f23ed4ca6"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/my-death-flags-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/my-death-flags-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 76304,
+      "sha256": "b51d2de9dbc45c8a8295846c763bbf56544bdee1dfab3f9ef7d212a2a0987596"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/my-happy-marriage-special-episodes.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/my-happy-marriage-special-episodes.webp",
+      "content_type": "image/webp",
+      "bytes": 119640,
+      "sha256": "9500a5950264ca7d869e7deeb67a3a57d83e3fea9e33f79ddc65bea3312fce8d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/nanatsuya-shinobu-jewelry-box-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/nanatsuya-shinobu-jewelry-box-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 91910,
+      "sha256": "28ac409bc32fef2317295d332b7b556b935713541fbfdaaaa95d6d287af0bad5"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/naruto-ninku-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/naruto-ninku-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 72454,
+      "sha256": "12282e3932130ea0a32fc04a35ffd19ad4c5e930a1c33f6f7b757e7f8499814c"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/naruto-shadow-rising-manga.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/naruto-shadow-rising-manga.webp",
+      "content_type": "image/webp",
+      "bytes": 69396,
+      "sha256": "58a311d7d2479557c51816bcc0c2d210fe5eb74e159ce31b990689ad2c70331b"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/netflix-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/netflix-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 63560,
+      "sha256": "027d1d56b2e9a2cf8698768d5f837843b8cdbd4fd742909a794be238693c6ff6"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/nia-liston-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/nia-liston-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 80896,
+      "sha256": "43935c810793c917629f597a42b8cae14f31b895b8e2775e9460971140f29bbb"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ninja-skooler-pilot-film-where-to-watch.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ninja-skooler-pilot-film-where-to-watch.webp",
+      "content_type": "image/webp",
+      "bytes": 68706,
+      "sha256": "6f1294117b64ab70e2e1ae71dcad760eaf1daa7ad3af8536d2df3df1d866db04"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ninjago-embers-ashes-release-date-watch-order.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ninjago-embers-ashes-release-date-watch-order.webp",
+      "content_type": "image/webp",
+      "bytes": 88260,
+      "sha256": "026b5d7447b9ebf07a1deec3be4d80cf13bd45c38738aaf7ed0927bf07392a33"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/no-clipping-my-way-to-supremacy-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/no-clipping-my-way-to-supremacy-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 166660,
+      "sha256": "d84a97d38a0bc77e8b4fe71399b5b5625f07af2f6cf5de1fc72503399f37b7fe"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/noa-is-my-senior-anime-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/noa-is-my-senior-anime-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 80334,
+      "sha256": "911bfcde28094062bb54b8231bac3428905e7344066f3d6d8d985d481c0ee2c1"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/now-that-we-draw-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/now-that-we-draw-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 76444,
+      "sha256": "89fdbbf37e25dad6c00ae83d82d055f6b6e064156ba79c68f1b89c56a35582e5"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/nues-exorcist-anime-summer-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/nues-exorcist-anime-summer-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 73496,
+      "sha256": "99a27e576aa907ffea15d0f05ad100f60d9ba85f6b836c100b7124c89c82f713"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/one-piece-elbaph-arc-english-dub-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/one-piece-elbaph-arc-english-dub-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 183238,
+      "sha256": "8d80beae6d727c08f9e082ab3ee3554b1c1b9f8a61d00684bd5c7df822c61e1d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/one-punch-man-season-3-part-2-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/one-punch-man-season-3-part-2-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 84252,
+      "sha256": "3afed23b8e10b519a70bb8e8ea28d67bca586671bf2841493ee1718b575e2f82"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/orochi-seventh-echoes-pilot-where-to-watch.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/orochi-seventh-echoes-pilot-where-to-watch.webp",
+      "content_type": "image/webp",
+      "bytes": 66864,
+      "sha256": "99afdab6833be3bcff5bd60e0f04d581ab17ebaf90cd321696ef3c23a9a00c54"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/otherworldly-munchkin-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/otherworldly-munchkin-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 126758,
+      "sha256": "a94879833e65bfc6add0037f418b66b0888cdb01812da3b867aa08fe7bc3b5f6"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/otome-heroines-fight-for-survival-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/otome-heroines-fight-for-survival-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 74620,
+      "sha256": "cfc66ab6c7026c228b3f55e1303a6f5e4cb16e4621062ed6b1ded01957882b37"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/oyatsu-shiba-where-to-watch-youtube.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/oyatsu-shiba-where-to-watch-youtube.webp",
+      "content_type": "image/webp",
+      "bytes": 63178,
+      "sha256": "4f95584ad3efca81be850b5ceb7910f6d5495f267f433f90cc6cbe5a3538b192"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/paw-palaces-creditless-ending-october-2026.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/paw-palaces-creditless-ending-october-2026.webp",
+      "content_type": "image/webp",
+      "bytes": 83170,
+      "sha256": "f13ccabbb34313732b5676bdd9260feb77932e3cade25a5c557cd28c6b4ea73b"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/pok-mon-horizons-anime-unseals-treasures-of-ruin-in-latest-wonder-a6b9d2d5.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/pok-mon-horizons-anime-unseals-treasures-of-ruin-in-latest-wonder-a6b9d2d5.webp",
+      "content_type": "image/webp",
+      "bytes": 89774,
+      "sha256": "24709df63460f09687b86277eb2f6d701ab72eee74716bab31cebd888645588d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/pokemon-horizons-season-4-wonders-ahead.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/pokemon-horizons-season-4-wonders-ahead.webp",
+      "content_type": "image/webp",
+      "bytes": 85840,
+      "sha256": "e3be93b3c7db68fe85b153a8f9f176ef99132f8007c32b1940943e236665aa18"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/prisma-illya-finale-anime-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/prisma-illya-finale-anime-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 151838,
+      "sha256": "c86c5d1f36157941ad1d9adb098540fa312b5f807fe1bd228c774c8ac5c1a92a"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/psyren-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/psyren-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 68682,
+      "sha256": "aa920c9324ecfb2c534e0f604ae1808c1dbe70d4f6767f6cb53928be9e63eeec"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/rainy-day-serenade-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/rainy-day-serenade-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 66964,
+      "sha256": "b008723c472b811f0d368334dee521ef5a6fc26015a45e6ea71e3ff21da947ad"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/rakuen-tsuihou-kokoro-no-resonance.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/rakuen-tsuihou-kokoro-no-resonance.webp",
+      "content_type": "image/webp",
+      "bytes": 83342,
+      "sha256": "c499a4e7de334160117a586b09ca1376a2409953ebec4ff4ec2bcccf0ab7b5f9"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ramparts-of-ice-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ramparts-of-ice-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 76362,
+      "sha256": "f7ba9cf1c5b5b5a97ce3bcfeba1775553a1096417a925555142ab7163aa566d9"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/ranma-season-3.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/ranma-season-3.webp",
+      "content_type": "image/webp",
+      "bytes": 161634,
+      "sha256": "82f34f58eee017985f73de071316ce0ce8065b41ae27a747444890e624403884"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/reborn-space-mercenary.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/reborn-space-mercenary.webp",
+      "content_type": "image/webp",
+      "bytes": 75754,
+      "sha256": "60b626997ff916eb48e3e94e0318d9cb5109ebb87cd7cfd635926e3b49894717"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/record-of-a-fallen-vampire-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/record-of-a-fallen-vampire-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 68948,
+      "sha256": "d9bfcebb869fdc200fcbc3c19597b958cb5b8913a15dc74d53da67c935b60e83"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/red-riding-hood-detective-story.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/red-riding-hood-detective-story.webp",
+      "content_type": "image/webp",
+      "bytes": 73342,
+      "sha256": "a9d893fe9b5d246cf4f3ae072aa989951a6dfcb33d5163f970b1725eb5464e57"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/reincarnated-as-a-sword-season-2-english-dub-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/reincarnated-as-a-sword-season-2-english-dub-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 73034,
+      "sha256": "d3c16d16d132974e08ce2956a4a194d146ea3bd5fe8fdc22bb95eeb54ad1e1c5"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/reincarnated-goblin.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/reincarnated-goblin.webp",
+      "content_type": "image/webp",
+      "bytes": 79434,
+      "sha256": "02d3302ee7385e9ede8815e58c20120b278daf094d579ac25f88a5be7cc36acd"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/returners-magic-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/returners-magic-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 82452,
+      "sha256": "247ef0c337cb186ad4fa16c61395f2ba9063c487447191d62db23e9a6c931b33"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/romelia-war-chronicle.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/romelia-war-chronicle.webp",
+      "content_type": "image/webp",
+      "bytes": 74010,
+      "sha256": "a3cde5e4f8795236764f021cd6dccc374e4f1231ade4770ff0b1a202d4308395"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/sakamoto-days-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/sakamoto-days-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 132392,
+      "sha256": "f16e54cd0104e299b462cc71b044c7b89b8b0e436663803c56c4122382fb2080"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/sasaki-and-peeps-season-2-anime-shares-creditless-opening-and-end-a03f04c7.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/sasaki-and-peeps-season-2-anime-shares-creditless-opening-and-end-a03f04c7.webp",
+      "content_type": "image/webp",
+      "bytes": 77914,
+      "sha256": "3c84885d07228c14bf864d9e902385a36f760ef5f9d29563ef43c1d093614842"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/sasaki-and-peeps-season-2.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/sasaki-and-peeps-season-2.webp",
+      "content_type": "image/webp",
+      "bytes": 78980,
+      "sha256": "6bd7d830d47b1b797d79c6e5044dd538c54d02143b71b7baa726e03ea70d6bc1"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/sekiro-no-defeat-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/sekiro-no-defeat-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 86214,
+      "sha256": "de10caac5ac4e982e2b437918bcb0f1e86fccab327df0f474665cd15652c442a"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/shangri-la-frontier-season-3-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/shangri-la-frontier-season-3-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 142202,
+      "sha256": "7103d30a7dea9da578c7fdae295b69d6fe948beec7857b3b036dd0e3daf9ee6e"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/skip-and-loafer-season-2-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/skip-and-loafer-season-2-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 110512,
+      "sha256": "0daec7becd6f3e2950f95e49b0a9c50bb9580c7ebdb4a81d04e6a111e4f77646"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/spirit-circle-anime-release-date-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/spirit-circle-anime-release-date-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 102320,
+      "sha256": "8ce4fde369dc785df00de601e8eeb296108611d08191fe816098ba9b1d20e687"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/sss-class-revival-hunter-anime-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/sss-class-revival-hunter-anime-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 77086,
+      "sha256": "6e4b44a0434c95df2b345bbebc978782bc0d32fcb106407984a28caab21d0ebe"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/suikoden-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/suikoden-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 83238,
+      "sha256": "cfb620c0a1e55f853694892f3ef9f05154aa16a16268b2d35cf452f205c1109d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/takopis-original-sin-movie-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/takopis-original-sin-movie-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 71376,
+      "sha256": "5b7f50ea07f672bcea0a6ca44c15f31d9f16cd6dc91a4c4788abe9b197962ddd"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/tale-secret-saint.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/tale-secret-saint.webp",
+      "content_type": "image/webp",
+      "bytes": 76876,
+      "sha256": "b37a519b9e31206f01a59afc9595b37ee1a883b1d9a3cd36fa5929e3d3a35fd2"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/tank-chair-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/tank-chair-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 68460,
+      "sha256": "9c5dccee37c25deef58122c775ec6a9082acc930fd5c952dd4447a44a5ac7c65"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/tensei-elf-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/tensei-elf-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 155400,
+      "sha256": "fbd62ca07bc8c2e3f134bd61a5d73c6ccf0d1637aa7ab7a4b7d0ddfa5dc1bb69"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/the-boxer-anime-announcement.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/the-boxer-anime-announcement.webp",
+      "content_type": "image/webp",
+      "bytes": 56966,
+      "sha256": "e840c382a17521c738b06ae83699c0f86382a584f87e2c675d07bb8f682f7d8a"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/the-dangers-in-my-heart-season-3-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/the-dangers-in-my-heart-season-3-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 79172,
+      "sha256": "0d701609679642b91568b1de9ccb8b4265acf2d0df40e95f3b2586d519d519f9"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/the-fable-season-2-january-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/the-fable-season-2-january-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 65232,
+      "sha256": "3f4bed9719598d63c00dc643be9097a97ba1ea920ab15e41df41e1d0488e42fc"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/the-moon-on-a-rainy-night-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/the-moon-on-a-rainy-night-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 78168,
+      "sha256": "a51d458b4217609de240e29308c9ceddd384d96c3bf0adf3ae09326c0583a679"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/the-one-later-on-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/the-one-later-on-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 135992,
+      "sha256": "73ceb340b51a5037d4e8545f5c8db144c45ebd3c5fbd3d2099ec5504a2590387"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/the-one-piece-netflix-february-2027.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/the-one-piece-netflix-february-2027.webp",
+      "content_type": "image/webp",
+      "bytes": 141146,
+      "sha256": "b05183ea63568f0f213b54df1249fed891529d7fb3deb0c5b94570151c544208"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/tokyo-revengers-war-three-titans.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/tokyo-revengers-war-three-titans.webp",
+      "content_type": "image/webp",
+      "bytes": 68852,
+      "sha256": "f0cb9bca01b356c90dc2f55d26ca7059b9a8da1d4d18a4c2bf5f0a55cd0eefde"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/tsugumi-project-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/tsugumi-project-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 189376,
+      "sha256": "7a7a0528650357cce126c89b3903416ba4f515b11bef33d16930c5c2e0c564fd"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/vermilion-mask-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/vermilion-mask-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 75616,
+      "sha256": "818023a0cd26f919f8b2065d369e674efcd893dacd292ca05b7c4cc7eb3bd0ae"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/vertex-force-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/vertex-force-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 136866,
+      "sha256": "80c9f4969d17e9c0e76c2292a6d1bcd3055cf2edad1776e2a84450e239bf182b"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/votoms-gray-witch-part-1-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/votoms-gray-witch-part-1-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 69618,
+      "sha256": "6a51aa58b7e7b87e0e722c20c97adc98b64e4ccbf9072f1bf24bca43a844c51b"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/walking-home-with-you-anime.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/walking-home-with-you-anime.webp",
+      "content_type": "image/webp",
+      "bytes": 85348,
+      "sha256": "a7486f5d240500466e6df1939fe2fd02c11f285970041a2ddf78b88208699ffd"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/welsh-shedar-episode-1-english-dub.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/welsh-shedar-episode-1-english-dub.webp",
+      "content_type": "image/webp",
+      "bytes": 100200,
+      "sha256": "a7bcca9d54ab0af2c16cb175f586c1cd7ddc0cb08259a934938f113aa81ad938"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/where-to-watch-one-piece.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/where-to-watch-one-piece.webp",
+      "content_type": "image/webp",
+      "bytes": 101186,
+      "sha256": "86033222708651e0e2c8c26e618af88eb96e411d9a51525c5f806ebcb589679d"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/witch-on-the-holy-night-movie-editorial.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/witch-on-the-holy-night-movie-editorial.webp",
+      "content_type": "image/webp",
+      "bytes": 65760,
+      "sha256": "4f6de1d42948c83d1d6dd7d04bf00b18d81be17a6fc66705dbec0b3fe05e5b00"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/worlds-strongest-witch.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/worlds-strongest-witch.webp",
+      "content_type": "image/webp",
+      "bytes": 82132,
+      "sha256": "eec7d0afeba8f53a9a577e2696bd4715a0bfdc9556994411a7a5789f8ed74912"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/wound-and-bandage-anime-release-date.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/wound-and-bandage-anime-release-date.webp",
+      "content_type": "image/webp",
+      "bytes": 89354,
+      "sha256": "8bf473dafa990b4a3c6eee4a40af090abb986a698feb2e1903298eba08dd449f"
+    },
+    {
+      "url": "https://aninextup.com/assets/article-covers/yumeneko-connect-anime-announcement.webp",
+      "status": 200,
+      "final_url": "https://aninextup.com/assets/article-covers/yumeneko-connect-anime-announcement.webp",
+      "content_type": "image/webp",
+      "bytes": 74180,
+      "sha256": "4fdecfdf3436808d2aebd817d3ad52c862fe690fe0ac5ffcf648e9cd90ceac84"
+    }
+  ],
+  "coverFindings": [],
+  "pageFindings": [],
+  "initialProbe": {
+    "method": "HEAD",
+    "userAgent": "Python urllib default",
+    "statusCounts": {
+      "403": 162
+    },
+    "interpretation": "Unidentified HEAD requests returned 403. A named audit HEAD and GET both returned 200; repeat all checks using the established identified GET audit."
+  },
+  "method": "GET, User-Agent: AniNextUpReadOnlyReview/1.0",
+  "coverHashChanges": []
+}

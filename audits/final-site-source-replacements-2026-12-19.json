@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://www.akitashoten.co.jp/series/12862",
+    "status": 404,
+    "final_url": "https://www.akitashoten.co.jp/series/12862"
+  },
+  {
+    "url": "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-news",
+    "status": 404,
+    "final_url": "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-news"
+  },
+  {
+    "url": "https://www.akitashoten.co.jp/books/complete/cmwd9h1kc03mo16xkp7cuvx7z?format=paper",
+    "status": 200,
+    "final_url": "https://www.akitashoten.co.jp/books/complete/cmwd9h1kc03mo16xkp7cuvx7z?format=paper",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 110752,
+    "sha256": "a3544b16e6bd3c58365b340675f62f922f931daeac6694da82c336d15f9b07da"
+  },
+  {
+    "url": "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-release-date-news",
+    "status": 200,
+    "final_url": "https://www.netflix.com/tudum/articles/cyberpunk-edgerunners-2-release-date-news",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 2125517,
+    "sha256": "b8e8075c5624067dc42f6b93fd1b00cc1c944df97a1c52be38a5e18a7fe32b1d"
+  }
+]
